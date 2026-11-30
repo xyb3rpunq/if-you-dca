@@ -2,26 +2,21 @@
   "id": "bbca",
   "symbol": "BBCA",
   "currency": "IDR",
-  "generatedAt": "2026-11-28T11:03:35.385Z",
-  "price": 6000,
+  "generatedAt": "2026-11-30T11:01:34.380Z",
+  "price": 5950,
   "dataFrom": "2004-07",
-  "dailyBars": 475,
+  "dailyBars": 474,
   "allTimeHigh": {
     "price": 10950,
     "at": "2024-09",
-    "distancePct": -45.21
+    "distancePct": -45.66
   },
   "allTimeLow": {
     "price": 175,
     "at": "2004-07",
-    "distancePct": 3328.57
+    "distancePct": 3300
   },
   "supports": [
-    {
-      "price": 5950,
-      "touches": 1,
-      "lastTouch": "2026-11-18"
-    },
     {
       "price": 4820,
       "touches": 1,
@@ -66,21 +61,21 @@
   },
   "pivotBasis": "2026-10",
   "indicators": {
-    "rsi14": 64.4,
-    "sma20": 5462.5,
-    "sma50": 5623.6,
-    "sma200": 6241.4,
-    "ema12": 5691.838936,
-    "ema26": 5579.694921,
-    "macd": 112.144015,
-    "macdSignal": 29.697828,
-    "macdHistogram": 82.446186,
-    "bollingerUpper": 6105.776768,
-    "bollingerMiddle": 5462.5,
-    "bollingerLower": 4819.223232,
-    "bollingerBandwidth": 0.2355,
-    "atr14": 198.001123,
-    "stochK": 96.77,
-    "stochD": 89.21
+    "rsi14": 62.27,
+    "sma20": 5511,
+    "sma50": 5618.1,
+    "sma200": 6235.15,
+    "ema12": 5731.556022,
+    "ema26": 5607.124927,
+    "macd": 124.431096,
+    "macdSignal": 48.644482,
+    "macdHistogram": 75.786614,
+    "bollingerUpper": 6147.683595,
+    "bollingerMiddle": 5511,
+    "bollingerLower": 4874.316405,
+    "bollingerBandwidth": 0.2311,
+    "atr14": 201.715328,
+    "stochK": 77.78,
+    "stochD": 86.14
   }
 }
