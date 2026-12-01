@@ -2,21 +2,26 @@
   "id": "btc",
   "symbol": "BTC",
   "currency": "USD",
-  "generatedAt": "2026-11-30T11:01:34.380Z",
-  "price": 59584.96,
+  "generatedAt": "2026-12-01T04:21:13.264Z",
+  "price": 60313.79,
   "dataFrom": "2014-10",
-  "dailyBars": 731,
+  "dailyBars": 730,
   "allTimeHigh": {
     "price": 126198.070313,
     "at": "2025-10",
-    "distancePct": -52.78
+    "distancePct": -52.21
   },
   "allTimeLow": {
     "price": 171.509995,
     "at": "2015-01",
-    "distancePct": 34641.39
+    "distancePct": 35066.34
   },
   "supports": [
+    {
+      "price": 60074.203125,
+      "touches": 1,
+      "lastTouch": "2026-02-06"
+    },
     {
       "price": 59108.917969,
       "touches": 1,
@@ -35,11 +40,6 @@
   ],
   "resistances": [
     {
-      "price": 60074.203125,
-      "touches": 1,
-      "lastTouch": "2026-02-06"
-    },
-    {
       "price": 62422.488281,
       "touches": 3,
       "lastTouch": "2026-08-14"
@@ -53,34 +53,39 @@
       "price": 67079.097656,
       "touches": 2,
       "lastTouch": "2026-07-21"
+    },
+    {
+      "price": 71462.515625,
+      "touches": 2,
+      "lastTouch": "2026-03-25"
     }
   ],
   "pivots": {
-    "pivot": 80256.994792,
-    "r1": 84324.106771,
-    "s1": 73367.638021,
-    "r2": 91213.463542,
-    "s2": 69300.526042,
-    "r3": 95280.575521,
-    "s3": 62411.169271
+    "pivot": 65183.592448,
+    "r1": 75217.61849,
+    "s1": 49287.395833,
+    "r2": 91113.815104,
+    "s2": 39253.369792,
+    "r3": 101147.841146,
+    "s3": 23357.173177
   },
-  "pivotBasis": "2026-10",
+  "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 28.36,
-    "sma20": 62912.378906,
-    "sma50": 72836.904531,
-    "sma200": 71501.228281,
-    "ema12": 61177.415376,
-    "ema26": 65167.523165,
-    "macd": -3990.10779,
-    "macdSignal": -4294.881452,
-    "macdHistogram": 304.773662,
-    "bollingerUpper": 71069.674387,
-    "bollingerMiddle": 62912.378906,
-    "bollingerLower": 54755.083426,
-    "bollingerBandwidth": 0.2593,
-    "atr14": 2706.986631,
-    "stochK": 43.42,
-    "stochD": 42.56
+    "rsi14": 30.84,
+    "sma20": 62948.820313,
+    "sma50": 72851.481094,
+    "sma200": 71504.872422,
+    "ema12": 61289.54278,
+    "ema26": 65221.510434,
+    "macd": -3931.967654,
+    "macdSignal": -4283.253425,
+    "macdHistogram": 351.28577,
+    "bollingerUpper": 71052.668128,
+    "bollingerMiddle": 62948.820313,
+    "bollingerLower": 54844.972497,
+    "bollingerBandwidth": 0.2575,
+    "atr14": 2706.833171,
+    "stochK": 50.55,
+    "stochD": 44.94
   }
 }
