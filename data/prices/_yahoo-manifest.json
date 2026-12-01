@@ -1,6 +1,6 @@
 {
   "source": "yahoo-finance",
-  "fetchedAt": "2026-12-01T04:20:47.361Z",
+  "fetchedAt": "2026-12-01T18:34:56.162Z",
   "assets": {
     "usdidr": {
       "status": "ok",
@@ -21,11 +21,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 1.009302,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×1.0093 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×1.0093 agar sejajar dengan deret historis"
       },
-      "count": 303,
-      "to": "2026-11",
+      "count": 304,
+      "to": "2026-12",
       "dividendContributionPct": 0
     },
     "gold": {
@@ -38,7 +38,7 @@
         "note": "3 bulan terbaru diskalakan ×0.9688 agar sejajar dengan deret historis"
       },
       "count": 303,
-      "to": "2026-11",
+      "to": "2026-12",
       "dividendContributionPct": 0
     },
     "silver": {
@@ -51,7 +51,7 @@
         "note": "3 bulan terbaru diskalakan ×0.9585 agar sejajar dengan deret historis"
       },
       "count": 303,
-      "to": "2026-11",
+      "to": "2026-12",
       "dividendContributionPct": 0
     },
     "oil": {
@@ -64,7 +64,7 @@
         "note": "3 bulan terbaru diskalakan ×0.8987 agar sejajar dengan deret historis"
       },
       "count": 303,
-      "to": "2026-11",
+      "to": "2026-12",
       "dividendContributionPct": 0
     },
     "btc": {
@@ -99,11 +99,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 1.053845,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×1.0538 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×1.0538 agar sejajar dengan deret historis"
       },
-      "count": 153,
-      "to": "2026-11",
+      "count": 154,
+      "to": "2026-12",
       "dividendContributionPct": 0.95
     },
     "mu": {
@@ -112,11 +112,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.915346,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×0.9153 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×0.9153 agar sejajar dengan deret historis"
       },
-      "count": 303,
-      "to": "2026-11",
+      "count": 304,
+      "to": "2026-12",
       "dividendContributionPct": 2.57
     },
     "aapl": {
@@ -125,11 +125,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.988891,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×0.9889 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×0.9889 agar sejajar dengan deret historis"
       },
-      "count": 303,
-      "to": "2026-11",
+      "count": 304,
+      "to": "2026-12",
       "dividendContributionPct": 19.5
     },
     "nvda": {
@@ -138,11 +138,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 1.014403,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×1.0144 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×1.0144 agar sejajar dengan deret historis"
       },
-      "count": 303,
-      "to": "2026-11",
+      "count": 304,
+      "to": "2026-12",
       "dividendContributionPct": 9.33
     },
     "orcl": {
@@ -151,11 +151,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.985917,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×0.9859 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×0.9859 agar sejajar dengan deret historis"
       },
-      "count": 303,
-      "to": "2026-11",
+      "count": 304,
+      "to": "2026-12",
       "dividendContributionPct": 26.41
     },
     "mstr": {
@@ -164,11 +164,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.752294,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×0.7523 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×0.7523 agar sejajar dengan deret historis"
       },
-      "count": 303,
-      "to": "2026-11",
+      "count": 304,
+      "to": "2026-12",
       "dividendContributionPct": 0
     },
     "pltr": {
@@ -177,11 +177,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.922899,
-        "tailMonths": 3,
-        "note": "3 bulan terbaru diskalakan ×0.9229 agar sejajar dengan deret historis"
+        "tailMonths": 4,
+        "note": "4 bulan terbaru diskalakan ×0.9229 agar sejajar dengan deret historis"
       },
-      "count": 75,
-      "to": "2026-11",
+      "count": 76,
+      "to": "2026-12",
       "dividendContributionPct": 0
     },
     "bbca": {

@@ -6,20 +6,20 @@
   "description": "Palantir Technologies Inc. Class A",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-01T04:20:47.361Z",
+  "fetchedAt": "2026-12-01T18:34:56.162Z",
   "historicalSnapshotAt": "2026-08-09T21:41:50.043Z",
   "seam": {
     "mode": "merged",
     "anchorMonth": "2026-08",
     "ratio": 0.922899,
-    "tailMonths": 3,
-    "note": "3 bulan terbaru diskalakan ×0.9229 agar sejajar dengan deret historis"
+    "tailMonths": 4,
+    "note": "4 bulan terbaru diskalakan ×0.9229 agar sejajar dengan deret historis"
   },
-  "marketPrice": 168.39,
-  "lastMonthIsPartial": false,
-  "count": 75,
+  "marketPrice": 179.795,
+  "lastMonthIsPartial": true,
+  "count": 76,
   "from": "2020-09",
-  "to": "2026-11",
+  "to": "2026-12",
   "hasDividendData": false,
   "dividendContributionPct": 0,
   "dividendFactorAtStart": 1,
@@ -322,7 +322,11 @@
     },
     {
       "m": "2026-11",
-      "c": 155.40703421069867
+      "c": 158.89559292404172
+    },
+    {
+      "m": "2026-12",
+      "c": 165.93270106675618
     }
   ],
   "monthlyTotal": [
@@ -624,7 +628,11 @@
     },
     {
       "m": "2026-11",
-      "c": 155.40703421069867
+      "c": 158.89559292404172
+    },
+    {
+      "m": "2026-12",
+      "c": 165.93270106675618
     }
   ]
 }

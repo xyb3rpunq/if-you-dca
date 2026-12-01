@@ -6,7 +6,7 @@
   "description": "SILVER (US$/OZ)",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-01T04:20:47.361Z",
+  "fetchedAt": "2026-12-01T18:34:56.162Z",
   "historicalSnapshotAt": "2026-08-09T21:41:37.372Z",
   "seam": {
     "mode": "merged",
@@ -15,11 +15,11 @@
     "tailMonths": 3,
     "note": "3 bulan terbaru diskalakan ×0.9585 agar sejajar dengan deret historis"
   },
-  "marketPrice": 43.71,
-  "lastMonthIsPartial": false,
+  "marketPrice": 43.27,
+  "lastMonthIsPartial": true,
   "count": 303,
   "from": "2001-09",
-  "to": "2026-11",
+  "to": "2026-12",
   "hasDividendData": false,
   "dividendContributionPct": 0,
   "dividendFactorAtStart": 1,
@@ -1233,8 +1233,8 @@
       "c": 47.05885988060213
     },
     {
-      "m": "2026-11",
-      "c": 41.895486835921766
+      "m": "2026-12",
+      "c": 41.47375366138005
     }
   ],
   "monthlyTotal": [
@@ -2447,8 +2447,8 @@
       "c": 47.05885988060213
     },
     {
-      "m": "2026-11",
-      "c": 41.895486835921766
+      "m": "2026-12",
+      "c": 41.47375366138005
     }
   ]
 }

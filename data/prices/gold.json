@@ -6,7 +6,7 @@
   "description": "GOLD (US$/OZ)",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-01T04:20:47.361Z",
+  "fetchedAt": "2026-12-01T18:34:56.162Z",
   "historicalSnapshotAt": "2026-08-09T21:41:35.971Z",
   "seam": {
     "mode": "merged",
@@ -15,11 +15,11 @@
     "tailMonths": 3,
     "note": "3 bulan terbaru diskalakan ×0.9688 agar sejajar dengan deret historis"
   },
-  "marketPrice": 3662.2,
-  "lastMonthIsPartial": false,
+  "marketPrice": 3623.5,
+  "lastMonthIsPartial": true,
   "count": 303,
   "from": "2001-09",
-  "to": "2026-11",
+  "to": "2026-12",
   "hasDividendData": false,
   "dividendContributionPct": 0,
   "dividendFactorAtStart": 1,
@@ -1233,8 +1233,8 @@
       "c": 3777.1174615694385
     },
     {
-      "m": "2026-11",
-      "c": 3547.810851726368
+      "m": "2026-12",
+      "c": 3510.31969653018
     }
   ],
   "monthlyTotal": [
@@ -2447,8 +2447,8 @@
       "c": 3777.1174615694385
     },
     {
-      "m": "2026-11",
-      "c": 3547.810851726368
+      "m": "2026-12",
+      "c": 3510.31969653018
     }
   ]
 }

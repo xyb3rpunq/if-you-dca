@@ -6,20 +6,20 @@
   "description": "Strategy Inc Class A",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-01T04:20:47.361Z",
+  "fetchedAt": "2026-12-01T18:34:56.162Z",
   "historicalSnapshotAt": "2026-08-09T21:41:48.926Z",
   "seam": {
     "mode": "merged",
     "anchorMonth": "2026-08",
     "ratio": 0.752294,
-    "tailMonths": 3,
-    "note": "3 bulan terbaru diskalakan ×0.7523 agar sejajar dengan deret historis"
+    "tailMonths": 4,
+    "note": "4 bulan terbaru diskalakan ×0.7523 agar sejajar dengan deret historis"
   },
-  "marketPrice": 79.55,
-  "lastMonthIsPartial": false,
-  "count": 303,
+  "marketPrice": 85.82,
+  "lastMonthIsPartial": true,
+  "count": 304,
   "from": "2001-09",
-  "to": "2026-11",
+  "to": "2026-12",
   "hasDividendData": false,
   "dividendContributionPct": 0,
   "dividendFactorAtStart": 1,
@@ -1234,7 +1234,11 @@
     },
     {
       "m": "2026-11",
-      "c": 59.84501022341145
+      "c": 61.40225910017911
+    },
+    {
+      "m": "2026-12",
+      "c": 64.56189267231505
     }
   ],
   "monthlyTotal": [
@@ -2448,7 +2452,11 @@
     },
     {
       "m": "2026-11",
-      "c": 59.84501022341145
+      "c": 61.40225910017911
+    },
+    {
+      "m": "2026-12",
+      "c": 64.56189267231505
     }
   ]
 }
