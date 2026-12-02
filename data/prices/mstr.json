@@ -6,7 +6,7 @@
   "description": "Strategy Inc Class A",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-01T18:34:56.162Z",
+  "fetchedAt": "2026-12-02T12:05:47.337Z",
   "historicalSnapshotAt": "2026-08-09T21:41:48.926Z",
   "seam": {
     "mode": "merged",
@@ -15,7 +15,7 @@
     "tailMonths": 4,
     "note": "4 bulan terbaru diskalakan ×0.7523 agar sejajar dengan deret historis"
   },
-  "marketPrice": 85.82,
+  "marketPrice": 85.39,
   "lastMonthIsPartial": true,
   "count": 304,
   "from": "2001-09",
@@ -1234,11 +1234,11 @@
     },
     {
       "m": "2026-11",
-      "c": 61.40225910017911
+      "c": 59.84501022341145
     },
     {
       "m": "2026-12",
-      "c": 64.56189267231505
+      "c": 64.23840591339473
     }
   ],
   "monthlyTotal": [
@@ -2452,11 +2452,11 @@
     },
     {
       "m": "2026-11",
-      "c": 61.40225910017911
+      "c": 59.84501022341145
     },
     {
       "m": "2026-12",
-      "c": 64.56189267231505
+      "c": 64.23840591339473
     }
   ]
 }

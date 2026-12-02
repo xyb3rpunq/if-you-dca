@@ -6,7 +6,7 @@
   "description": "Bitcoin all time history index",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-01T18:34:56.162Z",
+  "fetchedAt": "2026-12-02T12:05:47.337Z",
   "historicalSnapshotAt": "2026-08-09T21:41:39.770Z",
   "seam": {
     "mode": "merged",
@@ -15,7 +15,7 @@
     "tailMonths": 4,
     "note": "4 bulan terbaru diskalakan ×0.8296 agar sejajar dengan deret historis"
   },
-  "marketPrice": 60563.39,
+  "marketPrice": 59935.01,
   "lastMonthIsPartial": true,
   "count": 207,
   "from": "2009-10",
@@ -846,11 +846,11 @@
     },
     {
       "m": "2026-11",
-      "c": 49215.05610399608
+      "c": 49392.79542139747
     },
     {
       "m": "2026-12",
-      "c": 50245.4353460759
+      "c": 49724.110972044095
     }
   ],
   "monthlyTotal": [
@@ -1676,11 +1676,11 @@
     },
     {
       "m": "2026-11",
-      "c": 49215.05610399608
+      "c": 49392.79542139747
     },
     {
       "m": "2026-12",
-      "c": 50245.4353460759
+      "c": 49724.110972044095
     }
   ]
 }

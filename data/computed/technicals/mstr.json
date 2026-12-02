@@ -2,19 +2,19 @@
   "id": "mstr",
   "symbol": "MSTR",
   "currency": "USD",
-  "generatedAt": "2026-12-01T18:35:21.689Z",
-  "price": 85.78,
+  "generatedAt": "2026-12-02T12:06:12.392Z",
+  "price": 85.39,
   "dataFrom": "1998-07",
   "dailyBars": 501,
   "allTimeHigh": {
     "price": 543,
     "at": "2024-11",
-    "distancePct": -84.2
+    "distancePct": -84.27
   },
   "allTimeLow": {
     "price": 0.42,
     "at": "2002-07",
-    "distancePct": 20323.81
+    "distancePct": 20230.95
   },
   "supports": [
     {
@@ -46,31 +46,31 @@
     }
   ],
   "pivots": {
-    "pivot": 99.353338,
-    "r1": 128.336672,
-    "s1": 52.636668,
-    "r2": 175.053342,
-    "s2": 23.653333,
-    "r3": 204.036677,
-    "s3": -23.063337
+    "pivot": 98.663338,
+    "r1": 126.956673,
+    "s1": 51.256668,
+    "r2": 174.363342,
+    "s2": 22.963333,
+    "r3": 202.656677,
+    "s3": -24.443336
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 34.22,
-    "sma20": 103.704005,
-    "sma50": 131.738401,
-    "sma200": 130.2567,
-    "ema12": 90.286202,
-    "ema26": 105.618877,
-    "macd": -15.332674,
-    "macdSignal": -14.300723,
-    "macdHistogram": -1.031952,
-    "bollingerUpper": 146.944551,
-    "bollingerMiddle": 103.704005,
-    "bollingerLower": 60.463459,
-    "bollingerBandwidth": 0.8339,
+    "rsi14": 33.86,
+    "sma20": 103.6845,
+    "sma50": 131.730599,
+    "sma200": 130.25475,
+    "ema12": 90.226187,
+    "ema26": 105.589981,
+    "macd": -15.363793,
+    "macdSignal": -14.306947,
+    "macdHistogram": -1.056847,
+    "bollingerUpper": 146.957709,
+    "bollingerMiddle": 103.6845,
+    "bollingerLower": 60.411292,
+    "bollingerBandwidth": 0.8347,
     "atr14": 8.470413,
-    "stochK": 28.66,
-    "stochD": 21.37
+    "stochK": 27.93,
+    "stochD": 21.13
   }
 }
