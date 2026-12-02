@@ -6,7 +6,7 @@
   "description": "S&P 500",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-02T12:05:47.337Z",
+  "fetchedAt": "2026-12-02T23:50:55.576Z",
   "historicalSnapshotAt": "2026-08-09T21:41:34.506Z",
   "seam": {
     "mode": "merged",
@@ -15,7 +15,7 @@
     "tailMonths": 4,
     "note": "4 bulan terbaru diskalakan ×1.0093 agar sejajar dengan deret historis"
   },
-  "marketPrice": 7404.2,
+  "marketPrice": 7401.26,
   "lastMonthIsPartial": true,
   "count": 304,
   "from": "2001-09",
@@ -1238,7 +1238,7 @@
     },
     {
       "m": "2026-12",
-      "c": 7473.0773289914405
+      "c": 7470.109546130969
     }
   ],
   "monthlyTotal": [
@@ -2456,7 +2456,7 @@
     },
     {
       "m": "2026-12",
-      "c": 7473.0773289914405
+      "c": 7470.109546130969
     }
   ]
 }
