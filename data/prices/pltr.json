@@ -6,7 +6,7 @@
   "description": "Palantir Technologies Inc. Class A",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-02T23:50:55.576Z",
+  "fetchedAt": "2026-12-03T16:11:41.462Z",
   "historicalSnapshotAt": "2026-08-09T21:41:50.043Z",
   "seam": {
     "mode": "merged",
@@ -15,7 +15,7 @@
     "tailMonths": 4,
     "note": "4 bulan terbaru diskalakan ×0.9229 agar sejajar dengan deret historis"
   },
-  "marketPrice": 183.84,
+  "marketPrice": 183.405,
   "lastMonthIsPartial": true,
   "count": 76,
   "from": "2020-09",
@@ -326,7 +326,7 @@
     },
     {
       "m": "2026-12",
-      "c": 169.66582756537258
+      "c": 169.2643685671246
     }
   ],
   "monthlyTotal": [
@@ -632,7 +632,7 @@
     },
     {
       "m": "2026-12",
-      "c": 169.66582756537258
+      "c": 169.2643685671246
     }
   ]
 }

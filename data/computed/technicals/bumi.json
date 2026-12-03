@@ -2,21 +2,26 @@
   "id": "bumi",
   "symbol": "BUMI",
   "currency": "IDR",
-  "generatedAt": "2026-12-02T23:51:20.863Z",
-  "price": 147,
+  "generatedAt": "2026-12-03T16:12:07.111Z",
+  "price": 151,
   "dataFrom": "2001-07",
   "dailyBars": 476,
   "allTimeHigh": {
     "price": 8750,
     "at": "2008-06",
-    "distancePct": -98.32
+    "distancePct": -98.27
   },
   "allTimeLow": {
     "price": 15,
     "at": "2002-09",
-    "distancePct": 880
+    "distancePct": 906.67
   },
   "supports": [
+    {
+      "price": 148,
+      "touches": 1,
+      "lastTouch": "2025-06-12"
+    },
     {
       "price": 140,
       "touches": 1,
@@ -31,19 +36,9 @@
       "price": 128.333333,
       "touches": 3,
       "lastTouch": "2026-07-01"
-    },
-    {
-      "price": 126,
-      "touches": 2,
-      "lastTouch": "2026-06-08"
     }
   ],
   "resistances": [
-    {
-      "price": 148,
-      "touches": 1,
-      "lastTouch": "2025-06-12"
-    },
     {
       "price": 154,
       "touches": 1,
@@ -58,6 +53,11 @@
       "price": 167.5,
       "touches": 2,
       "lastTouch": "2026-10-02"
+    },
+    {
+      "price": 174,
+      "touches": 1,
+      "lastTouch": "2026-08-14"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 59.62,
-    "sma20": 128.9,
-    "sma50": 143.52,
-    "sma200": 186.545,
-    "ema12": 136.623005,
-    "ema26": 135.359447,
-    "macd": 1.263558,
-    "macdSignal": -3.077443,
-    "macdHistogram": 4.341001,
-    "bollingerUpper": 150.065066,
-    "bollingerMiddle": 128.9,
-    "bollingerLower": 107.734934,
-    "bollingerBandwidth": 0.3284,
-    "atr14": 9.05514,
-    "stochK": 83.33,
-    "stochD": 89.71
+    "rsi14": 62.18,
+    "sma20": 130.55,
+    "sma50": 142.84,
+    "sma200": 185.98,
+    "ema12": 138.83485,
+    "ema26": 136.518007,
+    "macd": 2.316844,
+    "macdSignal": -1.998586,
+    "macdHistogram": 4.315429,
+    "bollingerUpper": 153.155088,
+    "bollingerMiddle": 130.55,
+    "bollingerLower": 107.944912,
+    "bollingerBandwidth": 0.3463,
+    "atr14": 8.979773,
+    "stochK": 89.47,
+    "stochD": 88.16
   }
 }

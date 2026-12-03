@@ -6,7 +6,7 @@
   "description": "Ethereum all time history index",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-02T23:50:55.576Z",
+  "fetchedAt": "2026-12-03T16:11:41.462Z",
   "historicalSnapshotAt": "2026-08-09T21:41:40.731Z",
   "seam": {
     "mode": "merged",
@@ -15,7 +15,7 @@
     "tailMonths": 4,
     "note": "4 bulan terbaru diskalakan ×0.7798 agar sejajar dengan deret historis"
   },
-  "marketPrice": 1645.44,
+  "marketPrice": 1610.64,
   "lastMonthIsPartial": true,
   "count": 137,
   "from": "2015-08",
@@ -570,7 +570,7 @@
     },
     {
       "m": "2026-12",
-      "c": 1283.1764470408832
+      "c": 1256.038144845417
     }
   ],
   "monthlyTotal": [
@@ -1120,7 +1120,7 @@
     },
     {
       "m": "2026-12",
-      "c": 1283.1764470408832
+      "c": 1256.038144845417
     }
   ]
 }

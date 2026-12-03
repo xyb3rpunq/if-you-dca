@@ -2,21 +2,31 @@
   "id": "silver",
   "symbol": "XAGUSD",
   "currency": "USD",
-  "generatedAt": "2026-12-02T23:51:20.863Z",
-  "price": 44.585,
+  "generatedAt": "2026-12-03T16:12:07.111Z",
+  "price": 46.69,
   "dataFrom": "2000-09",
   "dailyBars": 504,
   "allTimeHigh": {
     "price": 121.300003,
     "at": "2026-01",
-    "distancePct": -63.24
+    "distancePct": -61.51
   },
   "allTimeLow": {
     "price": 4.026,
     "at": "2001-11",
-    "distancePct": 1007.43
+    "distancePct": 1059.71
   },
   "supports": [
+    {
+      "price": 45.845001,
+      "touches": 1,
+      "lastTouch": "2025-10-27"
+    },
+    {
+      "price": 40.051998,
+      "touches": 1,
+      "lastTouch": "2026-11-25"
+    },
     {
       "price": 39.41,
       "touches": 1,
@@ -26,24 +36,9 @@
       "price": 38.879999,
       "touches": 2,
       "lastTouch": "2025-08-08"
-    },
-    {
-      "price": 37.230001,
-      "touches": 2,
-      "lastTouch": "2025-08-19"
-    },
-    {
-      "price": 36.5165,
-      "touches": 2,
-      "lastTouch": "2025-08-01"
     }
   ],
   "resistances": [
-    {
-      "price": 45.845001,
-      "touches": 1,
-      "lastTouch": "2025-10-27"
-    },
     {
       "price": 48.451667,
       "touches": 3,
@@ -58,6 +53,11 @@
       "price": 54.200001,
       "touches": 1,
       "lastTouch": "2025-11-13"
+    },
+    {
+      "price": 55.2575,
+      "touches": 2,
+      "lastTouch": "2026-10-14"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-10",
   "indicators": {
-    "rsi14": 41.45,
-    "sma20": 46.62785,
-    "sma50": 53.23426,
-    "sma200": 66.248895,
-    "ema12": 44.245318,
-    "ema26": 47.462761,
-    "macd": -3.217443,
-    "macdSignal": -3.39839,
-    "macdHistogram": 0.180948,
-    "bollingerUpper": 55.139782,
-    "bollingerMiddle": 46.62785,
-    "bollingerLower": 38.115918,
-    "bollingerBandwidth": 0.3651,
-    "atr14": 1.832714,
-    "stochK": 43.45,
-    "stochD": 30
+    "rsi14": 47.62,
+    "sma20": 46.33895,
+    "sma50": 52.87346,
+    "sma200": 66.09306,
+    "ema12": 44.576121,
+    "ema26": 47.381651,
+    "macd": -2.80553,
+    "macdSignal": -3.28426,
+    "macdHistogram": 0.47873,
+    "bollingerUpper": 54.487309,
+    "bollingerMiddle": 46.33895,
+    "bollingerLower": 38.190591,
+    "bollingerBandwidth": 0.3517,
+    "atr14": 1.920944,
+    "stochK": 68.98,
+    "stochD": 44.1
   }
 }
