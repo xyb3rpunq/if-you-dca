@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T02:50:50.892Z",
+  "generatedAt": "2026-12-04T09:26:15.023Z",
   "latestMonth": "2026-12",
   "baseCurrency": "IDR",
   "contribution": 1000000,
   "assetCount": 25,
-  "fxRate": 18596.11,
+  "fxRate": 18564.83,
   "sources": [
     "tradingview+yahoo"
   ],
@@ -12,7 +12,7 @@
     "source": "World Bank — FP.CPI.TOTL (Indonesia)",
     "latestActualYear": 2025,
     "estimatedFrom": "2025-08",
-    "fetchedAt": "2026-12-04T02:50:50.506Z"
+    "fetchedAt": "2026-12-04T09:26:14.806Z"
   },
   "dividendCoverage": 16,
   "anomalies": {},
@@ -24,8 +24,8 @@
     "basis": "total",
     "contributionPerAsset": 1000000,
     "totalInvested": 240000000,
-    "currentValue": 431839247,
-    "totalReturnPct": 79.933,
-    "xirr": 0.114686
+    "currentValue": 432988477,
+    "totalReturnPct": 80.412,
+    "xirr": 0.115192
   }
 }
