@@ -2,26 +2,21 @@
   "id": "spx",
   "symbol": "SPX",
   "currency": "USD",
-  "generatedAt": "2026-12-04T13:51:26.866Z",
-  "price": 7405.98,
+  "generatedAt": "2026-12-04T21:45:45.885Z",
+  "price": 7297.07,
   "dataFrom": "1997-01",
   "dailyBars": 501,
   "allTimeHigh": {
     "price": 7844.52002,
     "at": "2026-10",
-    "distancePct": -5.59
+    "distancePct": -6.98
   },
   "allTimeLow": {
     "price": 666.789978,
     "at": "2009-03",
-    "distancePct": 1010.69
+    "distancePct": 994.36
   },
   "supports": [
-    {
-      "price": 7386.084961,
-      "touches": 2,
-      "lastTouch": "2026-11-05"
-    },
     {
       "price": 7294.907593,
       "touches": 4,
@@ -36,9 +31,19 @@
       "price": 6880.136035,
       "touches": 5,
       "lastTouch": "2026-11-20"
+    },
+    {
+      "price": 6754.868327,
+      "touches": 6,
+      "lastTouch": "2026-02-17"
     }
   ],
   "resistances": [
+    {
+      "price": 7386.084961,
+      "touches": 2,
+      "lastTouch": "2026-11-05"
+    },
     {
       "price": 7568.715007,
       "touches": 6,
@@ -66,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 49.46,
-    "sma20": 7360.828955,
-    "sma50": 7569.127402,
-    "sma200": 7365.084512,
-    "ema12": 7343.800488,
-    "ema26": 7412.108749,
-    "macd": -68.308261,
-    "macdSignal": -93.265125,
-    "macdHistogram": 24.956865,
-    "bollingerUpper": 7691.547354,
-    "bollingerMiddle": 7360.828955,
-    "bollingerLower": 7030.110556,
-    "bollingerBandwidth": 0.0899,
-    "atr14": 130.137634,
-    "stochK": 70.8,
-    "stochD": 68.62
+    "rsi14": 44.68,
+    "sma20": 7357.995947,
+    "sma50": 7560.986201,
+    "sma200": 7367.26041,
+    "ema12": 7336.611155,
+    "ema26": 7403.587347,
+    "macd": -66.976192,
+    "macdSignal": -88.007339,
+    "macdHistogram": 21.031147,
+    "bollingerUpper": 7689.877736,
+    "bollingerMiddle": 7357.995947,
+    "bollingerLower": 7026.114158,
+    "bollingerBandwidth": 0.0902,
+    "atr14": 130.612073,
+    "stochK": 65.47,
+    "stochD": 67.87
   }
 }
