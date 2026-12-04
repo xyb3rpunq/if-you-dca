@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:27:43.627Z",
+  "generatedAt": "2026-12-04T13:52:59.338Z",
   "available": true,
   "provider": "yahoo-finance",
   "coverage": "18/18",
@@ -27,7 +27,7 @@
       "operatingMargin": 0.33321,
       "profitMargin": 0.50031,
       "revenueGrowth": 0.247,
-      "earningsGrowth": -0.253,
+      "earningsGrowth": -0.262,
       "debtToEquity": 0.22187,
       "currentRatio": 2.786,
       "quickRatio": 2.512,
@@ -131,7 +131,7 @@
       },
       "ticker": "GOOG",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "mu": {
       "price": 761.1,
@@ -259,7 +259,7 @@
       },
       "ticker": "MU",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "aapl": {
       "price": 346.85,
@@ -387,23 +387,23 @@
       },
       "ticker": "AAPL",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "nvda": {
       "price": 150.57,
       "marketCap": 3635813810176,
-      "pe": 16.172932,
+      "pe": 16.295456,
       "forwardPe": 9.067598,
       "pb": 13.611463,
       "bookValueConverted": false,
       "bookValueNote": null,
       "ps": 10.049014,
       "peg": 0.17,
-      "eps": 9.31,
+      "eps": 9.24,
       "forwardEps": 16.60528,
       "bookValuePerShare": 11.062,
       "enterpriseValue": 3570057347072,
-      "earningsYield": 0.061832,
+      "earningsYield": 0.061367,
       "freeCashflowYield": 0.027296,
       "roe": 1.17364,
       "roa": 0.56036,
@@ -515,23 +515,23 @@
       },
       "ticker": "NVDA",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "orcl": {
       "price": 107.69,
       "marketCap": 335745974272,
-      "pe": 16.800312,
+      "pe": 16.87931,
       "forwardPe": 9.737938,
       "pb": 5.26756,
       "bookValueConverted": false,
       "bookValueNote": null,
       "ps": 4.677691,
       "peg": 2.67,
-      "eps": 6.41,
+      "eps": 6.38,
       "forwardEps": 11.05881,
       "bookValuePerShare": 20.444,
       "enterpriseValue": 463070134272,
-      "earningsYield": 0.059523,
+      "earningsYield": 0.059244,
       "freeCashflowYield": -0.136572,
       "roe": 0.41192,
       "roa": 0.06357,
@@ -643,7 +643,7 @@
       },
       "ticker": "ORCL",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "mstr": {
       "price": 70.96,
@@ -655,7 +655,7 @@
       "bookValueNote": null,
       "ps": 61.01723,
       "peg": null,
-      "eps": -44.2,
+      "eps": -52.33,
       "forwardEps": 17.24,
       "bookValuePerShare": 131.384,
       "enterpriseValue": 43896848384,
@@ -771,7 +771,7 @@
       },
       "ticker": "MSTR",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "pltr": {
       "price": 181.77,
@@ -899,7 +899,7 @@
       },
       "ticker": "PLTR",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "bbca": {
       "price": 6100,
@@ -1027,7 +1027,7 @@
       },
       "ticker": "BBCA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "bmri": {
       "price": 4000,
@@ -1155,7 +1155,7 @@
       },
       "ticker": "BMRI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "hrta": {
       "price": 1340,
@@ -1283,7 +1283,7 @@
       },
       "ticker": "HRTA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "bumi": {
       "price": 146,
@@ -1411,7 +1411,7 @@
       },
       "ticker": "BUMI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "arci": {
       "price": 865,
@@ -1539,7 +1539,7 @@
       },
       "ticker": "ARCI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "untr": {
       "price": 24575,
@@ -1667,7 +1667,7 @@
       },
       "ticker": "UNTR.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "asii": {
       "price": 5700,
@@ -1795,7 +1795,7 @@
       },
       "ticker": "ASII.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "bbni": {
       "price": 3640,
@@ -1923,7 +1923,7 @@
       },
       "ticker": "BBNI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "adro": {
       "price": 2600,
@@ -2051,7 +2051,7 @@
       },
       "ticker": "ADRO.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "indf": {
       "price": 7425,
@@ -2179,7 +2179,7 @@
       },
       "ticker": "INDF.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     },
     "antm": {
       "price": 2770,
@@ -2307,7 +2307,7 @@
       },
       "ticker": "ANTM.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-04T09:27:43.627Z"
+      "fetchedAt": "2026-12-04T13:52:59.338Z"
     }
   }
 }
