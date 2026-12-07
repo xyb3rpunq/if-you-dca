@@ -2,26 +2,21 @@
   "id": "adro",
   "symbol": "ADRO",
   "currency": "IDR",
-  "generatedAt": "2026-12-05T11:18:32.696Z",
-  "price": 2600,
+  "generatedAt": "2026-12-07T10:58:20.024Z",
+  "price": 2570,
   "dataFrom": "2008-08",
-  "dailyBars": 476,
+  "dailyBars": 474,
   "allTimeHigh": {
     "price": 4300,
     "at": "2024-11",
-    "distancePct": -39.53
+    "distancePct": -40.23
   },
   "allTimeLow": {
     "price": 437,
     "at": "2016-01",
-    "distancePct": 494.97
+    "distancePct": 488.1
   },
   "supports": [
-    {
-      "price": 2570,
-      "touches": 2,
-      "lastTouch": "2026-08-06"
-    },
     {
       "price": 2523.333333,
       "touches": 3,
@@ -36,9 +31,19 @@
       "price": 2430,
       "touches": 2,
       "lastTouch": "2026-01-26"
+    },
+    {
+      "price": 2392.5,
+      "touches": 4,
+      "lastTouch": "2026-10-01"
     }
   ],
   "resistances": [
+    {
+      "price": 2600,
+      "touches": 1,
+      "lastTouch": "2026-05-12"
+    },
     {
       "price": 2650,
       "touches": 1,
@@ -66,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 65.85,
-    "sma20": 2425,
-    "sma50": 2435.6,
-    "sma200": 2443.5,
-    "ema12": 2494.505073,
-    "ema26": 2451.609208,
-    "macd": 42.895865,
-    "macdSignal": 10.264109,
-    "macdHistogram": 32.631756,
-    "bollingerUpper": 2631.542974,
-    "bollingerMiddle": 2425,
-    "bollingerLower": 2218.457026,
-    "bollingerBandwidth": 0.1703,
-    "atr14": 70.183914,
-    "stochK": 91.18,
-    "stochD": 92.16
+    "rsi14": 61.9,
+    "sma20": 2437,
+    "sma50": 2435.2,
+    "sma200": 2445.85,
+    "ema12": 2506.119677,
+    "ema26": 2460.378896,
+    "macd": 45.74078,
+    "macdSignal": 17.359443,
+    "macdHistogram": 28.381337,
+    "bollingerUpper": 2647.912304,
+    "bollingerMiddle": 2437,
+    "bollingerLower": 2226.087696,
+    "bollingerBandwidth": 0.1731,
+    "atr14": 69.456491,
+    "stochK": 82.35,
+    "stochD": 89.22
   }
 }
