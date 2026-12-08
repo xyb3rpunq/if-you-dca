@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-07T10:59:50.149Z",
+  "generatedAt": "2026-12-08T03:18:28.875Z",
   "available": true,
   "provider": "yahoo-finance",
   "coverage": "18/18",
   "note": "Yahoo Finance dipakai karena meliput ticker .JK, yang tidak dijangkau tier gratis Financial Modeling Prep maupun Finnhub. Tidak memerlukan API key.",
   "assets": {
     "goog": {
-      "price": 281.75,
-      "marketCap": 3463834501120,
-      "pe": 14.712794,
-      "forwardPe": 18.418186,
-      "pb": 5.252023,
+      "price": 283.98,
+      "marketCap": 3491250044928,
+      "pe": 14.829244,
+      "forwardPe": 18.563963,
+      "pb": 5.293591,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 7.352684,
+      "ps": 7.410879,
       "peg": 0.5,
       "eps": 19.15,
       "forwardEps": 15.29738,
       "bookValuePerShare": 53.646,
-      "enterpriseValue": 3367090520064,
-      "earningsYield": 0.067968,
-      "freeCashflowYield": -0.000336,
+      "enterpriseValue": 3394506063872,
+      "earningsYield": 0.067434,
+      "freeCashflowYield": -0.000333,
       "roe": 0.44286,
       "roa": 0.12743,
       "grossMargin": 0.60857,
@@ -56,24 +56,7 @@
             "value": 59972000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 402836000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 350018000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 307394000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 282836000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -131,24 +114,24 @@
       },
       "ticker": "GOOG",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "mu": {
-      "price": 727.08,
-      "marketCap": 825188024320,
-      "pe": 9.781784,
-      "forwardPe": 3.548217,
-      "pb": 5.942624,
+      "price": 678.12,
+      "marketCap": 769621622784,
+      "pe": 9.123099,
+      "forwardPe": 3.312376,
+      "pb": 5.54246,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 6.195664,
+      "ps": 5.778461,
       "peg": 0.14,
       "eps": 74.33,
-      "forwardEps": 204.91415,
+      "forwardEps": 204.72311,
       "bookValuePerShare": 122.35,
-      "enterpriseValue": 784380198912,
-      "earningsYield": 0.102231,
-      "freeCashflowYield": 0.035313,
+      "enterpriseValue": 728985698304,
+      "earningsYield": 0.109612,
+      "freeCashflowYield": 0.037863,
       "roe": 0.8826,
       "roa": 0.44557,
       "grossMargin": 0.80716,
@@ -184,24 +167,7 @@
             "value": -5833000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1788134400,
-            "value": 133188000000
-          },
-          {
-            "endDate": 1756598400,
-            "value": 37378000000
-          },
-          {
-            "endDate": 1725062400,
-            "value": 25111000000
-          },
-          {
-            "endDate": 1693440000,
-            "value": 15540000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1788134400,
@@ -259,24 +225,24 @@
       },
       "ticker": "MU",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "aapl": {
-      "price": 345.87,
-      "marketCap": 5026245771264,
-      "pe": 38.51559,
-      "forwardPe": 32.713406,
-      "pb": 44.842474,
+      "price": 349.46,
+      "marketCap": 5078416097280,
+      "pe": 38.915367,
+      "forwardPe": 33.044018,
+      "pb": 45.307922,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 10.496844,
+      "ps": 10.605797,
       "peg": 3.92,
       "eps": 8.98,
-      "forwardEps": 10.57273,
+      "forwardEps": 10.57559,
       "bookValuePerShare": 7.713,
-      "enterpriseValue": 5064002895872,
-      "earningsYield": 0.025964,
-      "freeCashflowYield": 0.021021,
+      "enterpriseValue": 5116173221888,
+      "earningsYield": 0.025697,
+      "freeCashflowYield": 0.020805,
       "roe": 1.42257,
       "roa": 0.25868,
       "grossMargin": 0.48786,
@@ -312,24 +278,7 @@
             "value": 96995000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1790726400,
-            "value": 478834000000
-          },
-          {
-            "endDate": 1759190400,
-            "value": 416161000000
-          },
-          {
-            "endDate": 1727654400,
-            "value": 391035000000
-          },
-          {
-            "endDate": 1696032000,
-            "value": 383285000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1790726400,
@@ -387,24 +336,24 @@
       },
       "ticker": "AAPL",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "nvda": {
-      "price": 138.81,
-      "marketCap": 3351845011456,
-      "pe": 14.909774,
-      "forwardPe": 8.359389,
-      "pb": 12.548364,
+      "price": 130.87,
+      "marketCap": 3160117608448,
+      "pe": 14.056927,
+      "forwardPe": 7.881228,
+      "pb": 11.830591,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 9.264154,
+      "ps": 8.73424,
       "peg": 0.17,
       "eps": 9.31,
       "forwardEps": 16.60528,
       "bookValuePerShare": 11.062,
-      "enterpriseValue": 3286570893312,
-      "earningsYield": 0.06707,
-      "freeCashflowYield": 0.029608,
+      "enterpriseValue": 3095169335296,
+      "earningsYield": 0.071139,
+      "freeCashflowYield": 0.031404,
       "roe": 1.17364,
       "roa": 0.56036,
       "grossMargin": 0.74921,
@@ -440,24 +389,7 @@
             "value": 4368000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1769817600,
-            "value": 215938000000
-          },
-          {
-            "endDate": 1738281600,
-            "value": 130497000000
-          },
-          {
-            "endDate": 1706659200,
-            "value": 60922000000
-          },
-          {
-            "endDate": 1675123200,
-            "value": 26974000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1769817600,
@@ -515,24 +447,24 @@
       },
       "ticker": "NVDA",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "orcl": {
-      "price": 97.52,
-      "marketCap": 304038871040,
-      "pe": 15.285266,
-      "forwardPe": 8.818308,
-      "pb": 4.770104,
+      "price": 94.8,
+      "marketCap": 295558742016,
+      "pe": 15.290323,
+      "forwardPe": 8.572351,
+      "pb": 4.637057,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 4.23594,
+      "ps": 4.117794,
       "peg": 2.68,
-      "eps": 6.38,
+      "eps": 6.2,
       "forwardEps": 11.05881,
       "bookValuePerShare": 20.444,
-      "enterpriseValue": 432318742528,
-      "earningsYield": 0.065422,
-      "freeCashflowYield": -0.150815,
+      "enterpriseValue": 424094171136,
+      "earningsYield": 0.065401,
+      "freeCashflowYield": -0.155142,
       "roe": 0.41192,
       "roa": 0.06357,
       "grossMargin": 0.63957,
@@ -568,24 +500,7 @@
             "value": 8503000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1780185600,
-            "value": 67357000000
-          },
-          {
-            "endDate": 1748649600,
-            "value": 57399000000
-          },
-          {
-            "endDate": 1717113600,
-            "value": 52961000000
-          },
-          {
-            "endDate": 1685491200,
-            "value": 49954000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1780185600,
@@ -643,24 +558,24 @@
       },
       "ticker": "ORCL",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "mstr": {
-      "price": 64.4,
-      "marketCap": 27415916544,
+      "price": 65.07,
+      "marketCap": 27701143552,
       "pe": null,
-      "forwardPe": 3.735499,
-      "pb": 0.490166,
+      "forwardPe": 3.774362,
+      "pb": 0.495266,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 55.376404,
+      "ps": 55.952522,
       "peg": null,
-      "eps": -52.33,
+      "eps": -52.87,
       "forwardEps": 17.24,
       "bookValuePerShare": 131.384,
-      "enterpriseValue": 41126199296,
+      "enterpriseValue": 41409179648,
       "earningsYield": null,
-      "freeCashflowYield": -0.118199,
+      "freeCashflowYield": -0.116982,
       "roe": -0.21587,
       "roa": -0.04516,
       "grossMargin": 0.67836,
@@ -696,24 +611,7 @@
             "value": -1469797000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 477233000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 463456000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 496261000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 499264000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -771,24 +669,24 @@
       },
       "ticker": "MSTR",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "pltr": {
-      "price": 177.92,
-      "marketCap": 428697812992,
-      "pe": 119.40939,
-      "forwardPe": 69.91238,
-      "pb": 38.172066,
+      "price": 177.56,
+      "marketCap": 427830378496,
+      "pe": 119.167786,
+      "forwardPe": 69.77091,
+      "pb": 38.094829,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 58.820324,
+      "ps": 58.701305,
       "peg": 1.23,
       "eps": 1.49,
       "forwardEps": 2.5449,
       "bookValuePerShare": 4.661,
-      "enterpriseValue": 418478653440,
-      "earningsYield": 0.008375,
-      "freeCashflowYield": 0.006187,
+      "enterpriseValue": 417611218944,
+      "earningsYield": 0.008392,
+      "freeCashflowYield": 0.0062,
       "roe": 0.40907,
       "roa": 0.19314,
       "grossMargin": 0.84744,
@@ -824,24 +722,7 @@
             "value": -373705000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 4475446000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 2865507000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 2225012000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 1905871000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -899,23 +780,23 @@
       },
       "ticker": "PLTR",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "bbca": {
-      "price": 6050,
-      "marketCap": 743192618074112,
-      "pe": 12.52588,
-      "forwardPe": 12.539379,
-      "pb": 2.622236,
+      "price": 6025,
+      "marketCap": 740121582239744,
+      "pe": 12.47412,
+      "forwardPe": 12.487564,
+      "pb": 2.611401,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 6.67426,
+      "ps": 6.646681,
       "peg": 0.87,
       "eps": 483,
       "forwardEps": 482.48,
       "bookValuePerShare": 2307.191,
-      "enterpriseValue": 656439110533120,
-      "earningsYield": 0.079835,
+      "enterpriseValue": 650297038864384,
+      "earningsYield": 0.080166,
       "freeCashflowYield": null,
       "roe": 0.21199,
       "roa": 0.03735,
@@ -952,24 +833,7 @@
             "value": 40735722000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 114319648000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 108796625000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 100485975000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 89523508000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1027,7 +891,7 @@
       },
       "ticker": "BBCA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "bmri": {
       "price": 3960,
@@ -1042,7 +906,7 @@
       "eps": 687.11,
       "forwardEps": 663.48,
       "bookValuePerShare": 3150.444,
-      "enterpriseValue": 503072539279360,
+      "enterpriseValue": 499339206066176,
       "earningsYield": 0.173513,
       "freeCashflowYield": null,
       "roe": 0.21758,
@@ -1080,24 +944,7 @@
             "value": 41170637000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 140173049000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 134799086000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 124193814000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 115633384000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1155,24 +1002,24 @@
       },
       "ticker": "BMRI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "hrta": {
-      "price": 1410,
-      "marketCap": 6493420126208,
-      "pe": 4.988854,
+      "price": 1405,
+      "marketCap": 6470393397248,
+      "pe": 4.971164,
       "forwardPe": null,
-      "pb": 1.650488,
+      "pb": 1.644635,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.101393,
+      "ps": 0.101034,
       "peg": 0.1,
       "eps": 282.63,
       "forwardEps": null,
       "bookValuePerShare": 854.293,
-      "enterpriseValue": 8975904931840,
-      "earningsYield": 0.200447,
-      "freeCashflowYield": 0.001919,
+      "enterpriseValue": 9298273894400,
+      "earningsYield": 0.20116,
+      "freeCashflowYield": 0.001926,
       "roe": 0.3847,
       "roa": 0.13561,
       "grossMargin": 0.03759,
@@ -1208,24 +1055,7 @@
             "value": 253521017628
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 44548424151152
-          },
-          {
-            "endDate": 1735603200,
-            "value": 18228628989765
-          },
-          {
-            "endDate": 1703980800,
-            "value": 12857028724562
-          },
-          {
-            "endDate": 1672444800,
-            "value": 6918453560506
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1283,23 +1113,23 @@
       },
       "ticker": "HRTA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "bumi": {
-      "price": 143,
-      "marketCap": 53100962381824,
-      "pe": 25.85895,
+      "price": 147,
+      "marketCap": 54586303840256,
+      "pe": 26.582277,
       "forwardPe": null,
-      "pb": 1.927255,
+      "pb": 1.98776,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18550",
-      "ps": 1.56619,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18488",
+      "ps": 1.615359,
       "peg": 0.38,
       "eps": 5.53,
       "forwardEps": null,
-      "bookValuePerShare": 74.19879,
-      "enterpriseValue": 54216869543936,
-      "earningsYield": 0.038671,
+      "bookValuePerShare": 73.952604,
+      "enterpriseValue": 53102862401536,
+      "earningsYield": 0.037619,
       "freeCashflowYield": -0.000003,
       "roe": 0.08073,
       "roa": 0.03241,
@@ -1336,24 +1166,7 @@
             "value": 547164500
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 1424767199
-          },
-          {
-            "endDate": 1735603200,
-            "value": 1359679473
-          },
-          {
-            "endDate": 1703980800,
-            "value": 1679948765
-          },
-          {
-            "endDate": 1672444800,
-            "value": 1830079927
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1411,23 +1224,23 @@
       },
       "ticker": "BUMI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "arci": {
-      "price": 900,
-      "marketCap": 22711499751424,
-      "pe": 9.073495,
+      "price": 895,
+      "marketCap": 22585324601344,
+      "pe": 9.023087,
       "forwardPe": null,
-      "pb": 3.032394,
+      "pb": 3.025586,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18550",
-      "ps": 1.953539,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18488",
+      "ps": 1.949154,
       "peg": 0.52,
       "eps": 99.19,
       "forwardEps": null,
-      "bookValuePerShare": 296.795159,
-      "enterpriseValue": 21828753948672,
-      "earningsYield": 0.110211,
+      "bookValuePerShare": 295.810416,
+      "enterpriseValue": 22711977902080,
+      "earningsYield": 0.110827,
       "freeCashflowYield": -0.000001,
       "roe": 0.36055,
       "roa": 0.1551,
@@ -1464,24 +1277,7 @@
             "value": 14550684
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 496229823
-          },
-          {
-            "endDate": 1735603200,
-            "value": 287618877
-          },
-          {
-            "endDate": 1703980800,
-            "value": 249630768
-          },
-          {
-            "endDate": 1672444800,
-            "value": 216476272
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1539,24 +1335,24 @@
       },
       "ticker": "ARCI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "untr": {
-      "price": 24375,
-      "marketCap": 83691254579200,
-      "pe": 11.104835,
-      "forwardPe": 4.904801,
-      "pb": 0.848077,
+      "price": 24550,
+      "marketCap": 84292113793024,
+      "pe": 11.276314,
+      "forwardPe": 4.940015,
+      "pb": 0.854166,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.690692,
+      "ps": 0.69565,
       "peg": 2.75,
-      "eps": 2194.99,
+      "eps": 2177.13,
       "forwardEps": 4969.62,
       "bookValuePerShare": 28741.498,
-      "enterpriseValue": 94115232481280,
-      "earningsYield": 0.090051,
-      "freeCashflowYield": 0.110144,
+      "enterpriseValue": 93428532641792,
+      "earningsYield": 0.088681,
+      "freeCashflowYield": 0.109359,
       "roe": 0.0741,
       "roa": 0.0542,
       "grossMargin": 0.21092,
@@ -1592,24 +1388,7 @@
             "value": 21005105000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 131300810000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 134426998000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 128583264000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 123607460000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1667,24 +1446,24 @@
       },
       "ticker": "UNTR.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "asii": {
-      "price": 5650,
-      "marketCap": 224234924146688,
-      "pe": 7.573727,
-      "forwardPe": 7.358112,
-      "pb": 0.941756,
+      "price": 5675,
+      "marketCap": 225227111923712,
+      "pe": 7.674519,
+      "forwardPe": 7.39067,
+      "pb": 0.945923,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.692825,
+      "ps": 0.695891,
       "peg": 0.63,
-      "eps": 746,
+      "eps": 739.46,
       "forwardEps": 767.86,
       "bookValuePerShare": 5999.431,
-      "enterpriseValue": 349057293746176,
-      "earningsYield": 0.132035,
-      "freeCashflowYield": 0.101135,
+      "enterpriseValue": 347072918192128,
+      "earningsYield": 0.130301,
+      "freeCashflowYield": 0.100689,
       "roe": 0.11631,
       "roa": 0.04348,
       "grossMargin": 0.1923,
@@ -1720,24 +1499,7 @@
             "value": 28944000000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 323392000000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 328480000000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 316565000000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 301379000000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1795,23 +1557,23 @@
       },
       "ticker": "ASII.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "bbni": {
-      "price": 3600,
-      "marketCap": 134219196006400,
-      "pe": 6.382979,
-      "forwardPe": 5.336891,
-      "pb": 0.789814,
+      "price": 3570,
+      "marketCap": 133100709347328,
+      "pe": 6.329787,
+      "forwardPe": 5.292417,
+      "pb": 0.783233,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 2.508654,
+      "ps": 2.487748,
       "peg": 0.25,
       "eps": 564,
       "forwardEps": 674.55,
       "bookValuePerShare": 4558.033,
-      "enterpriseValue": -35750615711744,
-      "earningsYield": 0.156667,
+      "enterpriseValue": -35773764075520,
+      "earningsYield": 0.157983,
       "freeCashflowYield": null,
       "roe": 0.1216,
       "roa": 0.01529,
@@ -1848,24 +1610,7 @@
             "value": 18312054000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 57909918000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 56347695000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 56389769000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 56608758000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -1923,23 +1668,23 @@
       },
       "ticker": "BBNI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "adro": {
-      "price": 2570,
-      "marketCap": 74017268563968,
-      "pe": 6.483677,
-      "forwardPe": 4.977148,
-      "pb": 0.791696,
+      "price": 2560,
+      "marketCap": 73729262485504,
+      "pe": 6.458449,
+      "forwardPe": 4.957781,
+      "pb": 0.79124,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18550",
-      "ps": 1.644192,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18488",
+      "ps": 1.643247,
       "peg": 0.66,
       "eps": 396.38,
       "forwardEps": 516.36,
-      "bookValuePerShare": 3246.197053,
-      "enterpriseValue": 74881672675328,
-      "earningsYield": 0.154233,
+      "bookValuePerShare": 3235.426424,
+      "enterpriseValue": 74017654439936,
+      "earningsYield": 0.154836,
       "freeCashflowYield": 0.000002,
       "roe": 0.14188,
       "roa": 0.07454,
@@ -1976,24 +1721,7 @@
             "value": 2493080000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 1873528000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 2078689000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 2135412000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 8102399000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -2051,24 +1779,24 @@
       },
       "ticker": "ADRO.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "indf": {
-      "price": 7300,
-      "marketCap": 64097110458368,
-      "pe": 6.008231,
-      "forwardPe": 5.615341,
-      "pb": 0.802614,
+      "price": 7375,
+      "marketCap": 64755645546496,
+      "pe": 6.069959,
+      "forwardPe": 5.673033,
+      "pb": 0.81086,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.478329,
+      "ps": 0.483244,
       "peg": 1.09,
       "eps": 1215,
       "forwardEps": 1300.01,
       "bookValuePerShare": 9095.28,
-      "enterpriseValue": 130746941440000,
-      "earningsYield": 0.166438,
-      "freeCashflowYield": 0.207985,
+      "enterpriseValue": 129649384357888,
+      "earningsYield": 0.164746,
+      "freeCashflowYield": 0.20587,
       "roe": 0.13095,
       "roa": 0.07239,
       "grossMargin": 0.33176,
@@ -2104,24 +1832,7 @@
             "value": 6359094000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 123493214000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 115786525000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 111703611000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 110830272000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -2179,24 +1890,24 @@
       },
       "ticker": "INDF.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     },
     "antm": {
-      "price": 2800,
-      "marketCap": 67286140452864,
-      "pe": 7.559395,
-      "forwardPe": 19.758661,
-      "pb": 1.696459,
+      "price": 2780,
+      "marketCap": 66805527740416,
+      "pe": 7.425015,
+      "forwardPe": 19.617527,
+      "pb": 1.684341,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.665572,
+      "ps": 0.660818,
       "peg": 0.26,
-      "eps": 370.4,
+      "eps": 374.41,
       "forwardEps": 141.71,
       "bookValuePerShare": 1650.497,
-      "enterpriseValue": 63864112676864,
-      "earningsYield": 0.132286,
-      "freeCashflowYield": 0.034077,
+      "enterpriseValue": 64585033842688,
+      "earningsYield": 0.13468,
+      "freeCashflowYield": 0.034323,
       "roe": 0.28695,
       "roa": 0.1378,
       "grossMargin": 0.19065,
@@ -2232,24 +1943,7 @@
             "value": 3820965000000
           }
         ],
-        "revenue": [
-          {
-            "endDate": 1767139200,
-            "value": 84642439000000
-          },
-          {
-            "endDate": 1735603200,
-            "value": 69192440000000
-          },
-          {
-            "endDate": 1703980800,
-            "value": 41047693000000
-          },
-          {
-            "endDate": 1672444800,
-            "value": 45930356000000
-          }
-        ],
+        "revenue": [],
         "equity": [
           {
             "endDate": 1767139200,
@@ -2307,7 +2001,7 @@
       },
       "ticker": "ANTM.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-07T10:59:50.149Z"
+      "fetchedAt": "2026-12-08T03:18:28.875Z"
     }
   }
 }
