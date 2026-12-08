@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:18:28.875Z",
+  "generatedAt": "2026-12-08T12:49:36.481Z",
   "available": true,
   "provider": "yahoo-finance",
   "coverage": "18/18",
@@ -114,7 +114,7 @@
       },
       "ticker": "GOOG",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "mu": {
       "price": 678.12,
@@ -146,7 +146,7 @@
       "totalDebt": 5178999808,
       "freeCashflow": 29140250624,
       "operatingCashflow": 89674997760,
-      "dividendYield": 0.0008,
+      "dividendYield": 0.0009,
       "payoutRatio": 0.0071,
       "history": {
         "netIncome": [
@@ -225,7 +225,7 @@
       },
       "ticker": "MU",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "aapl": {
       "price": 349.46,
@@ -336,7 +336,7 @@
       },
       "ticker": "AAPL",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "nvda": {
       "price": 130.87,
@@ -368,7 +368,7 @@
       "totalDebt": 38148001792,
       "freeCashflow": 99241377792,
       "operatingCashflow": 158862999552,
-      "dividendYield": 0.0072,
+      "dividendYield": 0.0076,
       "payoutRatio": 0.0354,
       "history": {
         "netIncome": [
@@ -447,23 +447,23 @@
       },
       "ticker": "NVDA",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "orcl": {
       "price": 94.8,
       "marketCap": 295558742016,
-      "pe": 15.290323,
+      "pe": 14.858934,
       "forwardPe": 8.572351,
       "pb": 4.637057,
       "bookValueConverted": false,
       "bookValueNote": null,
       "ps": 4.117794,
       "peg": 2.68,
-      "eps": 6.2,
+      "eps": 6.38,
       "forwardEps": 11.05881,
       "bookValuePerShare": 20.444,
       "enterpriseValue": 424094171136,
-      "earningsYield": 0.065401,
+      "earningsYield": 0.0673,
       "freeCashflowYield": -0.155142,
       "roe": 0.41192,
       "roa": 0.06357,
@@ -479,7 +479,7 @@
       "totalDebt": 169142992896,
       "freeCashflow": -45853626368,
       "operatingCashflow": 46940000256,
-      "dividendYield": 0.0205,
+      "dividendYield": 0.0211,
       "payoutRatio": 0.3135,
       "history": {
         "netIncome": [
@@ -558,24 +558,24 @@
       },
       "ticker": "ORCL",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "mstr": {
       "price": 65.07,
-      "marketCap": 27701143552,
+      "marketCap": 27985588224,
       "pe": null,
       "forwardPe": 3.774362,
       "pb": 0.495266,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 55.952522,
+      "ps": 56.52706,
       "peg": null,
-      "eps": -52.87,
+      "eps": -52.33,
       "forwardEps": 17.24,
       "bookValuePerShare": 131.384,
       "enterpriseValue": 41409179648,
       "earningsYield": null,
-      "freeCashflowYield": -0.116982,
+      "freeCashflowYield": -0.115793,
       "roe": -0.21587,
       "roa": -0.04516,
       "grossMargin": 0.67836,
@@ -669,7 +669,7 @@
       },
       "ticker": "MSTR",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "pltr": {
       "price": 177.56,
@@ -780,23 +780,23 @@
       },
       "ticker": "PLTR",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "bbca": {
-      "price": 6025,
-      "marketCap": 740121582239744,
-      "pe": 12.47412,
-      "forwardPe": 12.487564,
-      "pb": 2.611401,
+      "price": 6050,
+      "marketCap": 743192618074112,
+      "pe": 12.52588,
+      "forwardPe": 12.539379,
+      "pb": 2.622236,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 6.646681,
+      "ps": 6.67426,
       "peg": 0.87,
       "eps": 483,
       "forwardEps": 482.48,
       "bookValuePerShare": 2307.191,
       "enterpriseValue": 650297038864384,
-      "earningsYield": 0.080166,
+      "earningsYield": 0.079835,
       "freeCashflowYield": null,
       "roe": 0.21199,
       "roa": 0.03735,
@@ -812,7 +812,7 @@
       "totalDebt": 2426982891520,
       "freeCashflow": null,
       "operatingCashflow": -35777564114944,
-      "dividendYield": 0.0592,
+      "dividendYield": 0.0597,
       "payoutRatio": 0.7888,
       "history": {
         "netIncome": [
@@ -891,7 +891,7 @@
       },
       "ticker": "BBCA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "bmri": {
       "price": 3960,
@@ -923,7 +923,7 @@
       "totalDebt": 334588823994368,
       "freeCashflow": null,
       "operatingCashflow": -294274046361600,
-      "dividendYield": 0.1357,
+      "dividendYield": 0.1371,
       "payoutRatio": 0.7902,
       "history": {
         "netIncome": [
@@ -1002,24 +1002,24 @@
       },
       "ticker": "BMRI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "hrta": {
-      "price": 1405,
-      "marketCap": 6470393397248,
-      "pe": 4.971164,
+      "price": 1400,
+      "marketCap": 6447367192576,
+      "pe": 4.953473,
       "forwardPe": null,
-      "pb": 1.644635,
+      "pb": 1.638782,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.101034,
+      "ps": 0.100674,
       "peg": 0.1,
       "eps": 282.63,
       "forwardEps": null,
       "bookValuePerShare": 854.293,
       "enterpriseValue": 9298273894400,
-      "earningsYield": 0.20116,
-      "freeCashflowYield": 0.001926,
+      "earningsYield": 0.201879,
+      "freeCashflowYield": 0.001933,
       "roe": 0.3847,
       "roa": 0.13561,
       "grossMargin": 0.03759,
@@ -1034,7 +1034,7 @@
       "totalDebt": 4140302073856,
       "freeCashflow": 12460467200,
       "operatingCashflow": 460468224000,
-      "dividendYield": 0.0299,
+      "dividendYield": 0.0284,
       "payoutRatio": 0.1415,
       "history": {
         "netIncome": [
@@ -1113,21 +1113,21 @@
       },
       "ticker": "HRTA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "bumi": {
       "price": 147,
       "marketCap": 54586303840256,
       "pe": 26.582277,
       "forwardPe": null,
-      "pb": 1.98776,
+      "pb": 1.982243,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18488",
-      "ps": 1.615359,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18540",
+      "ps": 1.610876,
       "peg": 0.38,
       "eps": 5.53,
       "forwardEps": null,
-      "bookValuePerShare": 73.952604,
+      "bookValuePerShare": 74.158431,
       "enterpriseValue": 53102862401536,
       "earningsYield": 0.037619,
       "freeCashflowYield": -0.000003,
@@ -1224,24 +1224,24 @@
       },
       "ticker": "BUMI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "arci": {
-      "price": 895,
-      "marketCap": 22585324601344,
-      "pe": 9.023087,
+      "price": 905,
+      "marketCap": 22837674901504,
+      "pe": 9.123903,
       "forwardPe": null,
-      "pb": 3.025586,
+      "pb": 3.050901,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18488",
-      "ps": 1.949154,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18540",
+      "ps": 1.965461,
       "peg": 0.52,
       "eps": 99.19,
       "forwardEps": null,
-      "bookValuePerShare": 295.810416,
+      "bookValuePerShare": 296.633726,
       "enterpriseValue": 22711977902080,
-      "earningsYield": 0.110827,
-      "freeCashflowYield": -0.000001,
+      "earningsYield": 0.109602,
+      "freeCashflowYield": 0,
       "roe": 0.36055,
       "roa": 0.1551,
       "grossMargin": 0.43097,
@@ -1256,7 +1256,7 @@
       "totalDebt": 537826688,
       "freeCashflow": -11378958,
       "operatingCashflow": 74773976,
-      "dividendYield": 0.0468,
+      "dividendYield": 0.045,
       "payoutRatio": 0.435,
       "history": {
         "netIncome": [
@@ -1335,24 +1335,24 @@
       },
       "ticker": "ARCI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "untr": {
-      "price": 24550,
-      "marketCap": 84292113793024,
-      "pe": 11.276314,
-      "forwardPe": 4.940015,
-      "pb": 0.854166,
+      "price": 25000,
+      "marketCap": 85837186334720,
+      "pe": 11.389574,
+      "forwardPe": 5.030566,
+      "pb": 0.869822,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.69565,
+      "ps": 0.708402,
       "peg": 2.75,
-      "eps": 2177.13,
+      "eps": 2194.99,
       "forwardEps": 4969.62,
       "bookValuePerShare": 28741.498,
       "enterpriseValue": 93428532641792,
-      "earningsYield": 0.088681,
-      "freeCashflowYield": 0.109359,
+      "earningsYield": 0.0878,
+      "freeCashflowYield": 0.10739,
       "roe": 0.0741,
       "roa": 0.0542,
       "grossMargin": 0.21092,
@@ -1367,7 +1367,7 @@
       "totalDebt": 27631439314944,
       "freeCashflow": 9218080899072,
       "operatingCashflow": 18470951452672,
-      "dividendYield": 0.035,
+      "dividendYield": 0.0353,
       "payoutRatio": 0.7576,
       "history": {
         "netIncome": [
@@ -1446,23 +1446,23 @@
       },
       "ticker": "UNTR.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "asii": {
       "price": 5675,
       "marketCap": 225227111923712,
-      "pe": 7.674519,
+      "pe": 7.607239,
       "forwardPe": 7.39067,
       "pb": 0.945923,
       "bookValueConverted": false,
       "bookValueNote": null,
       "ps": 0.695891,
       "peg": 0.63,
-      "eps": 739.46,
+      "eps": 746,
       "forwardEps": 767.86,
       "bookValuePerShare": 5999.431,
       "enterpriseValue": 347072918192128,
-      "earningsYield": 0.130301,
+      "earningsYield": 0.131454,
       "freeCashflowYield": 0.100689,
       "roe": 0.11631,
       "roa": 0.04348,
@@ -1478,7 +1478,7 @@
       "totalDebt": 117612998557696,
       "freeCashflow": 22677999845376,
       "operatingCashflow": 38231001268224,
-      "dividendYield": 0.0684,
+      "dividendYield": 0.069,
       "payoutRatio": 0.5228,
       "history": {
         "netIncome": [
@@ -1557,23 +1557,23 @@
       },
       "ticker": "ASII.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "bbni": {
-      "price": 3570,
-      "marketCap": 133100709347328,
-      "pe": 6.329787,
-      "forwardPe": 5.292417,
-      "pb": 0.783233,
+      "price": 3580,
+      "marketCap": 133473541029888,
+      "pe": 6.347518,
+      "forwardPe": 5.307242,
+      "pb": 0.785427,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 2.487748,
+      "ps": 2.494717,
       "peg": 0.25,
       "eps": 564,
       "forwardEps": 674.55,
       "bookValuePerShare": 4558.033,
       "enterpriseValue": -35773764075520,
-      "earningsYield": 0.157983,
+      "earningsYield": 0.157542,
       "freeCashflowYield": null,
       "roe": 0.1216,
       "roa": 0.01529,
@@ -1589,7 +1589,7 @@
       "totalDebt": 109794312585216,
       "freeCashflow": null,
       "operatingCashflow": -178189569622016,
-      "dividendYield": 0.096,
+      "dividendYield": 0.0971,
       "payoutRatio": 0.6195,
       "history": {
         "netIncome": [
@@ -1668,23 +1668,23 @@
       },
       "ticker": "BBNI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "adro": {
-      "price": 2560,
-      "marketCap": 73729262485504,
-      "pe": 6.458449,
-      "forwardPe": 4.957781,
-      "pb": 0.79124,
+      "price": 2590,
+      "marketCap": 74593280720896,
+      "pe": 6.534134,
+      "forwardPe": 5.015881,
+      "pb": 0.798291,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18488",
-      "ps": 1.643247,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18540",
+      "ps": 1.657889,
       "peg": 0.66,
       "eps": 396.38,
       "forwardEps": 516.36,
-      "bookValuePerShare": 3235.426424,
+      "bookValuePerShare": 3244.431376,
       "enterpriseValue": 74017654439936,
-      "earningsYield": 0.154836,
+      "earningsYield": 0.153042,
       "freeCashflowYield": 0.000002,
       "roe": 0.14188,
       "roa": 0.07454,
@@ -1700,7 +1700,7 @@
       "totalDebt": 1827590016,
       "freeCashflow": 116605504,
       "operatingCashflow": 592692992,
-      "dividendYield": 0.091,
+      "dividendYield": 0.092,
       "payoutRatio": 0.6919,
       "history": {
         "netIncome": [
@@ -1779,24 +1779,24 @@
       },
       "ticker": "ADRO.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "indf": {
-      "price": 7375,
-      "marketCap": 64755645546496,
-      "pe": 6.069959,
-      "forwardPe": 5.673033,
-      "pb": 0.81086,
+      "price": 7450,
+      "marketCap": 65414176440320,
+      "pe": 6.131687,
+      "forwardPe": 5.730725,
+      "pb": 0.819106,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.483244,
+      "ps": 0.488158,
       "peg": 1.09,
       "eps": 1215,
       "forwardEps": 1300.01,
       "bookValuePerShare": 9095.28,
       "enterpriseValue": 129649384357888,
-      "earningsYield": 0.164746,
-      "freeCashflowYield": 0.20587,
+      "earningsYield": 0.163087,
+      "freeCashflowYield": 0.203798,
       "roe": 0.13095,
       "roa": 0.07239,
       "grossMargin": 0.33176,
@@ -1811,7 +1811,7 @@
       "totalDebt": 77915203043328,
       "freeCashflow": 13331261816832,
       "operatingCashflow": 21428323745792,
-      "dividendYield": 0.0391,
+      "dividendYield": 0.0397,
       "payoutRatio": 0.2387,
       "history": {
         "netIncome": [
@@ -1890,24 +1890,24 @@
       },
       "ticker": "INDF.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     },
     "antm": {
-      "price": 2780,
-      "marketCap": 66805527740416,
-      "pe": 7.425015,
-      "forwardPe": 19.617527,
-      "pb": 1.684341,
+      "price": 2760,
+      "marketCap": 66324910833664,
+      "pe": 7.451404,
+      "forwardPe": 19.476395,
+      "pb": 1.672224,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 0.660818,
+      "ps": 0.656064,
       "peg": 0.26,
-      "eps": 374.41,
+      "eps": 370.4,
       "forwardEps": 141.71,
       "bookValuePerShare": 1650.497,
       "enterpriseValue": 64585033842688,
-      "earningsYield": 0.13468,
-      "freeCashflowYield": 0.034323,
+      "earningsYield": 0.134203,
+      "freeCashflowYield": 0.034571,
       "roe": 0.28695,
       "roa": 0.1378,
       "grossMargin": 0.19065,
@@ -1922,7 +1922,7 @@
       "totalDebt": 6585918160896,
       "freeCashflow": 2292941848576,
       "operatingCashflow": 5892380033024,
-      "dividendYield": 0.0758,
+      "dividendYield": 0.075,
       "payoutRatio": 0.5669,
       "history": {
         "netIncome": [
@@ -2001,7 +2001,7 @@
       },
       "ticker": "ANTM.JK",
       "provider": "yahoo",
-      "fetchedAt": "2026-12-08T03:18:28.875Z"
+      "fetchedAt": "2026-12-08T12:49:36.481Z"
     }
   }
 }
