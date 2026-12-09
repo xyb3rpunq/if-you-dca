@@ -2,30 +2,47 @@
   "id": "adro",
   "symbol": "ADRO",
   "currency": "IDR",
-  "generatedAt": "2026-12-09T00:28:43.431Z",
-  "price": 2590,
+  "generatedAt": "2026-12-09T14:14:31.806Z",
+  "price": 2410,
   "dataFrom": "2008-08",
-  "dailyBars": 475,
+  "dailyBars": 476,
   "allTimeHigh": {
     "price": 4300,
     "at": "2024-11",
-    "distancePct": -39.77
+    "distancePct": -43.95
   },
   "allTimeLow": {
     "price": 437,
     "at": "2016-01",
-    "distancePct": 492.68
+    "distancePct": 451.49
   },
   "supports": [
     {
-      "price": 2570,
-      "touches": 2,
-      "lastTouch": "2026-08-06"
+      "price": 2392.5,
+      "touches": 4,
+      "lastTouch": "2026-10-01"
     },
     {
-      "price": 2523.333333,
-      "touches": 3,
-      "lastTouch": "2026-11-13"
+      "price": 2355,
+      "touches": 4,
+      "lastTouch": "2026-06-02"
+    },
+    {
+      "price": 2295,
+      "touches": 2,
+      "lastTouch": "2026-11-20"
+    },
+    {
+      "price": 2265,
+      "touches": 2,
+      "lastTouch": "2026-03-09"
+    }
+  ],
+  "resistances": [
+    {
+      "price": 2430,
+      "touches": 2,
+      "lastTouch": "2026-01-26"
     },
     {
       "price": 2470,
@@ -33,31 +50,14 @@
       "lastTouch": "2025-01-16"
     },
     {
-      "price": 2430,
+      "price": 2523.333333,
+      "touches": 3,
+      "lastTouch": "2026-11-13"
+    },
+    {
+      "price": 2570,
       "touches": 2,
-      "lastTouch": "2026-01-26"
-    }
-  ],
-  "resistances": [
-    {
-      "price": 2600,
-      "touches": 1,
-      "lastTouch": "2026-05-12"
-    },
-    {
-      "price": 2650,
-      "touches": 1,
-      "lastTouch": "2026-10-07"
-    },
-    {
-      "price": 2710,
-      "touches": 2,
-      "lastTouch": "2026-09-18"
-    },
-    {
-      "price": 2860,
-      "touches": 1,
-      "lastTouch": "2026-09-01"
+      "lastTouch": "2026-08-06"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 63.47,
-    "sma20": 2449.5,
-    "sma50": 2437.6,
-    "sma200": 2448.4,
-    "ema12": 2519.024342,
-    "ema26": 2469.98046,
-    "macd": 49.043882,
-    "macdSignal": 23.696331,
-    "macdHistogram": 25.347551,
-    "bollingerUpper": 2665.506944,
-    "bollingerMiddle": 2449.5,
-    "bollingerLower": 2233.493056,
-    "bollingerBandwidth": 0.1764,
-    "atr14": 67.352456,
-    "stochK": 88.24,
-    "stochD": 87.25
+    "rsi14": 45.35,
+    "sma20": 2454.5,
+    "sma50": 2437.2,
+    "sma200": 2449.8,
+    "ema12": 2502.251366,
+    "ema26": 2465.537463,
+    "macd": 36.713904,
+    "macdSignal": 26.299845,
+    "macdHistogram": 10.414058,
+    "bollingerUpper": 2661.813772,
+    "bollingerMiddle": 2454.5,
+    "bollingerLower": 2247.186228,
+    "bollingerBandwidth": 0.1689,
+    "atr14": 75.398709,
+    "stochK": 35.29,
+    "stochD": 68.63
   }
 }
