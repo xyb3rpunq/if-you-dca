@@ -2,19 +2,19 @@
   "id": "gold",
   "symbol": "XAUUSD",
   "currency": "USD",
-  "generatedAt": "2026-12-10T04:49:46.328Z",
-  "price": 3813.4,
+  "generatedAt": "2026-12-10T16:20:46.858Z",
+  "price": 3777.5,
   "dataFrom": "2000-09",
-  "dailyBars": 505,
+  "dailyBars": 504,
   "allTimeHigh": {
     "price": 5586.200195,
     "at": "2026-01",
-    "distancePct": -31.74
+    "distancePct": -32.38
   },
   "allTimeLow": {
     "price": 255,
     "at": "2001-02",
-    "distancePct": 1395.45
+    "distancePct": 1381.37
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-10",
   "indicators": {
-    "rsi14": 49.96,
-    "sma20": 3727.229993,
-    "sma50": 3950.531982,
-    "sma200": 4356.219498,
-    "ema12": 3758.544386,
-    "ema26": 3808.853056,
-    "macd": -50.30867,
-    "macdSignal": -83.826246,
-    "macdHistogram": 33.517577,
-    "bollingerUpper": 3951.41588,
-    "bollingerMiddle": 3727.229993,
-    "bollingerLower": 3503.044106,
-    "bollingerBandwidth": 0.1203,
-    "atr14": 110.616868,
-    "stochK": 85.13,
-    "stochD": 84.46
+    "rsi14": 47.26,
+    "sma20": 3725.434998,
+    "sma50": 3949.813984,
+    "sma200": 4356.039999,
+    "ema12": 3753.021324,
+    "ema26": 3806.193804,
+    "macd": -53.172479,
+    "macdSignal": -84.399008,
+    "macdHistogram": 31.226529,
+    "bollingerUpper": 3947.396228,
+    "bollingerMiddle": 3725.434998,
+    "bollingerLower": 3503.473767,
+    "bollingerBandwidth": 0.1192,
+    "atr14": 112.481161,
+    "stochK": 77.26,
+    "stochD": 81.84
   }
 }
