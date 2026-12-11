@@ -2,26 +2,21 @@
   "id": "bbni",
   "symbol": "BBNI",
   "currency": "IDR",
-  "generatedAt": "2026-12-10T16:20:46.858Z",
-  "price": 3550,
+  "generatedAt": "2026-12-11T06:53:26.743Z",
+  "price": 3440,
   "dataFrom": "2004-01",
   "dailyBars": 476,
   "allTimeHigh": {
     "price": 6250,
     "at": "2024-03",
-    "distancePct": -43.2
+    "distancePct": -44.96
   },
   "allTimeLow": {
     "price": 187.230408,
     "at": "2008-11",
-    "distancePct": 1796.06
+    "distancePct": 1737.31
   },
   "supports": [
-    {
-      "price": 3502.5,
-      "touches": 4,
-      "lastTouch": "2026-11-23"
-    },
     {
       "price": 3090,
       "touches": 1,
@@ -40,6 +35,11 @@
   ],
   "resistances": [
     {
+      "price": 3502.5,
+      "touches": 4,
+      "lastTouch": "2026-11-23"
+    },
+    {
       "price": 3610,
       "touches": 1,
       "lastTouch": "2025-04-08"
@@ -53,11 +53,6 @@
       "price": 3820,
       "touches": 1,
       "lastTouch": "2026-04-10"
-    },
-    {
-      "price": 3917.5,
-      "touches": 4,
-      "lastTouch": "2026-06-17"
     }
   ],
   "pivots": {
@@ -71,21 +66,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 50.51,
-    "sma20": 3595.5,
-    "sma50": 3441,
-    "sma200": 3673.55,
-    "ema12": 3585.741755,
-    "ema26": 3547.432826,
-    "macd": 38.308928,
-    "macdSignal": 51.761066,
-    "macdHistogram": -13.452137,
-    "bollingerUpper": 3681.865502,
-    "bollingerMiddle": 3595.5,
-    "bollingerLower": 3509.134498,
-    "bollingerBandwidth": 0.048,
-    "atr14": 83.007068,
-    "stochK": 28.57,
-    "stochD": 33.33
+    "rsi14": 41.09,
+    "sma20": 3591,
+    "sma50": 3441.4,
+    "sma200": 3668.35,
+    "ema12": 3563.319946,
+    "ema26": 3539.474839,
+    "macd": 23.845107,
+    "macdSignal": 46.177874,
+    "macdHistogram": -22.332767,
+    "bollingerUpper": 3697.564534,
+    "bollingerMiddle": 3591,
+    "bollingerLower": 3484.435466,
+    "bollingerBandwidth": 0.0594,
+    "atr14": 86.363706,
+    "stochK": 7.14,
+    "stochD": 21.43
   }
 }

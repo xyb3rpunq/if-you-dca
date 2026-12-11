@@ -2,26 +2,21 @@
   "id": "indf",
   "symbol": "INDF",
   "currency": "IDR",
-  "generatedAt": "2026-12-10T16:20:46.858Z",
-  "price": 7600,
+  "generatedAt": "2026-12-11T06:53:26.743Z",
+  "price": 7575,
   "dataFrom": "2000-11",
   "dailyBars": 476,
   "allTimeHigh": {
     "price": 9200,
     "at": "2016-09",
-    "distancePct": -17.39
+    "distancePct": -17.66
   },
   "allTimeLow": {
     "price": 475,
     "at": "2002-10",
-    "distancePct": 1500
+    "distancePct": 1494.74
   },
   "supports": [
-    {
-      "price": 7587.5,
-      "touches": 2,
-      "lastTouch": "2026-09-08"
-    },
     {
       "price": 7500,
       "touches": 4,
@@ -36,9 +31,19 @@
       "price": 7243.75,
       "touches": 4,
       "lastTouch": "2026-05-07"
+    },
+    {
+      "price": 7034.375,
+      "touches": 8,
+      "lastTouch": "2026-09-02"
     }
   ],
   "resistances": [
+    {
+      "price": 7587.5,
+      "touches": 2,
+      "lastTouch": "2026-09-08"
+    },
     {
       "price": 7775,
       "touches": 2,
@@ -53,11 +58,6 @@
       "price": 8037.5,
       "touches": 2,
       "lastTouch": "2025-04-30"
-    },
-    {
-      "price": 8175,
-      "touches": 1,
-      "lastTouch": "2025-02-10"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 68.22,
-    "sma20": 7242.5,
-    "sma50": 6938.5,
-    "sma200": 6827,
-    "ema12": 7345.92262,
-    "ema26": 7185.184302,
-    "macd": 160.738318,
-    "macdSignal": 135.16064,
-    "macdHistogram": 25.577679,
-    "bollingerUpper": 7568.498466,
-    "bollingerMiddle": 7242.5,
-    "bollingerLower": 6916.501534,
-    "bollingerBandwidth": 0.09,
-    "atr14": 187.772941,
-    "stochK": 100,
-    "stochD": 98.48
+    "rsi14": 66.78,
+    "sma20": 7271.25,
+    "sma50": 6953.5,
+    "sma200": 6831.375,
+    "ema12": 7381.165294,
+    "ema26": 7214.059539,
+    "macd": 167.105755,
+    "macdSignal": 141.549663,
+    "macdHistogram": 25.556092,
+    "bollingerUpper": 7607.878504,
+    "bollingerMiddle": 7271.25,
+    "bollingerLower": 6934.621496,
+    "bollingerBandwidth": 0.0926,
+    "atr14": 183.289159,
+    "stochK": 89.66,
+    "stochD": 95.04
   }
 }
