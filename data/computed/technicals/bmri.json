@@ -2,26 +2,21 @@
   "id": "bmri",
   "symbol": "BMRI",
   "currency": "IDR",
-  "generatedAt": "2026-12-11T06:53:26.743Z",
-  "price": 3820,
+  "generatedAt": "2026-12-11T17:37:48.646Z",
+  "price": 3780,
   "dataFrom": "2003-08",
-  "dailyBars": 476,
+  "dailyBars": 475,
   "allTimeHigh": {
     "price": 7550,
     "at": "2024-09",
-    "distancePct": -49.4
+    "distancePct": -49.93
   },
   "allTimeLow": {
     "price": 172.07811,
     "at": "2003-08",
-    "distancePct": 2119.92
+    "distancePct": 2096.68
   },
   "supports": [
-    {
-      "price": 3795,
-      "touches": 2,
-      "lastTouch": "2026-11-23"
-    },
     {
       "price": 3650,
       "touches": 1,
@@ -40,6 +35,11 @@
   ],
   "resistances": [
     {
+      "price": 3795,
+      "touches": 2,
+      "lastTouch": "2026-11-23"
+    },
+    {
       "price": 3920,
       "touches": 1,
       "lastTouch": "2026-10-26"
@@ -53,11 +53,6 @@
       "price": 4116.666667,
       "touches": 3,
       "lastTouch": "2026-12-01"
-    },
-    {
-      "price": 4150,
-      "touches": 1,
-      "lastTouch": "2026-10-06"
     }
   ],
   "pivots": {
@@ -71,21 +66,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 39.76,
-    "sma20": 3965.5,
-    "sma50": 3875,
-    "sma200": 4268.675,
-    "ema12": 3942.496634,
-    "ema26": 3930.71315,
-    "macd": 11.783484,
-    "macdSignal": 32.445013,
-    "macdHistogram": -20.661529,
-    "bollingerUpper": 4118.663312,
-    "bollingerMiddle": 3965.5,
-    "bollingerLower": 3812.336688,
-    "bollingerBandwidth": 0.0772,
-    "atr14": 87.022542,
-    "stochK": 5.88,
-    "stochD": 25.77
+    "rsi14": 46.14,
+    "sma20": 3969,
+    "sma50": 3879.2,
+    "sma200": 4274.7,
+    "ema12": 3964.768749,
+    "ema26": 3939.570202,
+    "macd": 25.198547,
+    "macdSignal": 37.610395,
+    "macdHistogram": -12.411848,
+    "bollingerUpper": 4111.534206,
+    "bollingerMiddle": 3969,
+    "bollingerLower": 3826.465794,
+    "bollingerBandwidth": 0.0718,
+    "atr14": 86.024276,
+    "stochK": 31.43,
+    "stochD": 40
   }
 }

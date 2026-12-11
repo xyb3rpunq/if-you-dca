@@ -6,7 +6,7 @@
   "description": "PT Archi Indonesia Tbk",
   "currency": "IDR",
   "interval": "1M",
-  "fetchedAt": "2026-12-11T06:53:01.966Z",
+  "fetchedAt": "2026-12-11T17:37:20.523Z",
   "historicalSnapshotAt": "2026-08-09T21:41:56.247Z",
   "seam": {
     "mode": "merged",
@@ -15,7 +15,7 @@
     "tailMonths": 4,
     "note": "4 bulan terbaru diskalakan ×0.9182 agar sejajar dengan deret historis"
   },
-  "marketPrice": 845,
+  "marketPrice": 860,
   "lastMonthIsPartial": true,
   "count": 67,
   "from": "2021-06",
@@ -290,7 +290,7 @@
     },
     {
       "m": "2026-12",
-      "c": 775.8921933085502
+      "c": 789.6654275092936
     }
   ],
   "monthlyTotal": [
@@ -560,7 +560,7 @@
     },
     {
       "m": "2026-12",
-      "c": 775.8921933085502
+      "c": 789.6654275092936
     }
   ]
 }
