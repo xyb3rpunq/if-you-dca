@@ -2,10 +2,10 @@
   "id": "arci",
   "symbol": "ARCI",
   "currency": "IDR",
-  "generatedAt": "2026-12-11T17:37:48.646Z",
+  "generatedAt": "2026-12-12T06:51:47.658Z",
   "price": 860,
   "dataFrom": "2021-07",
-  "dailyBars": 475,
+  "dailyBars": 476,
   "allTimeHigh": {
     "price": 2120,
     "at": "2026-01",
@@ -46,8 +46,8 @@
     },
     {
       "price": 935,
-      "touches": 1,
-      "lastTouch": "2025-10-03"
+      "touches": 2,
+      "lastTouch": "2026-12-04"
     },
     {
       "price": 990,
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 48.5,
-    "sma20": 856.5,
-    "sma50": 978.3,
-    "sma200": 1244.475,
-    "ema12": 877.708043,
-    "ema26": 898.17765,
-    "macd": -20.469607,
-    "macdSignal": -36.174037,
-    "macdHistogram": 15.70443,
-    "bollingerUpper": 949.34934,
-    "bollingerMiddle": 856.5,
-    "bollingerLower": 763.65066,
-    "bollingerBandwidth": 0.2168,
-    "atr14": 48.768957,
-    "stochK": 71.88,
-    "stochD": 74.94
+    "rsi14": 44.78,
+    "sma20": 851.75,
+    "sma50": 970.7,
+    "sma200": 1240.225,
+    "ema12": 874.983729,
+    "ema26": 895.349676,
+    "macd": -20.365947,
+    "macdSignal": -33.012419,
+    "macdHistogram": 12.646472,
+    "bollingerUpper": 932.945751,
+    "bollingerMiddle": 851.75,
+    "bollingerLower": 770.554249,
+    "bollingerBandwidth": 0.1907,
+    "atr14": 48.856889,
+    "stochK": 53.13,
+    "stochD": 65.2
   }
 }
