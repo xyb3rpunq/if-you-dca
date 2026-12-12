@@ -1,64 +1,32 @@
 {
   "id": "goog",
   "symbol": "GOOG",
-  "generatedAt": "2026-12-12T06:52:26.045Z",
-  "count": 8,
+  "generatedAt": "2026-12-12T17:30:51.558Z",
+  "count": 3,
+  "errors": [
+    "Google News HTTP 429"
+  ],
   "items": [
     {
-      "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-21x-earnings-put-alphabet-235033402.html",
+      "title": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
+      "url": "https://finance.yahoo.com/technology/ai/articles/gemini-reached-more-retail-consumers-170621146.html",
       "publisher": "TIKR",
-      "publishedAt": "2026-12-11T23:50:33.000Z",
+      "publishedAt": "2026-12-12T17:06:21.000Z",
       "source": "yahoo"
     },
     {
-      "title": "Is Google's Pain Meta's Gain?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/googles-pain-metas-gain-235002081.html",
+      "title": "Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/not-alphabet-not-microsoft-top-152002309.html",
       "publisher": "Motley Fool",
-      "publishedAt": "2026-12-11T23:50:02.000Z",
+      "publishedAt": "2026-12-12T15:20:02.000Z",
       "source": "yahoo"
     },
     {
-      "title": "Piper Sandler memangkas target Alphabet dan mem... - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQjVVd2cwNG42ZXRVaFlZRzZ6ektMSFNiWWllT0xpdnEySncxbUo5QmNzX2ljQkZWdGZidkpWUU5KX0J4MDRlZVR5T1otczBCX2RFRzdlNERwb1BKMUwzMGJNTTNjVzVxcTBFbHRvNmNyMnJGeVRzQWpHS00yTEVLeWNGTGJBTEZBSWc?oc=5",
-      "publisher": "Pluang",
-      "publishedAt": "2026-12-11T17:39:00.000Z",
-      "source": "google-news"
-    },
-    {
-      "title": "Sundar Pichai: Profil, Karier, dan Kisah Sukses CEO Google - Nanovest",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd0lUZkdzZXA5em55ZERBcXNQZjlEaEgxQzFIeDN1NzVCYW1UOFl4VVAzRDFBaXEwS0tWaFh2Z1Q4T1dyTnZaM05FQW9iMjJPTDdQeEZrLU1jVndrREZHMHk3VGtGOGtwUlgzTU5PeTM4ZW5wcmxydHF6R1Q4eE9FRm1QX18?oc=5",
-      "publisher": "Nanovest",
-      "publishedAt": "2026-12-11T05:02:44.000Z",
-      "source": "google-news"
-    },
-    {
-      "title": "Alphabet Stocks Edge Higher as Google Signs First On-Premises Quantum Deal With MIT - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdG1Gbjljck45MGFWUmk3ZDRkSFVaR1JHS19wY3U2cFVPcDNJUVJuVExfWUtsNlJhTXlHa09Fd3pHVkZRN0dEU0Z2N1FQU29tRFNPQkUwbFpfT3hSUWdFaEFRV2FsRDhacnVaYU1ob0RqamRHc0NmaWMzMlpxOGE3aGtoWF9kRjJaYnctN1pBcV9ZQXpfWkZLNmVrVkQ0M1pma29BNWxNUlYwcVFzdEVOYTQxd1dYbHBkTFFiV1BVR0dGTzVId1pnb1BuQlNwNHExRkJ0M1BxVmpndw?oc=5",
-      "publisher": "TradingView",
-      "publishedAt": "2026-12-09T18:11:05.000Z",
-      "source": "google-news"
-    },
-    {
-      "title": "Saham Alphabet 29% di bawah level tertingginya dan diperdagangkan 15 kali laba, di tengah belanja AI yang besar. - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzFYQ3czeUdXUlRPUGVBdnVBcWg4ZWU3U0RYSl92bXpiV2cyYTdNZzZhWXlRYW9OM2RtTmtwM2Ywc2dUeXlzWnY1ODVreVo1dkVLSC1BRVNtcEpRb3BSdTlUUVpRQUV2dEk1SVVxb280R0NmSGt5VmYwenFTb2VFOVNaYnJyLTg?oc=5",
-      "publisher": "Pluang",
-      "publishedAt": "2026-12-09T09:45:00.000Z",
-      "source": "google-news"
-    },
-    {
-      "title": "Saham Google, GOOGL vs GOOG Apa Bedanya dan Mana yang Sebaiknya Dibeli? - BeritaSatu.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPajg2ekQxX19jbEJoQU9ieEJISGVKbXcyekVRSHRMOGtCaUROempmTVVzcS0tVXd4QmNLaTUyVDZkQUpJMUpGeFRGcHprejRVajF5Q0EyaEhabV9Yb3I4cGU3a2FYUTl5QXFuRHViNVV4aHJpdXJNa0QyMFJJaUdIU1g2RngwelNPVU15SEEzdTVEdktOdlgzUTVkMFd4UEUtRkZUam5hOE1hTmRsVmRUSXpB?oc=5",
-      "publisher": "BeritaSatu.com",
-      "publishedAt": "2026-11-28T08:00:00.000Z",
-      "source": "google-news"
-    },
-    {
-      "title": "Apa Itu Google? Mengenal Bisnis Alphabet dan Sumber Pendapatannya - kontan.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSmFla2ZQeXRSVFFfaF8wZEF6VUZqUUJ6YkEyUVZrODI2aFY4cHZFc2Frbm1RR1B1QUdZSkd3aVg5aVlNZTd3SDV3MTNFMDdCM3MzeGg0cUtjSlpob0lxOVBfNjdPZjBrSElpeWtLbVlqOGlHQk02M3NlUnlISGZBQkFFSE9iREdkWkpOeWlwd0JmemxHRG5SUVk2LWljLTQ4cHfSAZoBQVVfeXFMTXFONlZwYUJlOFBVeDV2bzdoNVJrUWV1NXMtbmoxN3lKZWlIYTQyMXRielBDV2gzSkZjbkVORXNDMGMyYjVPMHRLMTdRM0hsQlo0eEN0QUY3clhLWGxTMUZzeVFrc3RtSjE1YzBfRnFjbmRGcFJzZEY4b1VNQkdLYTVFakhfc0lfQk4yS0V1QWlwMkZkZzZPNEVmQQ?oc=5",
-      "publisher": "kontan.co.id",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "source": "google-news"
+      "title": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-quote-1993-explains-141002973.html",
+      "publisher": "Motley Fool",
+      "publishedAt": "2026-12-12T14:10:02.000Z",
+      "source": "yahoo"
     }
   ]
 }
