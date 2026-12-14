@@ -2,26 +2,21 @@
   "id": "aapl",
   "symbol": "AAPL",
   "currency": "USD",
-  "generatedAt": "2026-12-12T17:30:12.651Z",
-  "price": 338.65,
+  "generatedAt": "2026-12-14T16:50:43.802Z",
+  "price": 333.22,
   "dataFrom": "1997-01",
-  "dailyBars": 501,
+  "dailyBars": 500,
   "allTimeHigh": {
     "price": 360.829987,
     "at": "2026-11",
-    "distancePct": -6.15
+    "distancePct": -7.65
   },
   "allTimeLow": {
     "price": 0.113839,
     "at": "1997-07",
-    "distancePct": 297381.53
+    "distancePct": 292611.64
   },
   "supports": [
-    {
-      "price": 336.845001,
-      "touches": 2,
-      "lastTouch": "2026-10-20"
-    },
     {
       "price": 325.569992,
       "touches": 2,
@@ -36,9 +31,19 @@
       "price": 309.899994,
       "touches": 1,
       "lastTouch": "2026-09-09"
+    },
+    {
+      "price": 300.996674,
+      "touches": 3,
+      "lastTouch": "2026-08-12"
     }
   ],
   "resistances": [
+    {
+      "price": 336.845001,
+      "touches": 2,
+      "lastTouch": "2026-10-20"
+    },
     {
       "price": 343.49,
       "touches": 3,
@@ -66,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 40.61,
-    "sma20": 350.358498,
-    "sma50": 345.970201,
-    "sma200": 308.95895,
-    "ema12": 347.857744,
-    "ema26": 348.128239,
-    "macd": -0.270495,
-    "macdSignal": 1.347113,
-    "macdHistogram": -1.617609,
-    "bollingerUpper": 360.368404,
-    "bollingerMiddle": 350.358498,
-    "bollingerLower": 340.348591,
-    "bollingerBandwidth": 0.0571,
-    "atr14": 7.348175,
-    "stochK": 2.34,
-    "stochD": 22.92
+    "rsi14": 36.63,
+    "sma20": 349.205998,
+    "sma50": 345.960801,
+    "sma200": 309.30415,
+    "ema12": 345.605783,
+    "ema26": 347.023925,
+    "macd": -1.418142,
+    "macdSignal": 0.794062,
+    "macdHistogram": -2.212204,
+    "bollingerUpper": 361.315567,
+    "bollingerMiddle": 349.205998,
+    "bollingerLower": 337.096429,
+    "bollingerBandwidth": 0.0694,
+    "atr14": 7.341869,
+    "stochK": 0.08,
+    "stochD": 2.34
   }
 }
