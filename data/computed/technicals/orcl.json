@@ -2,21 +2,26 @@
   "id": "orcl",
   "symbol": "ORCL",
   "currency": "USD",
-  "generatedAt": "2026-12-15T11:05:35.112Z",
-  "price": 98.6,
+  "generatedAt": "2026-12-15T21:11:00.755Z",
+  "price": 108.35,
   "dataFrom": "1997-01",
-  "dailyBars": 500,
+  "dailyBars": 501,
   "allTimeHigh": {
     "price": 345.720001,
     "at": "2025-09",
-    "distancePct": -71.48
+    "distancePct": -68.66
   },
   "allTimeLow": {
     "price": 2.958333,
     "at": "1998-01",
-    "distancePct": 3232.96
+    "distancePct": 3562.54
   },
   "supports": [
+    {
+      "price": 99.339996,
+      "touches": 1,
+      "lastTouch": "2026-11-25"
+    },
     {
       "price": 92.269997,
       "touches": 1,
@@ -24,11 +29,6 @@
     }
   ],
   "resistances": [
-    {
-      "price": 99.339996,
-      "touches": 1,
-      "lastTouch": "2026-11-25"
-    },
     {
       "price": 109.209999,
       "touches": 1,
@@ -43,6 +43,11 @@
       "price": 118.860001,
       "touches": 1,
       "lastTouch": "2025-04-07"
+    },
+    {
+      "price": 122,
+      "touches": 2,
+      "lastTouch": "2026-10-22"
     }
   ],
   "pivots": {
@@ -56,21 +61,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 39.12,
-    "sma20": 105.4935,
-    "sma50": 120.4708,
-    "sma200": 149.45605,
-    "ema12": 101.560844,
-    "ema26": 108.458744,
-    "macd": -6.8979,
-    "macdSignal": -6.808583,
-    "macdHistogram": -0.089317,
-    "bollingerUpper": 119.65124,
-    "bollingerMiddle": 105.4935,
-    "bollingerLower": 91.33576,
-    "bollingerBandwidth": 0.2684,
-    "atr14": 6.730561,
-    "stochK": 31.46,
-    "stochD": 22.34
+    "rsi14": 49.51,
+    "sma20": 104.9565,
+    "sma50": 119.7882,
+    "sma200": 149.25155,
+    "ema12": 102.605329,
+    "ema26": 108.450689,
+    "macd": -5.845359,
+    "macdSignal": -6.615938,
+    "macdHistogram": 0.770579,
+    "bollingerUpper": 117.760683,
+    "bollingerMiddle": 104.9565,
+    "bollingerLower": 92.152318,
+    "bollingerBandwidth": 0.244,
+    "atr14": 7.084807,
+    "stochK": 79.92,
+    "stochD": 43.32
   }
 }

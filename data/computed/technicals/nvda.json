@@ -2,19 +2,19 @@
   "id": "nvda",
   "symbol": "NVDA",
   "currency": "USD",
-  "generatedAt": "2026-12-15T11:05:35.112Z",
-  "price": 123.62,
+  "generatedAt": "2026-12-15T21:11:00.755Z",
+  "price": 119.178,
   "dataFrom": "1999-02",
-  "dailyBars": 500,
+  "dailyBars": 501,
   "allTimeHigh": {
     "price": 243.369995,
     "at": "2026-10",
-    "distancePct": -49.2
+    "distancePct": -51.03
   },
   "allTimeLow": {
     "price": 0.033333,
     "at": "1999-04",
-    "distancePct": 370763.71
+    "distancePct": 357437.58
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 31.08,
-    "sma20": 143.744002,
-    "sma50": 182.630402,
-    "sma200": 199.96695,
-    "ema12": 136.875755,
-    "ema26": 152.170415,
-    "macd": -15.294659,
-    "macdSignal": -14.940818,
-    "macdHistogram": -0.353841,
-    "bollingerUpper": 169.044796,
-    "bollingerMiddle": 143.744002,
-    "bollingerLower": 118.443208,
-    "bollingerBandwidth": 0.352,
-    "atr14": 9.809733,
-    "stochK": 0.22,
-    "stochD": 3.39
+    "rsi14": 29.41,
+    "sma20": 141.895902,
+    "sma50": 180.235962,
+    "sma200": 199.65044,
+    "ema12": 134.153024,
+    "ema26": 149.726532,
+    "macd": -15.573508,
+    "macdSignal": -15.067356,
+    "macdHistogram": -0.506152,
+    "bollingerUpper": 168.662183,
+    "bollingerMiddle": 141.895902,
+    "bollingerLower": 115.129621,
+    "bollingerBandwidth": 0.3773,
+    "atr14": 9.431181,
+    "stochK": 0.17,
+    "stochD": 2.68
   }
 }
