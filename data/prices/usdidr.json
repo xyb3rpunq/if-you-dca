@@ -6,7 +6,7 @@
   "description": "U.S. DOLLAR / INDONESIAN RUPIAH",
   "currency": "IDR",
   "interval": "1M",
-  "fetchedAt": "2026-12-16T13:09:26.609Z",
+  "fetchedAt": "2026-12-16T21:58:52.147Z",
   "historicalSnapshotAt": "2026-08-09T21:41:33.321Z",
   "seam": {
     "mode": "merged",
@@ -15,7 +15,7 @@
     "tailMonths": 4,
     "note": "4 bulan terbaru diskalakan ×1.0090 agar sejajar dengan deret historis"
   },
-  "marketPrice": 18390,
+  "marketPrice": 18385,
   "lastMonthIsPartial": true,
   "count": 304,
   "from": "2001-09",
@@ -1238,7 +1238,7 @@
     },
     {
       "m": "2026-12",
-      "c": 18554.74223899938
+      "c": 18549.697447743536
     }
   ],
   "monthlyTotal": [
@@ -2456,7 +2456,7 @@
     },
     {
       "m": "2026-12",
-      "c": 18554.74223899938
+      "c": 18549.697447743536
     }
   ]
 }

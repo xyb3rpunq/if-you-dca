@@ -2,19 +2,19 @@
   "id": "silver",
   "symbol": "XAGUSD",
   "currency": "USD",
-  "generatedAt": "2026-12-16T13:09:52.640Z",
-  "price": 42.45,
+  "generatedAt": "2026-12-16T21:59:19.040Z",
+  "price": 42.61,
   "dataFrom": "2000-09",
   "dailyBars": 504,
   "allTimeHigh": {
     "price": 121.300003,
     "at": "2026-01",
-    "distancePct": -65
+    "distancePct": -64.87
   },
   "allTimeLow": {
     "price": 4.026,
     "at": "2001-11",
-    "distancePct": 954.4
+    "distancePct": 958.37
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-10",
   "indicators": {
-    "rsi14": 39.16,
-    "sma20": 43.4189,
-    "sma50": 49.71006,
-    "sma200": 64.186075,
-    "ema12": 43.649979,
-    "ema26": 45.496473,
-    "macd": -1.846494,
-    "macdSignal": -2.12717,
-    "macdHistogram": 0.280676,
-    "bollingerUpper": 46.657974,
-    "bollingerMiddle": 43.4189,
-    "bollingerLower": 40.179825,
-    "bollingerBandwidth": 0.1492,
-    "atr14": 1.721961,
-    "stochK": 31.93,
-    "stochD": 34.55
+    "rsi14": 39.56,
+    "sma20": 43.4269,
+    "sma50": 49.71326,
+    "sma200": 64.186875,
+    "ema12": 43.674595,
+    "ema26": 45.508325,
+    "macd": -1.833731,
+    "macdSignal": -2.124618,
+    "macdHistogram": 0.290887,
+    "bollingerUpper": 46.657141,
+    "bollingerMiddle": 43.4269,
+    "bollingerLower": 40.196658,
+    "bollingerBandwidth": 0.1488,
+    "atr14": 1.749461,
+    "stochK": 34.68,
+    "stochD": 35.47
   }
 }
