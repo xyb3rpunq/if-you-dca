@@ -2,19 +2,19 @@
   "id": "bmri",
   "symbol": "BMRI",
   "currency": "IDR",
-  "generatedAt": "2026-12-16T06:52:01.494Z",
-  "price": 3810,
+  "generatedAt": "2026-12-16T13:09:52.640Z",
+  "price": 3800,
   "dataFrom": "2003-08",
   "dailyBars": 476,
   "allTimeHigh": {
     "price": 7550,
     "at": "2024-09",
-    "distancePct": -49.54
+    "distancePct": -49.67
   },
   "allTimeLow": {
     "price": 172.07811,
     "at": "2003-08",
-    "distancePct": 2114.11
+    "distancePct": 2108.3
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 41.23,
-    "sma20": 3947.5,
-    "sma50": 3857,
-    "sma200": 4248.55,
-    "ema12": 3888.244083,
-    "ema26": 3904.261376,
-    "macd": -16.017293,
-    "macdSignal": 11.112622,
-    "macdHistogram": -27.129915,
-    "bollingerUpper": 4141.291125,
-    "bollingerMiddle": 3947.5,
-    "bollingerLower": 3753.708875,
-    "bollingerBandwidth": 0.0982,
-    "atr14": 87.327399,
-    "stochK": 25,
-    "stochD": 20.74
+    "rsi14": 40.53,
+    "sma20": 3947,
+    "sma50": 3856.8,
+    "sma200": 4248.5,
+    "ema12": 3886.705621,
+    "ema26": 3903.520636,
+    "macd": -16.815014,
+    "macdSignal": 10.953078,
+    "macdHistogram": -27.768092,
+    "bollingerUpper": 4142.253681,
+    "bollingerMiddle": 3947,
+    "bollingerLower": 3751.746319,
+    "bollingerBandwidth": 0.0989,
+    "atr14": 90.184542,
+    "stochK": 22.73,
+    "stochD": 19.98
   }
 }

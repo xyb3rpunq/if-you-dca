@@ -2,26 +2,21 @@
   "id": "bumi",
   "symbol": "BUMI",
   "currency": "IDR",
-  "generatedAt": "2026-12-16T06:52:01.494Z",
-  "price": 129,
+  "generatedAt": "2026-12-16T13:09:52.640Z",
+  "price": 128,
   "dataFrom": "2001-07",
   "dailyBars": 476,
   "allTimeHigh": {
     "price": 8750,
     "at": "2008-06",
-    "distancePct": -98.53
+    "distancePct": -98.54
   },
   "allTimeLow": {
     "price": 15,
     "at": "2002-09",
-    "distancePct": 760
+    "distancePct": 753.33
   },
   "supports": [
-    {
-      "price": 128.333333,
-      "touches": 3,
-      "lastTouch": "2026-07-01"
-    },
     {
       "price": 126,
       "touches": 2,
@@ -36,9 +31,19 @@
       "price": 120,
       "touches": 1,
       "lastTouch": "2025-09-04"
+    },
+    {
+      "price": 117,
+      "touches": 2,
+      "lastTouch": "2026-11-20"
     }
   ],
   "resistances": [
+    {
+      "price": 128.333333,
+      "touches": 3,
+      "lastTouch": "2026-07-01"
+    },
     {
       "price": 137,
       "touches": 1,
@@ -53,11 +58,6 @@
       "price": 148,
       "touches": 1,
       "lastTouch": "2025-06-12"
-    },
-    {
-      "price": 156.333333,
-      "touches": 3,
-      "lastTouch": "2026-12-03"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 42.74,
-    "sma20": 137.25,
-    "sma50": 135.86,
-    "sma200": 180.65,
-    "ema12": 137.132776,
-    "ema26": 137.245027,
-    "macd": -0.112251,
-    "macdSignal": 1.031518,
-    "macdHistogram": -1.143769,
-    "bollingerUpper": 156.618789,
-    "bollingerMiddle": 137.25,
-    "bollingerLower": 117.881211,
-    "bollingerBandwidth": 0.2822,
+    "rsi14": 42.06,
+    "sma20": 137.2,
+    "sma50": 135.84,
+    "sma200": 180.645,
+    "ema12": 136.978929,
+    "ema26": 137.170953,
+    "macd": -0.192023,
+    "macdSignal": 1.015564,
+    "macdHistogram": -1.207587,
+    "bollingerUpper": 156.658674,
+    "bollingerMiddle": 137.2,
+    "bollingerLower": 117.741326,
+    "bollingerBandwidth": 0.2837,
     "atr14": 8.102687,
-    "stochK": 10.34,
-    "stochD": 20.55
+    "stochK": 6.9,
+    "stochD": 19.4
   }
 }

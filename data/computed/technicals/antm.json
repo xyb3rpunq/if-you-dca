@@ -2,19 +2,19 @@
   "id": "antm",
   "symbol": "ANTM",
   "currency": "IDR",
-  "generatedAt": "2026-12-16T06:52:01.494Z",
-  "price": 2580,
+  "generatedAt": "2026-12-16T13:09:52.640Z",
+  "price": 2550,
   "dataFrom": "2005-10",
   "dailyBars": 476,
   "allTimeHigh": {
     "price": 4970,
     "at": "2026-01",
-    "distancePct": -48.09
+    "distancePct": -48.69
   },
   "allTimeLow": {
     "price": 285,
     "at": "2015-12",
-    "distancePct": 805.26
+    "distancePct": 794.74
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 38.26,
-    "sma20": 2696.5,
-    "sma50": 2742.2,
-    "sma200": 3187,
-    "ema12": 2682.985697,
-    "ema26": 2711.161849,
-    "macd": -28.176152,
-    "macdSignal": -15.853416,
-    "macdHistogram": -12.322736,
-    "bollingerUpper": 2839.086816,
-    "bollingerMiddle": 2696.5,
-    "bollingerLower": 2553.913184,
-    "bollingerBandwidth": 0.1058,
-    "atr14": 86.67561,
-    "stochK": 10,
-    "stochD": 10.28
+    "rsi14": 36.47,
+    "sma20": 2695,
+    "sma50": 2741.6,
+    "sma200": 3186.85,
+    "ema12": 2678.370312,
+    "ema26": 2708.939626,
+    "macd": -30.569314,
+    "macdSignal": -16.332048,
+    "macdHistogram": -14.237266,
+    "bollingerUpper": 2842.986486,
+    "bollingerMiddle": 2695,
+    "bollingerLower": 2547.013514,
+    "bollingerBandwidth": 0.1098,
+    "atr14": 87.389896,
+    "stochK": 0,
+    "stochD": 6.94
   }
 }
