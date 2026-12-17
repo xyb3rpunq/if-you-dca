@@ -2,19 +2,19 @@
   "id": "btc",
   "symbol": "BTC",
   "currency": "USD",
-  "generatedAt": "2026-12-17T08:01:49.583Z",
-  "price": 45001.21,
+  "generatedAt": "2026-12-17T18:47:48.834Z",
+  "price": 46108.22,
   "dataFrom": "2014-10",
   "dailyBars": 731,
   "allTimeHigh": {
     "price": 126198.070313,
     "at": "2025-10",
-    "distancePct": -64.34
+    "distancePct": -63.46
   },
   "allTimeLow": {
     "price": 171.509995,
     "at": "2015-01",
-    "distancePct": 26138.24
+    "distancePct": 26783.69
   },
   "supports": [
     {
@@ -56,21 +56,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 30.88,
-    "sma20": 49894.469141,
-    "sma50": 61466.395937,
-    "sma200": 69125.519883,
-    "ema12": 47181.775764,
-    "ema26": 52032.35603,
-    "macd": -4850.580266,
-    "macdSignal": -5122.503404,
-    "macdHistogram": 271.923138,
-    "bollingerUpper": 61698.490937,
-    "bollingerMiddle": 49894.469141,
-    "bollingerLower": 38090.447344,
-    "bollingerBandwidth": 0.4732,
-    "atr14": 3013.462086,
-    "stochK": 32.7,
-    "stochD": 22.15
+    "rsi14": 34.38,
+    "sma20": 49949.819531,
+    "sma50": 61488.536094,
+    "sma200": 69131.054922,
+    "ema12": 47352.084658,
+    "ema26": 52114.356608,
+    "macd": -4762.27195,
+    "macdSignal": -5104.841741,
+    "macdHistogram": 342.56979,
+    "bollingerUpper": 61671.637613,
+    "bollingerMiddle": 49949.819531,
+    "bollingerLower": 38228.001449,
+    "bollingerBandwidth": 0.4693,
+    "atr14": 3095.187533,
+    "stochK": 41.45,
+    "stochD": 25.06
   }
 }

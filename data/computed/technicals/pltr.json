@@ -2,47 +2,25 @@
   "id": "pltr",
   "symbol": "PLTR",
   "currency": "USD",
-  "generatedAt": "2026-12-17T08:01:49.583Z",
-  "price": 182.96,
+  "generatedAt": "2026-12-17T18:47:48.834Z",
+  "price": 193.59,
   "dataFrom": "2020-10",
-  "dailyBars": 501,
+  "dailyBars": 502,
   "allTimeHigh": {
     "price": 212.940002,
     "at": "2026-10",
-    "distancePct": -14.08
+    "distancePct": -9.09
   },
   "allTimeLow": {
     "price": 5.92,
     "at": "2022-12",
-    "distancePct": 2990.54
+    "distancePct": 3170.1
   },
   "supports": [
     {
-      "price": 176.5,
+      "price": 190.389999,
       "touches": 1,
-      "lastTouch": "2025-12-17"
-    },
-    {
-      "price": 170.33667,
-      "touches": 3,
-      "lastTouch": "2025-10-22"
-    },
-    {
-      "price": 166.350006,
-      "touches": 1,
-      "lastTouch": "2026-01-02"
-    },
-    {
-      "price": 164.125,
-      "touches": 2,
-      "lastTouch": "2026-09-10"
-    }
-  ],
-  "resistances": [
-    {
-      "price": 185.099998,
-      "touches": 2,
-      "lastTouch": "2026-10-16"
+      "lastTouch": "2025-12-10"
     },
     {
       "price": 188.462498,
@@ -50,14 +28,36 @@
       "lastTouch": "2026-08-28"
     },
     {
-      "price": 190.389999,
-      "touches": 1,
-      "lastTouch": "2025-12-10"
+      "price": 185.099998,
+      "touches": 2,
+      "lastTouch": "2026-10-16"
     },
+    {
+      "price": 176.5,
+      "touches": 1,
+      "lastTouch": "2025-12-17"
+    }
+  ],
+  "resistances": [
     {
       "price": 194.679993,
       "touches": 1,
       "lastTouch": "2026-09-24"
+    },
+    {
+      "price": 198.880005,
+      "touches": 1,
+      "lastTouch": "2025-12-22"
+    },
+    {
+      "price": 207.520004,
+      "touches": 1,
+      "lastTouch": "2025-11-03"
+    },
+    {
+      "price": 212.940002,
+      "touches": 1,
+      "lastTouch": "2026-10-12"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 55.56,
-    "sma20": 172.5255,
-    "sma50": 180.434,
-    "sma200": 157.390124,
-    "ema12": 178.454193,
-    "ema26": 176.387311,
-    "macd": 2.066882,
-    "macdSignal": 0.903703,
-    "macdHistogram": 1.163179,
-    "bollingerUpper": 196.389978,
-    "bollingerMiddle": 172.5255,
-    "bollingerLower": 148.661022,
-    "bollingerBandwidth": 0.2766,
-    "atr14": 8.46565,
-    "stochK": 66.23,
-    "stochD": 63.7
+    "rsi14": 62.32,
+    "sma20": 174.3715,
+    "sma50": 180.4234,
+    "sma200": 157.592124,
+    "ema12": 180.782779,
+    "ema26": 177.661584,
+    "macd": 3.121194,
+    "macdSignal": 1.347201,
+    "macdHistogram": 1.773993,
+    "bollingerUpper": 198.750705,
+    "bollingerMiddle": 174.3715,
+    "bollingerLower": 149.992294,
+    "bollingerBandwidth": 0.2796,
+    "atr14": 8.621317,
+    "stochK": 99.94,
+    "stochD": 77.05
   }
 }
