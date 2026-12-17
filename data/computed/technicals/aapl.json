@@ -2,19 +2,19 @@
   "id": "aapl",
   "symbol": "AAPL",
   "currency": "USD",
-  "generatedAt": "2026-12-17T18:47:48.834Z",
-  "price": 328.75,
+  "generatedAt": "2026-12-17T23:17:01.211Z",
+  "price": 328.73,
   "dataFrom": "1997-01",
-  "dailyBars": 502,
+  "dailyBars": 501,
   "allTimeHigh": {
     "price": 360.829987,
     "at": "2026-11",
-    "distancePct": -8.89
+    "distancePct": -8.9
   },
   "allTimeLow": {
     "price": 0.113839,
     "at": "1997-07",
-    "distancePct": 288685.04
+    "distancePct": 288667.47
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 35.23,
-    "sma20": 345.471498,
-    "sma50": 345.546,
-    "sma200": 310.26145,
-    "ema12": 338.508765,
-    "ema26": 343.006618,
-    "macd": -4.497853,
-    "macdSignal": -1.471202,
-    "macdHistogram": -3.026651,
-    "bollingerUpper": 364.632716,
-    "bollingerMiddle": 345.471498,
-    "bollingerLower": 326.31028,
+    "rsi14": 35.2,
+    "sma20": 345.470499,
+    "sma50": 345.545601,
+    "sma200": 310.26135,
+    "ema12": 338.50569,
+    "ema26": 343.005138,
+    "macd": -4.499448,
+    "macdSignal": -1.471521,
+    "macdHistogram": -3.027927,
+    "bollingerUpper": 364.635207,
+    "bollingerMiddle": 345.470499,
+    "bollingerLower": 326.305791,
     "bollingerBandwidth": 0.1109,
     "atr14": 7.046645,
-    "stochK": 15.31,
-    "stochD": 8.25
+    "stochK": 15.26,
+    "stochD": 8.23
   }
 }
