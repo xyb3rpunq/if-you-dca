@@ -16,9 +16,9 @@
   "dataFrom": "2021-06",
   "dataTo": "2026-12",
   "lastMonthIsPartial": true,
-  "lastPriceNative": 757.527881,
-  "lastPriceIDR": 758,
-  "changeMoMPct": -5.172,
+  "lastPriceNative": 766.710037,
+  "lastPriceIDR": 767,
+  "changeMoMPct": -4.023,
   "hasDividendData": true,
   "dividendContributionPct": 3.95,
   "note_id": null,
@@ -31,25 +31,25 @@
         "months": 12,
         "contribution": 1000000,
         "totalInvested": 12000000,
-        "currentValue": 8328454,
-        "units": 10994.25418353,
-        "lastPrice": 757.5279,
-        "totalReturnPct": -30.5962,
-        "multiple": 0.694038,
-        "xirr": -0.577947,
-        "twr": -0.594408,
-        "volatility": 0.642096,
+        "currentValue": 8417284,
+        "units": 10978.44473341,
+        "lastPrice": 766.71,
+        "totalReturnPct": -29.856,
+        "multiple": 0.70144,
+        "xirr": -0.56629,
+        "twr": -0.589041,
+        "volatility": 0.642438,
         "maxDrawdown": -0.171961,
-        "assetMaxDrawdown": -0.587153,
-        "sharpe": -1.1001,
-        "sortino": -1.1885,
-        "beta": 0.9136,
-        "alpha": -0.574397,
+        "assetMaxDrawdown": -0.582148,
+        "sharpe": -1.0798,
+        "sortino": -1.1692,
+        "beta": 0.9131,
+        "alpha": -0.570792,
         "partial": false,
         "realTotalInvested": 12104876,
-        "realTotalReturnPct": -31.1975,
-        "realXirr": -0.58586,
-        "inflationDragPct": 0.6013
+        "realTotalReturnPct": -30.4637,
+        "realXirr": -0.574421,
+        "inflationDragPct": 0.6077
       },
       "3y": {
         "from": "2024-01",
@@ -57,25 +57,25 @@
         "months": 36,
         "contribution": 1000000,
         "totalInvested": 36000000,
-        "currentValue": 60832619,
-        "units": 80304.13195151,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 68.9795,
-        "multiple": 1.689795,
-        "xirr": 0.393105,
-        "twr": 0.312832,
-        "volatility": 0.645405,
-        "maxDrawdown": -0.529286,
-        "assetMaxDrawdown": -0.587153,
-        "sharpe": 0.6628,
-        "sortino": 1.1989,
-        "beta": 0.8855,
-        "alpha": 0.323365,
+        "currentValue": 61557863,
+        "units": 80288.32277151,
+        "lastPrice": 766.71,
+        "totalReturnPct": 70.9941,
+        "multiple": 1.709941,
+        "xirr": 0.402816,
+        "twr": 0.318267,
+        "volatility": 0.644909,
+        "maxDrawdown": -0.525677,
+        "assetMaxDrawdown": -0.582148,
+        "sharpe": 0.6695,
+        "sortino": 1.2117,
+        "beta": 0.8746,
+        "alpha": 0.328923,
         "partial": false,
         "realTotalInvested": 37018728,
-        "realTotalReturnPct": 64.3293,
-        "realXirr": 0.366811,
-        "inflationDragPct": 4.6502
+        "realTotalReturnPct": 66.2884,
+        "realXirr": 0.376337,
+        "inflationDragPct": 4.7056
       },
       "5y": {
         "from": "2022-01",
@@ -83,25 +83,25 @@
         "months": 60,
         "contribution": 1000000,
         "totalInvested": 60000000,
-        "currentValue": 113192166,
-        "units": 149423.10170978,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 88.6536,
-        "multiple": 1.886536,
-        "xirr": 0.264765,
-        "twr": 0.111635,
-        "volatility": 0.527549,
-        "maxDrawdown": -0.557947,
-        "assetMaxDrawdown": -0.587153,
-        "sharpe": 0.3725,
-        "sortino": 0.6416,
-        "beta": 0.6673,
-        "alpha": 0.122656,
+        "currentValue": 114552071,
+        "units": 149407.29323264,
+        "lastPrice": 766.71,
+        "totalReturnPct": 90.9201,
+        "multiple": 1.909201,
+        "xirr": 0.269908,
+        "twr": 0.114362,
+        "volatility": 0.527281,
+        "maxDrawdown": -0.552636,
+        "assetMaxDrawdown": -0.582148,
+        "sharpe": 0.3771,
+        "sortino": 0.65,
+        "beta": 0.6631,
+        "alpha": 0.125102,
         "partial": false,
         "realTotalInvested": 63232746,
-        "realTotalReturnPct": 79.0088,
-        "realXirr": 0.237726,
-        "inflationDragPct": 9.6448
+        "realTotalReturnPct": 81.1594,
+        "realXirr": 0.242748,
+        "inflationDragPct": 9.7607
       },
       "10y": {
         "from": "2021-06",
@@ -109,25 +109,25 @@
         "months": 67,
         "contribution": 1000000,
         "totalInvested": 67000000,
-        "currentValue": 122244110,
-        "units": 161372.42367959,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 82.4539,
-        "multiple": 1.824539,
-        "xirr": 0.221199,
-        "twr": 0.0089,
-        "volatility": 0.514425,
-        "maxDrawdown": -0.560251,
+        "currentValue": 123713736,
+        "units": 161356.61527582,
+        "lastPrice": 766.71,
+        "totalReturnPct": 84.6474,
+        "multiple": 1.846474,
+        "xirr": 0.225676,
+        "twr": 0.011113,
+        "volatility": 0.514216,
+        "maxDrawdown": -0.554964,
         "assetMaxDrawdown": -0.68,
-        "sharpe": 0.1808,
-        "sortino": 0.2992,
-        "beta": 0.7803,
-        "alpha": 0.006099,
+        "sharpe": 0.185,
+        "sortino": 0.3063,
+        "beta": 0.7772,
+        "alpha": 0.007874,
         "partial": true,
         "realTotalInvested": 71264513,
-        "realTotalReturnPct": 71.5357,
-        "realXirr": 0.193706,
-        "inflationDragPct": 10.9182
+        "realTotalReturnPct": 73.598,
+        "realXirr": 0.198068,
+        "inflationDragPct": 11.0494
       },
       "max": {
         "from": "2021-06",
@@ -135,25 +135,25 @@
         "months": 67,
         "contribution": 1000000,
         "totalInvested": 67000000,
-        "currentValue": 122244110,
-        "units": 161372.42367959,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 82.4539,
-        "multiple": 1.824539,
-        "xirr": 0.221199,
-        "twr": 0.0089,
-        "volatility": 0.514425,
-        "maxDrawdown": -0.560251,
+        "currentValue": 123713736,
+        "units": 161356.61527582,
+        "lastPrice": 766.71,
+        "totalReturnPct": 84.6474,
+        "multiple": 1.846474,
+        "xirr": 0.225676,
+        "twr": 0.011113,
+        "volatility": 0.514216,
+        "maxDrawdown": -0.554964,
         "assetMaxDrawdown": -0.68,
-        "sharpe": 0.1808,
-        "sortino": 0.2992,
-        "beta": 0.7803,
-        "alpha": 0.006099,
+        "sharpe": 0.185,
+        "sortino": 0.3063,
+        "beta": 0.7772,
+        "alpha": 0.007874,
         "partial": false,
         "realTotalInvested": 71264513,
-        "realTotalReturnPct": 71.5357,
-        "realXirr": 0.193706,
-        "inflationDragPct": 10.9182
+        "realTotalReturnPct": 73.598,
+        "realXirr": 0.198068,
+        "inflationDragPct": 11.0494
       }
     },
     "price": {
@@ -163,25 +163,25 @@
         "months": 12,
         "contribution": 1000000,
         "totalInvested": 12000000,
-        "currentValue": 8244505,
-        "units": 10883.43484239,
-        "lastPrice": 757.5279,
-        "totalReturnPct": -31.2958,
-        "multiple": 0.687042,
-        "xirr": -0.588846,
-        "twr": -0.605014,
-        "volatility": 0.645877,
+        "currentValue": 8332318,
+        "units": 10867.62546005,
+        "lastPrice": 766.71,
+        "totalReturnPct": -30.564,
+        "multiple": 0.69436,
+        "xirr": -0.577443,
+        "twr": -0.599788,
+        "volatility": 0.646111,
         "maxDrawdown": -0.171201,
-        "assetMaxDrawdown": -0.59706,
-        "sharpe": -1.128,
-        "sortino": -1.2126,
-        "beta": 0.8858,
-        "alpha": -0.582811,
+        "assetMaxDrawdown": -0.592176,
+        "sharpe": -1.1081,
+        "sortino": -1.1939,
+        "beta": 0.884,
+        "alpha": -0.579169,
         "partial": false,
         "realTotalInvested": 12104876,
-        "realTotalReturnPct": -31.891,
-        "realXirr": -0.596554,
-        "inflationDragPct": 0.5952
+        "realTotalReturnPct": -31.1656,
+        "realXirr": -0.585366,
+        "inflationDragPct": 0.6016
       },
       "3y": {
         "from": "2024-01",
@@ -189,25 +189,25 @@
         "months": 36,
         "contribution": 1000000,
         "totalInvested": 36000000,
-        "currentValue": 58759839,
-        "units": 77567.88904308,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 63.2218,
-        "multiple": 1.632218,
-        "xirr": 0.364924,
-        "twr": 0.295506,
-        "volatility": 0.644545,
-        "maxDrawdown": -0.538871,
-        "assetMaxDrawdown": -0.59706,
-        "sharpe": 0.6427,
-        "sortino": 1.1506,
-        "beta": 0.8774,
-        "alpha": 0.307646,
+        "currentValue": 59459958,
+        "units": 77552.07966074,
+        "lastPrice": 766.71,
+        "totalReturnPct": 65.1665,
+        "multiple": 1.651665,
+        "xirr": 0.374515,
+        "twr": 0.300869,
+        "volatility": 0.644016,
+        "maxDrawdown": -0.533376,
+        "assetMaxDrawdown": -0.592176,
+        "sharpe": 0.6493,
+        "sortino": 1.1634,
+        "beta": 0.8658,
+        "alpha": 0.313253,
         "partial": false,
         "realTotalInvested": 37018728,
-        "realTotalReturnPct": 58.73,
-        "realXirr": 0.339163,
-        "inflationDragPct": 4.4917
+        "realTotalReturnPct": 60.6213,
+        "realXirr": 0.348573,
+        "inflationDragPct": 4.5453
       },
       "5y": {
         "from": "2022-01",
@@ -215,25 +215,25 @@
         "months": 60,
         "contribution": 1000000,
         "totalInvested": 60000000,
-        "currentValue": 109129338,
-        "units": 144059.8300864,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 81.8822,
-        "multiple": 1.818822,
-        "xirr": 0.249068,
-        "twr": 0.102909,
-        "volatility": 0.526636,
-        "maxDrawdown": -0.567686,
-        "assetMaxDrawdown": -0.59706,
-        "sharpe": 0.3578,
-        "sortino": 0.611,
-        "beta": 0.6626,
-        "alpha": 0.114366,
+        "currentValue": 110439996,
+        "units": 144044.02070406,
+        "lastPrice": 766.71,
+        "totalReturnPct": 84.0667,
+        "multiple": 1.840667,
+        "xirr": 0.254188,
+        "twr": 0.105615,
+        "volatility": 0.526342,
+        "maxDrawdown": -0.562494,
+        "assetMaxDrawdown": -0.592176,
+        "sharpe": 0.3625,
+        "sortino": 0.6194,
+        "beta": 0.6582,
+        "alpha": 0.116817,
         "partial": false,
         "realTotalInvested": 63232746,
-        "realTotalReturnPct": 72.5836,
-        "realXirr": 0.222398,
-        "inflationDragPct": 9.2986
+        "realTotalReturnPct": 74.6563,
+        "realXirr": 0.227397,
+        "inflationDragPct": 9.4103
       },
       "10y": {
         "from": "2021-06",
@@ -241,25 +241,25 @@
         "months": 67,
         "contribution": 1000000,
         "totalInvested": 67000000,
-        "currentValue": 117837242,
-        "units": 155554.99030768,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 75.8765,
-        "multiple": 1.758765,
-        "xirr": 0.207469,
-        "twr": 0.001817,
-        "volatility": 0.513469,
-        "maxDrawdown": -0.570002,
+        "currentValue": 119253451,
+        "units": 155539.18092534,
+        "lastPrice": 766.71,
+        "totalReturnPct": 77.9902,
+        "multiple": 1.779902,
+        "xirr": 0.211932,
+        "twr": 0.004014,
+        "volatility": 0.513235,
+        "maxDrawdown": -0.564835,
         "assetMaxDrawdown": -0.68,
-        "sharpe": 0.1671,
-        "sortino": 0.2744,
-        "beta": 0.7759,
-        "alpha": -0.000605,
+        "sharpe": 0.1713,
+        "sortino": 0.2814,
+        "beta": 0.7725,
+        "alpha": 0.001175,
         "partial": true,
         "realTotalInvested": 71264513,
-        "realTotalReturnPct": 65.3519,
-        "realXirr": 0.180327,
-        "inflationDragPct": 10.5246
+        "realTotalReturnPct": 67.3392,
+        "realXirr": 0.184677,
+        "inflationDragPct": 10.651
       },
       "max": {
         "from": "2021-06",
@@ -267,25 +267,25 @@
         "months": 67,
         "contribution": 1000000,
         "totalInvested": 67000000,
-        "currentValue": 117837242,
-        "units": 155554.99030768,
-        "lastPrice": 757.5279,
-        "totalReturnPct": 75.8765,
-        "multiple": 1.758765,
-        "xirr": 0.207469,
-        "twr": 0.001817,
-        "volatility": 0.513469,
-        "maxDrawdown": -0.570002,
+        "currentValue": 119253451,
+        "units": 155539.18092534,
+        "lastPrice": 766.71,
+        "totalReturnPct": 77.9902,
+        "multiple": 1.779902,
+        "xirr": 0.211932,
+        "twr": 0.004014,
+        "volatility": 0.513235,
+        "maxDrawdown": -0.564835,
         "assetMaxDrawdown": -0.68,
-        "sharpe": 0.1671,
-        "sortino": 0.2744,
-        "beta": 0.7759,
-        "alpha": -0.000605,
+        "sharpe": 0.1713,
+        "sortino": 0.2814,
+        "beta": 0.7725,
+        "alpha": 0.001175,
         "partial": false,
         "realTotalInvested": 71264513,
-        "realTotalReturnPct": 65.3519,
-        "realXirr": 0.180327,
-        "inflationDragPct": 10.5246
+        "realTotalReturnPct": 67.3392,
+        "realXirr": 0.184677,
+        "inflationDragPct": 10.651
       }
     }
   },
@@ -310,7 +310,7 @@
         {
           "m": "2021-09",
           "i": 4000000,
-          "v": 3541263
+          "v": 3541264
         },
         {
           "m": "2021-10",
@@ -335,7 +335,7 @@
         {
           "m": "2022-02",
           "i": 9000000,
-          "v": 7734164
+          "v": 7734165
         },
         {
           "m": "2022-03",
@@ -365,7 +365,7 @@
         {
           "m": "2022-08",
           "i": 15000000,
-          "v": 11615365
+          "v": 11615364
         },
         {
           "m": "2022-09",
@@ -385,7 +385,7 @@
         {
           "m": "2022-12",
           "i": 19000000,
-          "v": 14543588
+          "v": 14543589
         },
         {
           "m": "2023-01",
@@ -410,7 +410,7 @@
         {
           "m": "2023-05",
           "i": 24000000,
-          "v": 19156719
+          "v": 19156718
         },
         {
           "m": "2023-06",
@@ -420,12 +420,12 @@
         {
           "m": "2023-07",
           "i": 26000000,
-          "v": 22467049
+          "v": 22467045
         },
         {
           "m": "2023-08",
           "i": 27000000,
-          "v": 23854409
+          "v": 23854411
         },
         {
           "m": "2023-09",
@@ -450,17 +450,17 @@
         {
           "m": "2024-01",
           "i": 32000000,
-          "v": 28763408
+          "v": 28763406
         },
         {
           "m": "2024-02",
           "i": 33000000,
-          "v": 29278631
+          "v": 29278633
         },
         {
           "m": "2024-03",
           "i": 34000000,
-          "v": 29776712
+          "v": 29776713
         },
         {
           "m": "2024-04",
@@ -480,12 +480,12 @@
         {
           "m": "2024-07",
           "i": 38000000,
-          "v": 28289239
+          "v": 28289240
         },
         {
           "m": "2024-08",
           "i": 39000000,
-          "v": 30299567
+          "v": 30299570
         },
         {
           "m": "2024-09",
@@ -495,12 +495,12 @@
         {
           "m": "2024-10",
           "i": 41000000,
-          "v": 31645287
+          "v": 31645284
         },
         {
           "m": "2024-11",
           "i": 42000000,
-          "v": 30639596
+          "v": 30639598
         },
         {
           "m": "2024-12",
@@ -510,12 +510,12 @@
         {
           "m": "2025-01",
           "i": 44000000,
-          "v": 31758431
+          "v": 31758427
         },
         {
           "m": "2025-02",
           "i": 45000000,
-          "v": 31281292
+          "v": 31281293
         },
         {
           "m": "2025-03",
@@ -535,97 +535,97 @@
         {
           "m": "2025-06",
           "i": 49000000,
-          "v": 77659818
+          "v": 77659819
         },
         {
           "m": "2025-07",
           "i": 50000000,
-          "v": 100848337
+          "v": 100848338
         },
         {
           "m": "2025-08",
           "i": 51000000,
-          "v": 105350014
+          "v": 105350015
         },
         {
           "m": "2025-09",
           "i": 52000000,
-          "v": 143116474
+          "v": 143116475
         },
         {
           "m": "2025-10",
           "i": 53000000,
-          "v": 171173303
+          "v": 171173304
         },
         {
           "m": "2025-11",
           "i": 54000000,
-          "v": 177186756
+          "v": 177186757
         },
         {
           "m": "2025-12",
           "i": 55000000,
-          "v": 237766720
+          "v": 237766722
         },
         {
           "m": "2026-01",
           "i": 56000000,
-          "v": 261516007
+          "v": 261516009
         },
         {
           "m": "2026-02",
           "i": 57000000,
-          "v": 277985969
+          "v": 277985971
         },
         {
           "m": "2026-03",
           "i": 58000000,
-          "v": 204314195
+          "v": 204314215
         },
         {
           "m": "2026-04",
           "i": 59000000,
-          "v": 231317835
+          "v": 231317837
         },
         {
           "m": "2026-05",
           "i": 60000000,
-          "v": 185477748
+          "v": 185477749
         },
         {
           "m": "2026-06",
           "i": 61000000,
-          "v": 135337792
+          "v": 135337793
         },
         {
           "m": "2026-07",
           "i": 62000000,
-          "v": 166327430
+          "v": 166327431
         },
         {
           "m": "2026-08",
           "i": 63000000,
-          "v": 192083133
+          "v": 192083135
         },
         {
           "m": "2026-09",
           "i": 64000000,
-          "v": 176659667
+          "v": 176659668
         },
         {
           "m": "2026-10",
           "i": 65000000,
-          "v": 125236269
+          "v": 125236270
         },
         {
           "m": "2026-11",
           "i": 66000000,
-          "v": 126960177
+          "v": 126960178
         },
         {
           "m": "2026-12",
           "i": 67000000,
-          "v": 122244110
+          "v": 123713736
         }
       ],
       "max": [
@@ -647,7 +647,7 @@
         {
           "m": "2021-09",
           "i": 4000000,
-          "v": 3541263
+          "v": 3541264
         },
         {
           "m": "2021-10",
@@ -672,7 +672,7 @@
         {
           "m": "2022-02",
           "i": 9000000,
-          "v": 7734164
+          "v": 7734165
         },
         {
           "m": "2022-03",
@@ -702,7 +702,7 @@
         {
           "m": "2022-08",
           "i": 15000000,
-          "v": 11615365
+          "v": 11615364
         },
         {
           "m": "2022-09",
@@ -722,7 +722,7 @@
         {
           "m": "2022-12",
           "i": 19000000,
-          "v": 14543588
+          "v": 14543589
         },
         {
           "m": "2023-01",
@@ -747,7 +747,7 @@
         {
           "m": "2023-05",
           "i": 24000000,
-          "v": 19156719
+          "v": 19156718
         },
         {
           "m": "2023-06",
@@ -757,12 +757,12 @@
         {
           "m": "2023-07",
           "i": 26000000,
-          "v": 22467049
+          "v": 22467045
         },
         {
           "m": "2023-08",
           "i": 27000000,
-          "v": 23854409
+          "v": 23854411
         },
         {
           "m": "2023-09",
@@ -787,17 +787,17 @@
         {
           "m": "2024-01",
           "i": 32000000,
-          "v": 28763408
+          "v": 28763406
         },
         {
           "m": "2024-02",
           "i": 33000000,
-          "v": 29278631
+          "v": 29278633
         },
         {
           "m": "2024-03",
           "i": 34000000,
-          "v": 29776712
+          "v": 29776713
         },
         {
           "m": "2024-04",
@@ -817,12 +817,12 @@
         {
           "m": "2024-07",
           "i": 38000000,
-          "v": 28289239
+          "v": 28289240
         },
         {
           "m": "2024-08",
           "i": 39000000,
-          "v": 30299567
+          "v": 30299570
         },
         {
           "m": "2024-09",
@@ -832,12 +832,12 @@
         {
           "m": "2024-10",
           "i": 41000000,
-          "v": 31645287
+          "v": 31645284
         },
         {
           "m": "2024-11",
           "i": 42000000,
-          "v": 30639596
+          "v": 30639598
         },
         {
           "m": "2024-12",
@@ -847,12 +847,12 @@
         {
           "m": "2025-01",
           "i": 44000000,
-          "v": 31758431
+          "v": 31758427
         },
         {
           "m": "2025-02",
           "i": 45000000,
-          "v": 31281292
+          "v": 31281293
         },
         {
           "m": "2025-03",
@@ -872,97 +872,97 @@
         {
           "m": "2025-06",
           "i": 49000000,
-          "v": 77659818
+          "v": 77659819
         },
         {
           "m": "2025-07",
           "i": 50000000,
-          "v": 100848337
+          "v": 100848338
         },
         {
           "m": "2025-08",
           "i": 51000000,
-          "v": 105350014
+          "v": 105350015
         },
         {
           "m": "2025-09",
           "i": 52000000,
-          "v": 143116474
+          "v": 143116475
         },
         {
           "m": "2025-10",
           "i": 53000000,
-          "v": 171173303
+          "v": 171173304
         },
         {
           "m": "2025-11",
           "i": 54000000,
-          "v": 177186756
+          "v": 177186757
         },
         {
           "m": "2025-12",
           "i": 55000000,
-          "v": 237766720
+          "v": 237766722
         },
         {
           "m": "2026-01",
           "i": 56000000,
-          "v": 261516007
+          "v": 261516009
         },
         {
           "m": "2026-02",
           "i": 57000000,
-          "v": 277985969
+          "v": 277985971
         },
         {
           "m": "2026-03",
           "i": 58000000,
-          "v": 204314195
+          "v": 204314215
         },
         {
           "m": "2026-04",
           "i": 59000000,
-          "v": 231317835
+          "v": 231317837
         },
         {
           "m": "2026-05",
           "i": 60000000,
-          "v": 185477748
+          "v": 185477749
         },
         {
           "m": "2026-06",
           "i": 61000000,
-          "v": 135337792
+          "v": 135337793
         },
         {
           "m": "2026-07",
           "i": 62000000,
-          "v": 166327430
+          "v": 166327431
         },
         {
           "m": "2026-08",
           "i": 63000000,
-          "v": 192083133
+          "v": 192083135
         },
         {
           "m": "2026-09",
           "i": 64000000,
-          "v": 176659667
+          "v": 176659668
         },
         {
           "m": "2026-10",
           "i": 65000000,
-          "v": 125236269
+          "v": 125236270
         },
         {
           "m": "2026-11",
           "i": 66000000,
-          "v": 126960177
+          "v": 126960178
         },
         {
           "m": "2026-12",
           "i": 67000000,
-          "v": 122244110
+          "v": 123713736
         }
       ]
     },
@@ -1301,7 +1301,7 @@
         {
           "m": "2026-12",
           "i": 67000000,
-          "v": 117837242
+          "v": 119253451
         }
       ],
       "max": [
@@ -1638,7 +1638,7 @@
         {
           "m": "2026-12",
           "i": 67000000,
-          "v": 117837242
+          "v": 119253451
         }
       ]
     }
