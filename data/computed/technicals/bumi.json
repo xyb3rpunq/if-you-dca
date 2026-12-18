@@ -2,19 +2,19 @@
   "id": "bumi",
   "symbol": "BUMI",
   "currency": "IDR",
-  "generatedAt": "2026-12-18T07:44:14.050Z",
-  "price": 132,
+  "generatedAt": "2026-12-18T14:39:53.795Z",
+  "price": 131,
   "dataFrom": "2001-07",
   "dailyBars": 476,
   "allTimeHigh": {
     "price": 8750,
     "at": "2008-06",
-    "distancePct": -98.49
+    "distancePct": -98.5
   },
   "allTimeLow": {
     "price": 15,
     "at": "2002-09",
-    "distancePct": 780
+    "distancePct": 773.33
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 46.23,
-    "sma20": 138.15,
-    "sma50": 133.94,
-    "sma200": 178.97,
-    "ema12": 134.913908,
-    "ema26": 136.090323,
-    "macd": -1.176415,
-    "macdSignal": 0.258863,
-    "macdHistogram": -1.435278,
-    "bollingerUpper": 154.958034,
-    "bollingerMiddle": 138.15,
-    "bollingerLower": 121.341966,
-    "bollingerBandwidth": 0.2433,
-    "atr14": 7.614051,
-    "stochK": 20.69,
-    "stochD": 10.34
+    "rsi14": 45.32,
+    "sma20": 138.1,
+    "sma50": 133.92,
+    "sma200": 178.965,
+    "ema12": 134.760062,
+    "ema26": 136.016249,
+    "macd": -1.256187,
+    "macdSignal": 0.242909,
+    "macdHistogram": -1.499096,
+    "bollingerUpper": 154.986681,
+    "bollingerMiddle": 138.1,
+    "bollingerLower": 121.213319,
+    "bollingerBandwidth": 0.2446,
+    "atr14": 7.68548,
+    "stochK": 17.24,
+    "stochD": 9.2
   }
 }
