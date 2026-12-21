@@ -1,6 +1,6 @@
 {
   "source": "yahoo-finance",
-  "fetchedAt": "2026-12-19T08:45:42.044Z",
+  "fetchedAt": "2026-12-21T08:22:23.622Z",
   "assets": {
     "usdidr": {
       "status": "ok",
@@ -34,10 +34,10 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.968765,
-        "tailMonths": 4,
-        "note": "4 bulan terbaru diskalakan ×0.9688 agar sejajar dengan deret historis"
+        "tailMonths": 3,
+        "note": "3 bulan terbaru diskalakan ×0.9688 agar sejajar dengan deret historis"
       },
-      "count": 304,
+      "count": 303,
       "to": "2026-12",
       "dividendContributionPct": 0
     },
@@ -47,10 +47,10 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.958487,
-        "tailMonths": 4,
-        "note": "4 bulan terbaru diskalakan ×0.9585 agar sejajar dengan deret historis"
+        "tailMonths": 3,
+        "note": "3 bulan terbaru diskalakan ×0.9585 agar sejajar dengan deret historis"
       },
-      "count": 304,
+      "count": 303,
       "to": "2026-12",
       "dividendContributionPct": 0
     },
