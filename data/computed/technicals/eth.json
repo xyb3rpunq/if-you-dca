@@ -2,19 +2,19 @@
   "id": "eth",
   "symbol": "ETH",
   "currency": "USD",
-  "generatedAt": "2026-12-21T08:22:49.725Z",
-  "price": 1504.4,
+  "generatedAt": "2026-12-21T21:55:00.843Z",
+  "price": 1475.62,
   "dataFrom": "2017-12",
   "dailyBars": 731,
   "allTimeHigh": {
     "price": 4953.73291,
     "at": "2025-08",
-    "distancePct": -69.63
+    "distancePct": -70.21
   },
   "allTimeLow": {
     "price": 82.829887,
     "at": "2018-12",
-    "distancePct": 1716.25
+    "distancePct": 1681.51
   },
   "supports": [
     {
@@ -66,21 +66,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 45.75,
-    "sma20": 1465.587518,
-    "sma50": 1722.309663,
-    "sma200": 2036.874984,
-    "ema12": 1485.444065,
-    "ema26": 1545.651945,
-    "macd": -60.20788,
-    "macdSignal": -91.757219,
-    "macdHistogram": 31.549339,
-    "bollingerUpper": 1624.534971,
-    "bollingerMiddle": 1465.587518,
-    "bollingerLower": 1306.640066,
-    "bollingerBandwidth": 0.2169,
-    "atr14": 94.389497,
-    "stochK": 70.61,
-    "stochD": 81.7
+    "rsi14": 43.67,
+    "sma20": 1464.148517,
+    "sma50": 1721.734062,
+    "sma200": 2036.731084,
+    "ema12": 1481.016368,
+    "ema26": 1543.520091,
+    "macd": -62.503723,
+    "macdSignal": -92.216387,
+    "macdHistogram": 29.712664,
+    "bollingerUpper": 1622.182873,
+    "bollingerMiddle": 1464.148517,
+    "bollingerLower": 1306.114161,
+    "bollingerBandwidth": 0.2159,
+    "atr14": 96.833998,
+    "stochK": 60.5,
+    "stochD": 78.33
   }
 }
