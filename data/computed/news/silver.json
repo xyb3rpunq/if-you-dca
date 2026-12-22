@@ -1,29 +1,32 @@
 {
   "id": "silver",
   "symbol": "XAGUSD",
-  "generatedAt": "2026-12-21T21:55:39.926Z",
+  "generatedAt": "2026-12-22T08:28:38.619Z",
   "count": 3,
+  "errors": [
+    "Google News HTTP 503"
+  ],
   "items": [
+    {
+      "title": "A sub-$800M silver developer sitting on $3.3B in project value",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/sub-800m-silver-developer-sitting-062348783.html",
+      "publisher": "Simply Wall St.",
+      "publishedAt": "2026-12-22T06:23:48.000Z",
+      "source": "yahoo"
+    },
+    {
+      "title": "AbraSilver Announces Positive Heap Leach PEA Results of Approximately 500 koz of Incremental Gold-Equivalent Production to the Diablillos DFS Base Case",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/abrasilver-announces-positive-heap-leach-223000774.html",
+      "publisher": "TMX Newsfile",
+      "publishedAt": "2026-12-21T22:30:00.000Z",
+      "source": "yahoo"
+    },
     {
       "title": "BC-Gold-Silver",
       "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200016261.html",
       "publisher": "Associated Press",
       "publishedAt": "2026-12-21T20:00:16.000Z",
       "source": "yahoo"
-    },
-    {
-      "title": "Cerro de Pasco Resources Reports First Results From Copper-Silver-Gold Zone at Quiulacocha, Intersecting 10.5 m at 0.65% Cu, 150 g/t Ag, 0.74 g/t Au and 142 g/t Ga",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/cerro-pasco-resources-reports-first-135700376.html",
-      "publisher": "GlobeNewswire",
-      "publishedAt": "2026-12-21T13:57:00.000Z",
-      "source": "yahoo"
-    },
-    {
-      "title": "Perak berpeluang menembus US$100 pada 2027, tet... - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSjNUMml5MHJHUDZBbUNURkRNdUZaSFdNb3d1dGx1Y0Nta3d2WWkxQU5Ic2Z4MnlDaVlPMEpZTzhQWkE0R2RYdjJ4UnlVSU9lakcxNU5yT2ktcmNaMlhFdDZkNml4QkRBYURaNGRDMlZGY01mZDZCWVBFUUtPVkpya1R3?oc=5",
-      "publisher": "Pluang",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "source": "google-news"
     }
   ]
 }

@@ -2,19 +2,19 @@
   "id": "oil",
   "symbol": "USOIL",
   "currency": "USD",
-  "generatedAt": "2026-12-21T21:55:00.843Z",
-  "price": 81.83,
+  "generatedAt": "2026-12-22T08:28:00.214Z",
+  "price": 81.7,
   "dataFrom": "2000-09",
-  "dailyBars": 502,
+  "dailyBars": 503,
   "allTimeHigh": {
     "price": 147.270004,
     "at": "2008-07",
-    "distancePct": -44.44
+    "distancePct": -44.52
   },
   "allTimeLow": {
     "price": 16.700001,
     "at": "2001-11",
-    "distancePct": 390
+    "distancePct": 389.22
   },
   "supports": [
     {
@@ -28,9 +28,9 @@
       "lastTouch": "2026-11-24"
     },
     {
-      "price": 75.18,
-      "touches": 1,
-      "lastTouch": "2025-02-03"
+      "price": 75.375,
+      "touches": 2,
+      "lastTouch": "2026-12-15"
     },
     {
       "price": 73.959999,
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-10",
   "indicators": {
-    "rsi14": 46.58,
-    "sma20": 81.691,
-    "sma50": 89.0598,
-    "sma200": 89.63975,
-    "ema12": 80.872738,
-    "ema26": 83.110338,
-    "macd": -2.2376,
-    "macdSignal": -2.64368,
-    "macdHistogram": 0.40608,
-    "bollingerUpper": 87.158638,
-    "bollingerMiddle": 81.691,
-    "bollingerLower": 76.223363,
-    "bollingerBandwidth": 0.1339,
-    "atr14": 3.148744,
-    "stochK": 50,
-    "stochD": 47.6
+    "rsi14": 46.31,
+    "sma20": 81.773,
+    "sma50": 88.8212,
+    "sma200": 89.57495,
+    "ema12": 81.014328,
+    "ema26": 83.013413,
+    "macd": -1.999084,
+    "macdSignal": -2.513357,
+    "macdHistogram": 0.514272,
+    "bollingerUpper": 87.19647,
+    "bollingerMiddle": 81.773,
+    "bollingerLower": 76.349531,
+    "bollingerBandwidth": 0.1326,
+    "atr14": 2.974141,
+    "stochK": 51.21,
+    "stochD": 49.15
   }
 }
