@@ -2,26 +2,21 @@
   "id": "asii",
   "symbol": "ASII",
   "currency": "IDR",
-  "generatedAt": "2026-12-22T08:28:00.214Z",
-  "price": 5625,
+  "generatedAt": "2026-12-22T20:06:42.891Z",
+  "price": 5600,
   "dataFrom": "2000-11",
-  "dailyBars": 475,
+  "dailyBars": 474,
   "allTimeHigh": {
     "price": 9350,
     "at": "2017-04",
-    "distancePct": -39.84
+    "distancePct": -40.11
   },
   "allTimeLow": {
     "price": 85.008781,
     "at": "2001-04",
-    "distancePct": 6516.96
+    "distancePct": 6487.55
   },
   "supports": [
-    {
-      "price": 5600,
-      "touches": 2,
-      "lastTouch": "2025-10-17"
-    },
     {
       "price": 5287.5,
       "touches": 2,
@@ -36,6 +31,11 @@
       "price": 5025,
       "touches": 1,
       "lastTouch": "2025-01-16"
+    },
+    {
+      "price": 4971.25,
+      "touches": 8,
+      "lastTouch": "2026-10-28"
     }
   ],
   "resistances": [
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 55.29,
-    "sma20": 5643.75,
-    "sma50": 5240.8,
-    "sma200": 5287.2,
-    "ema12": 5601.921375,
-    "ema26": 5525.118051,
-    "macd": 76.803324,
-    "macdSignal": 105.723409,
-    "macdHistogram": -28.920085,
-    "bollingerUpper": 5832.744048,
-    "bollingerMiddle": 5643.75,
-    "bollingerLower": 5454.755952,
-    "bollingerBandwidth": 0.067,
-    "atr14": 155.137348,
-    "stochK": 58.33,
-    "stochD": 46.24
+    "rsi14": 56.58,
+    "sma20": 5635,
+    "sma50": 5223.3,
+    "sma200": 5291.825,
+    "ema12": 5597.725261,
+    "ema26": 5517.127495,
+    "macd": 80.597766,
+    "macdSignal": 112.95343,
+    "macdHistogram": -32.355664,
+    "bollingerUpper": 5842.002415,
+    "bollingerMiddle": 5635,
+    "bollingerLower": 5427.997585,
+    "bollingerBandwidth": 0.0735,
+    "atr14": 161.30176,
+    "stochK": 47.06,
+    "stochD": 36.06
   }
 }
