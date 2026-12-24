@@ -2,21 +2,26 @@
   "id": "spx",
   "symbol": "SPX",
   "currency": "USD",
-  "generatedAt": "2026-12-24T08:17:22.529Z",
-  "price": 7378.44,
+  "generatedAt": "2026-12-24T19:44:16.998Z",
+  "price": 7430.93,
   "dataFrom": "1997-01",
   "dailyBars": 501,
   "allTimeHigh": {
     "price": 7844.52002,
     "at": "2026-10",
-    "distancePct": -5.94
+    "distancePct": -5.27
   },
   "allTimeLow": {
     "price": 666.789978,
     "at": "2009-03",
-    "distancePct": 1006.56
+    "distancePct": 1014.43
   },
   "supports": [
+    {
+      "price": 7399.843262,
+      "touches": 3,
+      "lastTouch": "2026-12-02"
+    },
     {
       "price": 7294.907593,
       "touches": 4,
@@ -31,19 +36,9 @@
       "price": 6881.098389,
       "touches": 6,
       "lastTouch": "2026-12-16"
-    },
-    {
-      "price": 6754.868327,
-      "touches": 6,
-      "lastTouch": "2026-02-17"
     }
   ],
   "resistances": [
-    {
-      "price": 7399.843262,
-      "touches": 3,
-      "lastTouch": "2026-12-02"
-    },
     {
       "price": 7568.715007,
       "touches": 6,
@@ -71,21 +66,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 54.93,
-    "sma20": 7228.982983,
-    "sma50": 7411.451377,
-    "sma200": 7388.055413,
-    "ema12": 7234.209543,
-    "ema26": 7269.838748,
-    "macd": -35.629206,
-    "macdSignal": -76.164092,
-    "macdHistogram": 40.534887,
-    "bollingerUpper": 7534.371995,
-    "bollingerMiddle": 7228.982983,
-    "bollingerLower": 6923.593972,
-    "bollingerBandwidth": 0.0845,
-    "atr14": 122.801251,
-    "stochK": 99.62,
-    "stochD": 88.61
+    "rsi14": 57.07,
+    "sma20": 7241.390503,
+    "sma50": 7405.691182,
+    "sma200": 7391.331064,
+    "ema12": 7264.474255,
+    "ema26": 7281.771447,
+    "macd": -17.297191,
+    "macdSignal": -64.390712,
+    "macdHistogram": 47.093521,
+    "bollingerUpper": 7558.212612,
+    "bollingerMiddle": 7241.390503,
+    "bollingerLower": 6924.568394,
+    "bollingerBandwidth": 0.0875,
+    "atr14": 118.183297,
+    "stochK": 98.97,
+    "stochD": 93.08
   }
 }
