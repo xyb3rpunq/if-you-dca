@@ -2,19 +2,19 @@
   "id": "hrta",
   "symbol": "HRTA",
   "currency": "IDR",
-  "generatedAt": "2026-12-26T09:14:50.439Z",
-  "price": 1310,
+  "generatedAt": "2026-12-28T09:20:20.134Z",
+  "price": 1275,
   "dataFrom": "2017-07",
-  "dailyBars": 476,
+  "dailyBars": 474,
   "allTimeHigh": {
     "price": 3440,
     "at": "2026-03",
-    "distancePct": -61.92
+    "distancePct": -62.94
   },
   "allTimeLow": {
     "price": 170,
     "at": "2019-12",
-    "distancePct": 670.59
+    "distancePct": 650
   },
   "supports": [
     {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 40.75,
-    "sma20": 1349.75,
-    "sma50": 1425.3,
-    "sma200": 2072.65,
-    "ema12": 1338.474648,
-    "ema26": 1375.194052,
-    "macd": -36.719405,
-    "macdSignal": -39.82874,
-    "macdHistogram": 3.109335,
-    "bollingerUpper": 1438.151075,
-    "bollingerMiddle": 1349.75,
-    "bollingerLower": 1261.348925,
-    "bollingerBandwidth": 0.131,
-    "atr14": 56.856595,
-    "stochK": 9.38,
-    "stochD": 8.47
+    "rsi14": 37.26,
+    "sma20": 1352,
+    "sma50": 1412.8,
+    "sma200": 2063.025,
+    "ema12": 1328.709317,
+    "ema26": 1367.772271,
+    "macd": -39.062954,
+    "macdSignal": -39.675583,
+    "macdHistogram": 0.612629,
+    "bollingerUpper": 1429.743167,
+    "bollingerMiddle": 1352,
+    "bollingerLower": 1274.256833,
+    "bollingerBandwidth": 0.115,
+    "atr14": 56.009695,
+    "stochK": 5.56,
+    "stochD": 6.02
   }
 }

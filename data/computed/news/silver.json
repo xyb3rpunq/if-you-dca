@@ -1,9 +1,19 @@
 {
   "id": "silver",
   "symbol": "XAGUSD",
-  "generatedAt": "2026-12-26T09:15:31.707Z",
+  "generatedAt": "2026-12-28T09:20:58.790Z",
   "count": 3,
+  "errors": [
+    "Google News HTTP 429"
+  ],
   "items": [
+    {
+      "title": "Silver Is Having Its Worst Year Since 1981",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-having-worst-since-1981-171330268.html",
+      "publisher": "24/7 Wall St.",
+      "publishedAt": "2026-12-26T17:13:30.000Z",
+      "source": "yahoo"
+    },
     {
       "title": "Caught Out By Avino Silver (TSX:ASM)'s Slide? Here's What Bears Saw",
       "url": "https://finance.yahoo.com/markets/stocks/articles/caught-avino-silver-tsx-asm-151123180.html",
@@ -16,13 +26,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/inside-aya-gold-silvers-third-145319878.html",
       "publisher": "Motley Fool",
       "publishedAt": "2026-12-24T14:53:19.000Z",
-      "source": "yahoo"
-    },
-    {
-      "title": "Silver Price Today: Silver Rises 1.55% on December 24, 2026",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-price-today-december-24-110909094.html",
-      "publisher": "USA TODAY",
-      "publishedAt": "2026-12-24T11:09:09.000Z",
       "source": "yahoo"
     }
   ]
