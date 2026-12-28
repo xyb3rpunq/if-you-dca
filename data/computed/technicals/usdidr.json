@@ -2,21 +2,26 @@
   "id": "usdidr",
   "symbol": "USDIDR",
   "currency": "IDR",
-  "generatedAt": "2026-12-28T09:20:20.134Z",
-  "price": 18440,
+  "generatedAt": "2026-12-28T23:35:54.590Z",
+  "price": 18458,
   "dataFrom": "2001-07",
   "dailyBars": 515,
   "allTimeHigh": {
     "price": 197804,
     "at": "2008-03",
-    "distancePct": -90.68
+    "distancePct": -90.67
   },
   "allTimeLow": {
     "price": 0.896861,
     "at": "2012-01",
-    "distancePct": 2055959.93
+    "distancePct": 2057966.93
   },
   "supports": [
+    {
+      "price": 18451.099609,
+      "touches": 2,
+      "lastTouch": "2026-12-17"
+    },
     {
       "price": 18191,
       "touches": 3,
@@ -31,20 +36,9 @@
       "price": 17718.200195,
       "touches": 4,
       "lastTouch": "2026-11-19"
-    },
-    {
-      "price": 17401.239453,
-      "touches": 5,
-      "lastTouch": "2026-11-05"
     }
   ],
-  "resistances": [
-    {
-      "price": 18451.099609,
-      "touches": 2,
-      "lastTouch": "2026-12-17"
-    }
-  ],
+  "resistances": [],
   "pivots": {
     "pivot": 18086.033203,
     "r1": 18662.867188,
@@ -56,21 +50,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 55.83,
-    "sma20": 18343.355078,
-    "sma50": 18100.790039,
-    "sma200": 17773.234531,
-    "ema12": 18385.7174,
-    "ema26": 18281.793391,
-    "macd": 103.924009,
-    "macdSignal": 110.206022,
-    "macdHistogram": -6.282013,
-    "bollingerUpper": 18631.117385,
-    "bollingerMiddle": 18343.355078,
-    "bollingerLower": 18055.592772,
-    "bollingerBandwidth": 0.0314,
-    "atr14": 168.766537,
-    "stochK": 86.79,
-    "stochD": 89.5
+    "rsi14": 56.42,
+    "sma20": 18344.255078,
+    "sma50": 18101.150039,
+    "sma200": 17773.324531,
+    "ema12": 18388.486631,
+    "ema26": 18283.126725,
+    "macd": 105.359906,
+    "macdSignal": 110.493202,
+    "macdHistogram": -5.133295,
+    "bollingerUpper": 18633.330412,
+    "bollingerMiddle": 18344.255078,
+    "bollingerLower": 18055.179745,
+    "bollingerBandwidth": 0.0315,
+    "atr14": 168.837965,
+    "stochK": 100,
+    "stochD": 93.9
   }
 }
