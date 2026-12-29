@@ -2,19 +2,19 @@
   "id": "bbni",
   "symbol": "BBNI",
   "currency": "IDR",
-  "generatedAt": "2026-12-28T23:35:54.590Z",
-  "price": 3260,
+  "generatedAt": "2026-12-29T09:04:50.403Z",
+  "price": 3310,
   "dataFrom": "2004-01",
-  "dailyBars": 474,
+  "dailyBars": 475,
   "allTimeHigh": {
     "price": 6250,
     "at": "2024-03",
-    "distancePct": -47.84
+    "distancePct": -47.04
   },
   "allTimeLow": {
     "price": 187.230408,
     "at": "2008-11",
-    "distancePct": 1641.17
+    "distancePct": 1667.88
   },
   "supports": [
     {
@@ -66,21 +66,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 35.93,
-    "sma20": 3459.5,
-    "sma50": 3417.2,
-    "sma200": 3614.75,
-    "ema12": 3346.82207,
-    "ema26": 3413.01615,
-    "macd": -66.194079,
-    "macdSignal": -40.230219,
-    "macdHistogram": -25.963861,
-    "bollingerUpper": 3787.797122,
-    "bollingerMiddle": 3459.5,
-    "bollingerLower": 3131.202878,
+    "rsi14": 41.25,
+    "sma20": 3444.5,
+    "sma50": 3424,
+    "sma200": 3609.3,
+    "ema12": 3341.157136,
+    "ema26": 3405.385324,
+    "macd": -64.228187,
+    "macdSignal": -45.029812,
+    "macdHistogram": -19.198375,
+    "bollingerUpper": 3771.331761,
+    "bollingerMiddle": 3444.5,
+    "bollingerLower": 3117.668239,
     "bollingerBandwidth": 0.1898,
-    "atr14": 82.903695,
-    "stochK": 13.33,
-    "stochD": 17.91
+    "atr14": 82.696289,
+    "stochK": 27.5,
+    "stochD": 20.13
   }
 }
