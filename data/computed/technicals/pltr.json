@@ -2,19 +2,19 @@
   "id": "pltr",
   "symbol": "PLTR",
   "currency": "USD",
-  "generatedAt": "2026-12-30T08:58:30.816Z",
-  "price": 208.53,
+  "generatedAt": "2026-12-30T20:30:27.266Z",
+  "price": 211.57,
   "dataFrom": "2020-10",
-  "dailyBars": 501,
+  "dailyBars": 502,
   "allTimeHigh": {
-    "price": 212.940002,
-    "at": "2026-10",
-    "distancePct": -2.07
+    "price": 216.179993,
+    "at": "2026-12",
+    "distancePct": -2.13
   },
   "allTimeLow": {
     "price": 5.92,
     "at": "2022-12",
-    "distancePct": 3422.47
+    "distancePct": 3473.82
   },
   "supports": [
     {
@@ -56,21 +56,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 68.17,
-    "sma20": 190.758501,
-    "sma50": 181.1554,
-    "sma200": 159.472874,
-    "ema12": 199.082255,
-    "ema26": 189.963133,
-    "macd": 9.119122,
-    "macdSignal": 6.718458,
-    "macdHistogram": 2.400664,
-    "bollingerUpper": 215.806453,
-    "bollingerMiddle": 190.758501,
-    "bollingerLower": 165.710549,
-    "bollingerBandwidth": 0.2626,
-    "atr14": 7.406126,
-    "stochK": 93.56,
-    "stochD": 91.72
+    "rsi14": 69.92,
+    "sma20": 192.309501,
+    "sma50": 181.5038,
+    "sma200": 159.767125,
+    "ema12": 201.003448,
+    "ema26": 191.563642,
+    "macd": 9.439805,
+    "macdSignal": 7.262727,
+    "macdHistogram": 2.177078,
+    "bollingerUpper": 218.454454,
+    "bollingerMiddle": 192.309501,
+    "bollingerLower": 166.164548,
+    "bollingerBandwidth": 0.2719,
+    "atr14": 7.444617,
+    "stochK": 89.3,
+    "stochD": 90.63
   }
 }

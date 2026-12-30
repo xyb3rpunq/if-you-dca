@@ -2,21 +2,26 @@
   "id": "indf",
   "symbol": "INDF",
   "currency": "IDR",
-  "generatedAt": "2026-12-30T08:58:30.816Z",
-  "price": 7200,
+  "generatedAt": "2026-12-30T20:30:27.266Z",
+  "price": 7275,
   "dataFrom": "2000-11",
-  "dailyBars": 476,
+  "dailyBars": 475,
   "allTimeHigh": {
     "price": 9200,
     "at": "2016-09",
-    "distancePct": -21.74
+    "distancePct": -20.92
   },
   "allTimeLow": {
     "price": 475,
     "at": "2002-10",
-    "distancePct": 1415.79
+    "distancePct": 1431.58
   },
   "supports": [
+    {
+      "price": 7233.333333,
+      "touches": 3,
+      "lastTouch": "2026-05-07"
+    },
     {
       "price": 7033.333333,
       "touches": 9,
@@ -31,19 +36,9 @@
       "price": 6550,
       "touches": 4,
       "lastTouch": "2026-09-29"
-    },
-    {
-      "price": 6200,
-      "touches": 2,
-      "lastTouch": "2026-10-30"
     }
   ],
   "resistances": [
-    {
-      "price": 7233.333333,
-      "touches": 3,
-      "lastTouch": "2026-05-07"
-    },
     {
       "price": 7350,
       "touches": 3,
@@ -58,6 +53,11 @@
       "price": 7608.333333,
       "touches": 3,
       "lastTouch": "2026-12-11"
+    },
+    {
+      "price": 7775,
+      "touches": 2,
+      "lastTouch": "2025-09-03"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 48.18,
+    "rsi14": 51.25,
     "sma20": 7346.25,
-    "sma50": 7046,
-    "sma200": 6866.875,
-    "ema12": 7282.188071,
-    "ema26": 7246.67353,
-    "macd": 35.514541,
-    "macdSignal": 70.020123,
-    "macdHistogram": -34.505582,
+    "sma50": 7031.5,
+    "sma200": 6862.875,
+    "ema12": 7297.131357,
+    "ema26": 7250.407412,
+    "macd": 46.723944,
+    "macdSignal": 78.646518,
+    "macdHistogram": -31.922574,
     "bollingerUpper": 7606.670333,
     "bollingerMiddle": 7346.25,
     "bollingerLower": 7085.829667,
     "bollingerBandwidth": 0.0709,
-    "atr14": 181.400347,
-    "stochK": 28,
-    "stochD": 37.33
+    "atr14": 183.815758,
+    "stochK": 40,
+    "stochD": 40
   }
 }
