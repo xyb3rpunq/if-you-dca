@@ -2,8 +2,8 @@
   "id": "spx",
   "symbol": "SPX",
   "currency": "USD",
-  "generatedAt": "2026-12-29T21:00:39.235Z",
-  "price": 7393.46,
+  "generatedAt": "2026-12-30T08:58:30.816Z",
+  "price": 7393.4,
   "dataFrom": "1997-01",
   "dailyBars": 501,
   "allTimeHigh": {
@@ -14,7 +14,7 @@
   "allTimeLow": {
     "price": 666.789978,
     "at": "2009-03",
-    "distancePct": 1008.81
+    "distancePct": 1008.8
   },
   "supports": [
     {
@@ -72,20 +72,20 @@
   "pivotBasis": "2026-11",
   "indicators": {
     "rsi14": 54.96,
-    "sma20": 7249.901001,
-    "sma50": 7393.869785,
-    "sma200": 7398.869165,
-    "ema12": 7304.43011,
-    "ema26": 7299.454736,
-    "macd": 4.975374,
-    "macdSignal": -40.805614,
-    "macdHistogram": 45.780987,
-    "bollingerUpper": 7578.919578,
-    "bollingerMiddle": 7249.901001,
-    "bollingerLower": 6920.882424,
+    "sma20": 7249.897998,
+    "sma50": 7393.868584,
+    "sma200": 7398.868865,
+    "ema12": 7304.42087,
+    "ema26": 7299.450288,
+    "macd": 4.970583,
+    "macdSignal": -40.806572,
+    "macdHistogram": 45.777155,
+    "bollingerUpper": 7578.911335,
+    "bollingerMiddle": 7249.897998,
+    "bollingerLower": 6920.884661,
     "bollingerBandwidth": 0.0908,
     "atr14": 108.357082,
-    "stochK": 92.17,
+    "stochK": 92.16,
     "stochD": 95.98
   }
 }

@@ -2,21 +2,26 @@
   "id": "bumi",
   "symbol": "BUMI",
   "currency": "IDR",
-  "generatedAt": "2026-12-29T21:00:39.235Z",
-  "price": 116,
+  "generatedAt": "2026-12-30T08:58:30.816Z",
+  "price": 120,
   "dataFrom": "2001-07",
-  "dailyBars": 474,
+  "dailyBars": 476,
   "allTimeHigh": {
     "price": 8750,
     "at": "2008-06",
-    "distancePct": -98.67
+    "distancePct": -98.63
   },
   "allTimeLow": {
     "price": 15,
     "at": "2002-09",
-    "distancePct": 673.33
+    "distancePct": 700
   },
   "supports": [
+    {
+      "price": 117,
+      "touches": 2,
+      "lastTouch": "2026-11-20"
+    },
     {
       "price": 115.75,
       "touches": 4,
@@ -31,24 +36,9 @@
       "price": 107,
       "touches": 1,
       "lastTouch": "2025-09-11"
-    },
-    {
-      "price": 105,
-      "touches": 1,
-      "lastTouch": "2025-03-10"
     }
   ],
   "resistances": [
-    {
-      "price": 117,
-      "touches": 2,
-      "lastTouch": "2026-11-20"
-    },
-    {
-      "price": 120,
-      "touches": 1,
-      "lastTouch": "2025-09-04"
-    },
     {
       "price": 124,
       "touches": 1,
@@ -58,6 +48,16 @@
       "price": 126,
       "touches": 2,
       "lastTouch": "2026-06-08"
+    },
+    {
+      "price": 128.5,
+      "touches": 2,
+      "lastTouch": "2026-07-01"
+    },
+    {
+      "price": 137,
+      "touches": 1,
+      "lastTouch": "2025-11-05"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 37.25,
-    "sma20": 137.7,
-    "sma50": 130.98,
-    "sma200": 176.01,
-    "ema12": 130.591788,
-    "ema26": 133.495973,
-    "macd": -2.904184,
-    "macdSignal": -1.235161,
-    "macdHistogram": -1.669024,
-    "bollingerUpper": 155.723318,
-    "bollingerMiddle": 137.7,
-    "bollingerLower": 119.676682,
-    "bollingerBandwidth": 0.2618,
-    "atr14": 7.338765,
-    "stochK": 0,
-    "stochD": 5.92
+    "rsi14": 38.68,
+    "sma20": 135,
+    "sma50": 130.52,
+    "sma200": 174.66,
+    "ema12": 127.06276,
+    "ema26": 131.296273,
+    "macd": -4.233513,
+    "macdSignal": -2.253698,
+    "macdHistogram": -1.979815,
+    "bollingerUpper": 155.610677,
+    "bollingerMiddle": 135,
+    "bollingerLower": 114.389323,
+    "bollingerBandwidth": 0.3053,
+    "atr14": 7.363527,
+    "stochK": 15.15,
+    "stochD": 6.03
   }
 }
