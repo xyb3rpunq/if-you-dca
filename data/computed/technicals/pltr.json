@@ -2,26 +2,21 @@
   "id": "pltr",
   "symbol": "PLTR",
   "currency": "USD",
-  "generatedAt": "2026-12-31T08:57:01.945Z",
-  "price": 212.92,
+  "generatedAt": "2026-12-31T20:45:16.207Z",
+  "price": 211.23,
   "dataFrom": "2020-10",
-  "dailyBars": 501,
+  "dailyBars": 502,
   "allTimeHigh": {
     "price": 216.190002,
     "at": "2026-12",
-    "distancePct": -1.51
+    "distancePct": -2.29
   },
   "allTimeLow": {
     "price": 5.92,
     "at": "2022-12",
-    "distancePct": 3496.62
+    "distancePct": 3468.07
   },
   "supports": [
-    {
-      "price": 211.955002,
-      "touches": 2,
-      "lastTouch": "2026-12-21"
-    },
     {
       "price": 207.520004,
       "touches": 1,
@@ -36,9 +31,20 @@
       "price": 194.679993,
       "touches": 1,
       "lastTouch": "2026-09-24"
+    },
+    {
+      "price": 190.389999,
+      "touches": 1,
+      "lastTouch": "2025-12-10"
     }
   ],
-  "resistances": [],
+  "resistances": [
+    {
+      "price": 211.955002,
+      "touches": 2,
+      "lastTouch": "2026-12-21"
+    }
+  ],
   "pivots": {
     "pivot": 166.073334,
     "r1": 189.866669,
@@ -50,21 +56,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 70.64,
-    "sma20": 192.377,
-    "sma50": 181.5308,
-    "sma200": 159.773874,
-    "ema12": 201.211139,
-    "ema26": 191.663642,
-    "macd": 9.547497,
-    "macdSignal": 7.284266,
-    "macdHistogram": 2.263231,
-    "bollingerUpper": 218.726677,
-    "bollingerMiddle": 192.377,
-    "bollingerLower": 166.027324,
-    "bollingerBandwidth": 0.2739,
-    "atr14": 7.447832,
-    "stochK": 92.41,
-    "stochD": 91.67
+    "rsi14": 68.43,
+    "sma20": 193.7465,
+    "sma50": 181.9034,
+    "sma200": 160.054624,
+    "ema12": 202.752501,
+    "ema26": 193.113001,
+    "macd": 9.6395,
+    "macdSignal": 7.755313,
+    "macdHistogram": 1.884187,
+    "bollingerUpper": 221.010292,
+    "bollingerMiddle": 193.7465,
+    "bollingerLower": 166.482709,
+    "bollingerBandwidth": 0.2814,
+    "atr14": 7.490844,
+    "stochK": 88.49,
+    "stochD": 91.48
   }
 }

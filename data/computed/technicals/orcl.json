@@ -2,19 +2,19 @@
   "id": "orcl",
   "symbol": "ORCL",
   "currency": "USD",
-  "generatedAt": "2026-12-31T08:57:01.945Z",
-  "price": 113.42,
+  "generatedAt": "2026-12-31T20:45:16.207Z",
+  "price": 110.795,
   "dataFrom": "1997-01",
-  "dailyBars": 501,
+  "dailyBars": 502,
   "allTimeHigh": {
     "price": 345.720001,
     "at": "2025-09",
-    "distancePct": -67.19
+    "distancePct": -67.95
   },
   "allTimeLow": {
     "price": 2.958333,
     "at": "1998-01",
-    "distancePct": 3733.92
+    "distancePct": 3645.18
   },
   "supports": [
     {
@@ -66,21 +66,21 @@
   },
   "pivotBasis": "2026-11",
   "indicators": {
-    "rsi14": 50.09,
-    "sma20": 109.0385,
-    "sma50": 115.9342,
-    "sma200": 147.41505,
-    "ema12": 114.365576,
-    "ema26": 113.262468,
-    "macd": 1.103108,
-    "macdSignal": -0.283119,
-    "macdHistogram": 1.386227,
-    "bollingerUpper": 127.977848,
-    "bollingerMiddle": 109.0385,
-    "bollingerLower": 90.099152,
-    "bollingerBandwidth": 0.3474,
-    "atr14": 5.90987,
-    "stochK": 58.96,
-    "stochD": 66.02
+    "rsi14": 47.08,
+    "sma20": 109.21875,
+    "sma50": 115.5273,
+    "sma200": 147.195575,
+    "ema12": 113.816257,
+    "ema26": 113.079692,
+    "macd": 0.736564,
+    "macdSignal": -0.079182,
+    "macdHistogram": 0.815747,
+    "bollingerUpper": 128.152915,
+    "bollingerMiddle": 109.21875,
+    "bollingerLower": 90.284585,
+    "bollingerBandwidth": 0.3467,
+    "atr14": 5.791951,
+    "stochK": 50.39,
+    "stochD": 58.1
   }
 }

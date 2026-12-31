@@ -2,21 +2,26 @@
   "id": "oil",
   "symbol": "USOIL",
   "currency": "USD",
-  "generatedAt": "2026-12-31T08:57:01.945Z",
-  "price": 79.85,
+  "generatedAt": "2026-12-31T20:45:16.207Z",
+  "price": 80.7,
   "dataFrom": "2000-09",
   "dailyBars": 503,
   "allTimeHigh": {
     "price": 147.270004,
     "at": "2008-07",
-    "distancePct": -45.78
+    "distancePct": -45.2
   },
   "allTimeLow": {
     "price": 16.700001,
     "at": "2001-11",
-    "distancePct": 378.14
+    "distancePct": 383.23
   },
   "supports": [
+    {
+      "price": 80.316666,
+      "touches": 3,
+      "lastTouch": "2026-08-26"
+    },
     {
       "price": 78.735001,
       "touches": 2,
@@ -31,19 +36,9 @@
       "price": 73.959999,
       "touches": 2,
       "lastTouch": "2026-08-05"
-    },
-    {
-      "price": 72.764999,
-      "touches": 2,
-      "lastTouch": "2025-04-02"
     }
   ],
   "resistances": [
-    {
-      "price": 80.316666,
-      "touches": 3,
-      "lastTouch": "2026-08-26"
-    },
     {
       "price": 84.443334,
       "touches": 3,
@@ -58,6 +53,11 @@
       "price": 88.583333,
       "touches": 3,
       "lastTouch": "2026-12-02"
+    },
+    {
+      "price": 93.5,
+      "touches": 1,
+      "lastTouch": "2026-07-23"
     }
   ],
   "pivots": {
