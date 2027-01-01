@@ -6,7 +6,7 @@
   "description": "SILVER (US$/OZ)",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-31T20:44:50.686Z",
+  "fetchedAt": "2027-01-01T09:17:11.896Z",
   "historicalSnapshotAt": "2026-08-09T21:41:37.372Z",
   "seam": {
     "mode": "merged",
@@ -15,8 +15,8 @@
     "tailMonths": 3,
     "note": "3 bulan terbaru diskalakan ×0.9585 agar sejajar dengan deret historis"
   },
-  "marketPrice": 42.665,
-  "lastMonthIsPartial": true,
+  "marketPrice": 42.54,
+  "lastMonthIsPartial": false,
   "count": 303,
   "from": "2001-09",
   "to": "2026-12",
@@ -1234,7 +1234,7 @@
     },
     {
       "m": "2026-12",
-      "c": 40.89386917525786
+      "c": 40.774058240364695
     }
   ],
   "monthlyTotal": [
@@ -2448,7 +2448,7 @@
     },
     {
       "m": "2026-12",
-      "c": 40.89386917525786
+      "c": 40.774058240364695
     }
   ]
 }

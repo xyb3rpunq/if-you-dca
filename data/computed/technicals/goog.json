@@ -2,19 +2,19 @@
   "id": "goog",
   "symbol": "GOOG",
   "currency": "USD",
-  "generatedAt": "2026-12-31T20:45:16.207Z",
-  "price": 276.97,
+  "generatedAt": "2027-01-01T09:17:37.255Z",
+  "price": 277.68,
   "dataFrom": "2004-09",
-  "dailyBars": 502,
+  "dailyBars": 501,
   "allTimeHigh": {
     "price": 404.470001,
     "at": "2026-05",
-    "distancePct": -31.52
+    "distancePct": -31.35
   },
   "allTimeLow": {
     "price": 2.464263,
     "at": "2004-09",
-    "distancePct": 11139.47
+    "distancePct": 11168.28
   },
   "supports": [
     {
@@ -61,31 +61,31 @@
     }
   ],
   "pivots": {
-    "pivot": 284.697327,
-    "r1": 308.702667,
-    "s1": 267.774658,
-    "r2": 325.625336,
-    "s2": 243.769318,
-    "r3": 349.630676,
-    "s3": 226.846649
+    "pivot": 276.868327,
+    "r1": 279.061666,
+    "s1": 275.486654,
+    "r2": 280.443339,
+    "s2": 273.293315,
+    "r3": 282.636678,
+    "s3": 271.911641
   },
-  "pivotBasis": "2026-11",
+  "pivotBasis": "2026-12",
   "indicators": {
-    "rsi14": 46.1,
-    "sma20": 277.627,
-    "sma50": 284.863401,
-    "sma200": 330.853949,
-    "ema12": 279.931363,
-    "ema26": 281.114808,
-    "macd": -1.183444,
-    "macdSignal": -2.510093,
-    "macdHistogram": 1.326648,
-    "bollingerUpper": 295.794782,
-    "bollingerMiddle": 277.627,
-    "bollingerLower": 259.459219,
-    "bollingerBandwidth": 0.1309,
-    "atr14": 7.84342,
-    "stochK": 57.4,
-    "stochD": 63.02
+    "rsi14": 46.64,
+    "sma20": 277.6625,
+    "sma50": 284.877601,
+    "sma200": 330.857499,
+    "ema12": 280.040593,
+    "ema26": 281.1674,
+    "macd": -1.126807,
+    "macdSignal": -2.498765,
+    "macdHistogram": 1.371958,
+    "bollingerUpper": 295.827782,
+    "bollingerMiddle": 277.6625,
+    "bollingerLower": 259.497218,
+    "bollingerBandwidth": 0.1308,
+    "atr14": 7.845918,
+    "stochK": 59.33,
+    "stochD": 63.66
   }
 }

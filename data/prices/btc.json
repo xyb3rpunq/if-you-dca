@@ -6,20 +6,20 @@
   "description": "Bitcoin all time history index",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-31T20:44:50.686Z",
+  "fetchedAt": "2027-01-01T09:17:11.896Z",
   "historicalSnapshotAt": "2026-08-09T21:41:39.770Z",
   "seam": {
     "mode": "merged",
     "anchorMonth": "2026-08",
     "ratio": 0.829634,
-    "tailMonths": 4,
-    "note": "4 bulan terbaru diskalakan ×0.8296 agar sejajar dengan deret historis"
+    "tailMonths": 5,
+    "note": "5 bulan terbaru diskalakan ×0.8296 agar sejajar dengan deret historis"
   },
-  "marketPrice": 49193.23,
+  "marketPrice": 49425.08,
   "lastMonthIsPartial": true,
-  "count": 207,
+  "count": 208,
   "from": "2009-10",
-  "to": "2026-12",
+  "to": "2027-01",
   "hasDividendData": false,
   "dividendContributionPct": 0,
   "dividendFactorAtStart": 1,
@@ -850,7 +850,11 @@
     },
     {
       "m": "2026-12",
-      "c": 40812.3662739893
+      "c": 41430.42076281364
+    },
+    {
+      "m": "2027-01",
+      "c": 41004.71492392502
     }
   ],
   "monthlyTotal": [
@@ -1680,7 +1684,11 @@
     },
     {
       "m": "2026-12",
-      "c": 40812.3662739893
+      "c": 41430.42076281364
+    },
+    {
+      "m": "2027-01",
+      "c": 41004.71492392502
     }
   ]
 }

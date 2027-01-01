@@ -6,20 +6,20 @@
   "description": "Ethereum all time history index",
   "currency": "USD",
   "interval": "1M",
-  "fetchedAt": "2026-12-31T20:44:50.686Z",
+  "fetchedAt": "2027-01-01T09:17:11.896Z",
   "historicalSnapshotAt": "2026-08-09T21:41:40.731Z",
   "seam": {
     "mode": "merged",
     "anchorMonth": "2026-08",
     "ratio": 0.779838,
-    "tailMonths": 4,
-    "note": "4 bulan terbaru diskalakan ×0.7798 agar sejajar dengan deret historis"
+    "tailMonths": 5,
+    "note": "5 bulan terbaru diskalakan ×0.7798 agar sejajar dengan deret historis"
   },
-  "marketPrice": 1583.98,
+  "marketPrice": 1603.96,
   "lastMonthIsPartial": true,
-  "count": 137,
+  "count": 138,
   "from": "2015-08",
-  "to": "2026-12",
+  "to": "2027-01",
   "hasDividendData": false,
   "dividendContributionPct": 0,
   "dividendFactorAtStart": 1,
@@ -570,7 +570,11 @@
     },
     {
       "m": "2026-12",
-      "c": 1235.2476394761095
+      "c": 1243.4959104307798
+    },
+    {
+      "m": "2027-01",
+      "c": 1250.8287857122498
     }
   ],
   "monthlyTotal": [
@@ -1120,7 +1124,11 @@
     },
     {
       "m": "2026-12",
-      "c": 1235.2476394761095
+      "c": 1243.4959104307798
+    },
+    {
+      "m": "2027-01",
+      "c": 1250.8287857122498
     }
   ]
 }

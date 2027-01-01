@@ -1,6 +1,6 @@
 {
   "source": "yahoo-finance",
-  "fetchedAt": "2026-12-31T20:44:50.686Z",
+  "fetchedAt": "2027-01-01T09:17:11.896Z",
   "assets": {
     "usdidr": {
       "status": "ok",
@@ -8,11 +8,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 1.008958,
-        "tailMonths": 4,
-        "note": "4 bulan terbaru diskalakan ×1.0090 agar sejajar dengan deret historis"
+        "tailMonths": 5,
+        "note": "5 bulan terbaru diskalakan ×1.0090 agar sejajar dengan deret historis"
       },
-      "count": 304,
-      "to": "2026-12",
+      "count": 305,
+      "to": "2027-01",
       "dividendContributionPct": 0
     },
     "spx": {
@@ -73,11 +73,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.829634,
-        "tailMonths": 4,
-        "note": "4 bulan terbaru diskalakan ×0.8296 agar sejajar dengan deret historis"
+        "tailMonths": 5,
+        "note": "5 bulan terbaru diskalakan ×0.8296 agar sejajar dengan deret historis"
       },
-      "count": 207,
-      "to": "2026-12",
+      "count": 208,
+      "to": "2027-01",
       "dividendContributionPct": 0
     },
     "eth": {
@@ -86,11 +86,11 @@
         "mode": "merged",
         "anchorMonth": "2026-08",
         "ratio": 0.779838,
-        "tailMonths": 4,
-        "note": "4 bulan terbaru diskalakan ×0.7798 agar sejajar dengan deret historis"
+        "tailMonths": 5,
+        "note": "5 bulan terbaru diskalakan ×0.7798 agar sejajar dengan deret historis"
       },
-      "count": 137,
-      "to": "2026-12",
+      "count": 138,
+      "to": "2027-01",
       "dividendContributionPct": 0
     },
     "goog": {

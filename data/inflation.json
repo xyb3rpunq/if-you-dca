@@ -1,7 +1,7 @@
 {
   "source": "World Bank — FP.CPI.TOTL (Indonesia)",
   "sourceUrl": "https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL?format=json&per_page=200",
-  "fetchedAt": "2026-12-31T20:45:15.816Z",
+  "fetchedAt": "2027-01-01T09:17:36.851Z",
   "note": "CPI tahunan (indeks 2010 = 100) diinterpolasi jadi bulanan secara geometrik, diangkurkan ke pertengahan tahun. Bulan setelah data resmi terakhir diekstrapolasi.",
   "baseYear": 2010,
   "latestActualYear": 2025,
@@ -1692,6 +1692,66 @@
     {
       "m": "2027-12",
       "cpi": 184.2974,
+      "est": true
+    },
+    {
+      "m": "2028-01",
+      "cpi": 184.5887,
+      "est": true
+    },
+    {
+      "m": "2028-02",
+      "cpi": 184.8805,
+      "est": true
+    },
+    {
+      "m": "2028-03",
+      "cpi": 185.1727,
+      "est": true
+    },
+    {
+      "m": "2028-04",
+      "cpi": 185.4654,
+      "est": true
+    },
+    {
+      "m": "2028-05",
+      "cpi": 185.7585,
+      "est": true
+    },
+    {
+      "m": "2028-06",
+      "cpi": 186.0521,
+      "est": true
+    },
+    {
+      "m": "2028-07",
+      "cpi": 186.3462,
+      "est": true
+    },
+    {
+      "m": "2028-08",
+      "cpi": 186.6408,
+      "est": true
+    },
+    {
+      "m": "2028-09",
+      "cpi": 186.9358,
+      "est": true
+    },
+    {
+      "m": "2028-10",
+      "cpi": 187.2313,
+      "est": true
+    },
+    {
+      "m": "2028-11",
+      "cpi": 187.5272,
+      "est": true
+    },
+    {
+      "m": "2028-12",
+      "cpi": 187.8236,
       "est": true
     }
   ]
