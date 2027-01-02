@@ -2,26 +2,21 @@
   "id": "eth",
   "symbol": "ETH",
   "currency": "USD",
-  "generatedAt": "2027-01-01T21:06:25.808Z",
-  "price": 1599.06,
+  "generatedAt": "2027-01-02T09:44:02.456Z",
+  "price": 1523.42,
   "dataFrom": "2017-12",
   "dailyBars": 731,
   "allTimeHigh": {
     "price": 4953.73291,
     "at": "2025-08",
-    "distancePct": -67.72
+    "distancePct": -69.25
   },
   "allTimeLow": {
     "price": 82.829887,
     "at": "2018-12",
-    "distancePct": 1830.54
+    "distancePct": 1739.22
   },
   "supports": [
-    {
-      "price": 1540.301147,
-      "touches": 2,
-      "lastTouch": "2026-11-21"
-    },
     {
       "price": 1508.505798,
       "touches": 2,
@@ -36,9 +31,19 @@
       "price": 1303.339966,
       "touches": 1,
       "lastTouch": "2026-12-16"
+    },
+    {
+      "price": 1245.521851,
+      "touches": 1,
+      "lastTouch": "2026-12-05"
     }
   ],
   "resistances": [
+    {
+      "price": 1540.301147,
+      "touches": 2,
+      "lastTouch": "2026-11-21"
+    },
     {
       "price": 1623.674561,
       "touches": 1,
@@ -53,11 +58,6 @@
       "price": 1749.756958,
       "touches": 4,
       "lastTouch": "2026-02-06"
-    },
-    {
-      "price": 1818.370809,
-      "touches": 3,
-      "lastTouch": "2026-08-01"
     }
   ],
   "pivots": {
@@ -71,21 +71,21 @@
   },
   "pivotBasis": "2026-12",
   "indicators": {
-    "rsi14": 54.28,
-    "sma20": 1520.176691,
-    "sma50": 1586.891045,
-    "sma200": 2031.539895,
-    "ema12": 1563.044812,
-    "ema26": 1561.310234,
-    "macd": 1.734577,
-    "macdSignal": -17.67439,
-    "macdHistogram": 19.408967,
-    "bollingerUpper": 1669.831417,
-    "bollingerMiddle": 1520.176691,
-    "bollingerLower": 1370.521964,
-    "bollingerBandwidth": 0.1969,
-    "atr14": 79.348968,
-    "stochK": 72.75,
-    "stochD": 79.29
+    "rsi14": 46.2,
+    "sma20": 1520.356281,
+    "sma50": 1577.801655,
+    "sma200": 2029.953501,
+    "ema12": 1550.400679,
+    "ema26": 1555.053577,
+    "macd": -4.652898,
+    "macdSignal": -15.712106,
+    "macdHistogram": 11.059208,
+    "bollingerUpper": 1664.593318,
+    "bollingerMiddle": 1520.356281,
+    "bollingerLower": 1376.119244,
+    "bollingerBandwidth": 0.1897,
+    "atr14": 78.920975,
+    "stochK": 36.52,
+    "stochD": 53.71
   }
 }

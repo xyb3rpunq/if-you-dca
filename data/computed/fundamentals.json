@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:07:59.364Z",
+  "generatedAt": "2027-01-02T09:45:34.266Z",
   "available": true,
   "provider": "yahoo-finance",
   "coverage": "18/18",
@@ -8,18 +8,18 @@
     "goog": {
       "price": 277.68,
       "marketCap": 3413797765120,
-      "pe": 14.492693,
+      "pe": 14.500261,
       "forwardPe": 17.95377,
       "pb": 5.176155,
       "bookValueConverted": false,
       "bookValueNote": null,
       "ps": 7.246471,
       "peg": 0.49,
-      "eps": 19.16,
+      "eps": 19.15,
       "forwardEps": 15.46639,
       "bookValuePerShare": 53.646,
       "enterpriseValue": 3317054046208,
-      "earningsYield": 0.069,
+      "earningsYield": 0.068964,
       "freeCashflowYield": -0.000341,
       "roe": 0.44286,
       "roa": 0.12743,
@@ -114,7 +114,7 @@
       },
       "ticker": "GOOG",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "mu": {
       "price": 680.03,
@@ -225,7 +225,7 @@
       },
       "ticker": "MU",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "aapl": {
       "price": 337.33,
@@ -336,7 +336,7 @@
       },
       "ticker": "AAPL",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "nvda": {
       "price": 134.85,
@@ -447,7 +447,7 @@
       },
       "ticker": "NVDA",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "orcl": {
       "price": 111.04,
@@ -558,7 +558,7 @@
       },
       "ticker": "ORCL",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "mstr": {
       "price": 64.1,
@@ -669,23 +669,23 @@
       },
       "ticker": "MSTR",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "pltr": {
       "price": 210.54,
       "marketCap": 507295596544,
-      "pe": 138.51315,
-      "forwardPe": 82.04509,
+      "pe": 145.2,
+      "forwardPe": 82.00514,
       "pb": 45.170564,
       "bookValueConverted": false,
       "bookValueNote": null,
       "ps": 69.604485,
       "peg": 1.42,
-      "eps": 1.52,
-      "forwardEps": 2.56615,
+      "eps": 1.45,
+      "forwardEps": 2.5674,
       "bookValuePerShare": 4.661,
       "enterpriseValue": 497076436992,
-      "earningsYield": 0.00722,
+      "earningsYield": 0.006887,
       "freeCashflowYield": 0.005229,
       "roe": 0.40907,
       "roa": 0.19314,
@@ -780,17 +780,17 @@
       },
       "ticker": "PLTR",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "bbca": {
       "price": 6050,
-      "marketCap": 743401259532288,
+      "marketCap": 743192618074112,
       "pe": 12.52588,
       "forwardPe": 12.539379,
       "pb": 2.622236,
       "bookValueConverted": false,
       "bookValueNote": null,
-      "ps": 6.676134,
+      "ps": 6.67426,
       "peg": 0.86,
       "eps": 483,
       "forwardEps": 482.48,
@@ -891,7 +891,7 @@
       },
       "ticker": "BBCA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "bmri": {
       "price": 4040,
@@ -1002,23 +1002,23 @@
       },
       "ticker": "BMRI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "hrta": {
       "price": 1305,
       "marketCap": 6009867206656,
-      "pe": 4.650251,
+      "pe": 4.617344,
       "forwardPe": null,
       "pb": 1.527579,
       "bookValueConverted": false,
       "bookValueNote": null,
       "ps": 0.093843,
       "peg": 0.1,
-      "eps": 280.63,
+      "eps": 282.63,
       "forwardEps": null,
       "bookValuePerShare": 854.293,
       "enterpriseValue": 8814720974848,
-      "earningsYield": 0.215042,
+      "earningsYield": 0.216575,
       "freeCashflowYield": 0.002073,
       "roe": 0.3847,
       "roa": 0.13561,
@@ -1113,21 +1113,21 @@
       },
       "ticker": "HRTA.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "bumi": {
       "price": 120,
       "marketCap": 44560247947264,
       "pe": 12.889366,
       "forwardPe": null,
-      "pb": 1.291503,
+      "pb": 1.28731,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18583",
-      "ps": 1.311931,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18644",
+      "ps": 1.307671,
       "peg": 0.31,
       "eps": 9.31,
       "forwardEps": null,
-      "bookValuePerShare": 92.914965,
+      "bookValuePerShare": 93.217653,
       "enterpriseValue": 44562147966976,
       "earningsYield": 0.077583,
       "freeCashflowYield": -0.000004,
@@ -1224,21 +1224,21 @@
       },
       "ticker": "BUMI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "arci": {
       "price": 705,
       "marketCap": 17790675189760,
       "pe": 7.298893,
       "forwardPe": null,
-      "pb": 2.231642,
+      "pb": 2.224396,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18583",
-      "ps": 1.527531,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18644",
+      "ps": 1.522571,
       "peg": 0.42,
       "eps": 96.59,
       "forwardEps": null,
-      "bookValuePerShare": 315.910882,
+      "bookValuePerShare": 316.94002,
       "enterpriseValue": 17791153340416,
       "earningsYield": 0.137007,
       "freeCashflowYield": -0.000001,
@@ -1335,7 +1335,7 @@
       },
       "ticker": "ARCI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "untr": {
       "price": 23750,
@@ -1446,7 +1446,7 @@
       },
       "ticker": "UNTR.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "asii": {
       "price": 5525,
@@ -1557,7 +1557,7 @@
       },
       "ticker": "ASII.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "bbni": {
       "price": 3300,
@@ -1668,21 +1668,21 @@
       },
       "ticker": "BBNI.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "adro": {
       "price": 2260,
       "marketCap": 65089113686016,
       "pe": 5.7016,
       "forwardPe": 4.376792,
-      "pb": 0.694952,
+      "pb": 0.692695,
       "bookValueConverted": true,
-      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18583",
-      "ps": 1.443275,
+      "bookValueNote": "nilai buku dilaporkan dalam mata uang lain — dikalikan kurs 18644",
+      "ps": 1.438588,
       "peg": 0.57,
       "eps": 396.38,
       "forwardEps": 516.36,
-      "bookValuePerShare": 3252.023787,
+      "bookValuePerShare": 3262.617849,
       "enterpriseValue": 65089499561984,
       "earningsYield": 0.175389,
       "freeCashflowYield": 0.000002,
@@ -1779,7 +1779,7 @@
       },
       "ticker": "ADRO.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "indf": {
       "price": 7275,
@@ -1890,7 +1890,7 @@
       },
       "ticker": "INDF.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     },
     "antm": {
       "price": 2500,
@@ -2001,7 +2001,7 @@
       },
       "ticker": "ANTM.JK",
       "provider": "yahoo",
-      "fetchedAt": "2027-01-01T21:07:59.364Z"
+      "fetchedAt": "2027-01-02T09:45:34.266Z"
     }
   }
 }

@@ -6,20 +6,20 @@
   "description": "U.S. DOLLAR / INDONESIAN RUPIAH",
   "currency": "IDR",
   "interval": "1M",
-  "fetchedAt": "2027-01-01T21:05:59.654Z",
+  "fetchedAt": "2027-01-02T09:43:36.974Z",
   "historicalSnapshotAt": "2026-08-09T21:41:33.321Z",
   "seam": {
     "mode": "merged",
     "anchorMonth": "2026-08",
     "ratio": 1.008958,
-    "tailMonths": 5,
-    "note": "5 bulan terbaru diskalakan ×1.0090 agar sejajar dengan deret historis"
+    "tailMonths": 4,
+    "note": "4 bulan terbaru diskalakan ×1.0090 agar sejajar dengan deret historis"
   },
   "marketPrice": 18418,
-  "lastMonthIsPartial": true,
-  "count": 305,
+  "lastMonthIsPartial": false,
+  "count": 304,
   "from": "2001-09",
-  "to": "2027-01",
+  "to": "2026-12",
   "hasDividendData": false,
   "dividendContributionPct": 0,
   "dividendFactorAtStart": 1,
@@ -1239,10 +1239,6 @@
     {
       "m": "2026-12",
       "c": 18643.53056510226
-    },
-    {
-      "m": "2027-01",
-      "c": 18582.993070032117
     }
   ],
   "monthlyTotal": [
@@ -2461,10 +2457,6 @@
     {
       "m": "2026-12",
       "c": 18643.53056510226
-    },
-    {
-      "m": "2027-01",
-      "c": 18582.993070032117
     }
   ]
 }
